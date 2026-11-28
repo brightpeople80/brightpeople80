@@ -2,5 +2,5 @@
 
 - **Photo:** Belinda's real photo (`belinda-original.jpg`), background removed with rembg BiRefNet-portrait (local, non-generative: no face or body changes). No AI label needed for the photo itself.
 - **Layout:** editorial "about me." page inspired by the structure of `layout-reference.jpg` (another creator's page; none of its text, name or branding is used). Brand colours: cream #f4eddc, navy #091d35, gold #b8902a. Fonts: Source Serif 4 + Montserrat.
-- **Text:** first-person bio from `../instagram-videos/AUTHOR-BIO.md`, lightly shortened; footer tagline "Ideas ✦ Action ✦ Follow-through"; "My debut book · out 23 January 2027".
+- **Text:** Belinda's first-person bio from `../instagram-videos/AUTHOR-BIO.md`, word for word (checked by script), nothing added.
 - **Build:** `node render.js` → `about-me-4x5.png`, saved as `about-me-4x5.jpg`.
