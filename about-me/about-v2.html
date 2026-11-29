@@ -9,7 +9,9 @@ body{width:1080px;height:1350px;background:#0a223c;font-family:Montserrat,sans-s
 .brand{position:absolute;top:58px;left:0;right:0;text-align:center;font-weight:800;font-size:22px;letter-spacing:.34em;color:#fff}
 .brand b{color:#fdc202;font-weight:800}
 .frame{position:absolute;left:84px;top:196px;width:432px;height:864px;border-radius:216px 216px 18px 18px;border:3px solid #fdc202;padding:12px}
-.photo{width:100%;height:100%;border-radius:204px 204px 10px 10px;background-size:cover;background-position:var(--pos,50% 30%);background-image:var(--img)}
+.photo{position:relative;width:100%;height:100%;border-radius:204px 204px 10px 10px;overflow:hidden;background:radial-gradient(circle at 50% 30%,#fffaf0 0%,#f4eddc 38%,#e6d4ac 100%)}
+.photo:before{content:'';position:absolute;left:-20%;right:-20%;bottom:0;height:22%;background:linear-gradient(180deg,rgba(214,190,140,0) 0%,#d8c08f 100%)}
+.photo img{position:absolute;left:50%;bottom:0;height:var(--h,92%);transform:translateX(-50%)}
 .h{position:absolute;left:566px;top:178px;font-family:SS4;font-weight:600;font-size:138px;line-height:.86;letter-spacing:-.02em;color:#fff}
 .h i{font-weight:500;color:#fdc202}
 .line{position:absolute;left:572px;right:60px;top:460px;height:3px;background:#fdc202}
@@ -22,7 +24,7 @@ body{width:1080px;height:1350px;background:#0a223c;font-family:Montserrat,sans-s
 </style></head><body>
 <div class="glow"></div><div class="rule"></div>
 <div class="brand">THE LIFE YOU <b>KEEP PLANNING</b></div>
-<div class="frame"><div class="photo" id="ph"></div></div>
+<div class="frame"><div class="photo" id="ph"><img id="im"></div></div>
 <div class="h">about<br><i>me.</i></div>
 <div class="line"></div>
 <div class="txt">
@@ -31,5 +33,5 @@ body{width:1080px;height:1350px;background:#0a223c;font-family:Montserrat,sans-s
 <p>That shift became the SELECT method, and The Life You Keep Planning is the book I finally finished. I write for people who see many possibilities but struggle to choose just one, and my message is simple: you don't need perfect circumstances to begin.</p>
 </div>
 <div class="band"><div class="t">Belinda Bright N.</div><div class="d"></div><div class="a">Author</div></div>
-<script>const q=new URLSearchParams(location.search);const el=document.getElementById('ph');el.style.setProperty('--img',`url('${q.get('img')||'belinda-seated-original.jpg'}')`);if(q.get('pos'))el.style.setProperty('--pos',q.get('pos'));</script>
+<script>const q=new URLSearchParams(location.search);document.getElementById('im').src=q.get('img')||'seated-34.png';if(q.get('pos'))document.getElementById('ph').style.setProperty('--h',q.get('pos'));</script>
 </body></html>
