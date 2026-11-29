@@ -5,3 +5,4 @@
 - **Text:** Belinda's first-person bio from `../instagram-videos/AUTHOR-BIO.md`, word for word (checked by script), nothing added.
 - **Build:** `node render.js` → `about-me-4x5.png`, saved as `about-me-4x5.jpg`.
 - Hands: colour-corrected (warmth and chroma matched to the face, ashy highlights reduced), Lab adjustment on hand skin only; original kept as seated-34-before-hands.png.
+- Layout: arch aligned to the text block (arch top = top of 'about', arch bottom = last text line, measured by script).
