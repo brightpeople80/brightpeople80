@@ -22,6 +22,7 @@ All times UK. **Who:** C = Claude (strategist), B = Belinda (author).
 | Open | Highlights: post the 18 story frames and add them to the five Highlights | B (C can schedule the stories) | Waiting for decision |
 | Open | Credit-free upgrades while E14 waits: E15 announcement; chapter ads E10, E11, E05, E12 (fix end-card facts, remove music, raise captions). New voice lines may use HeyGen credits (32 left). | C | Waiting for go-ahead |
 | **Sat 26 Dec** | HeyGen credits reset → **rebuild E14's middle scenes (4.9–45 s) as cinematic 3D**, keeping its script, voice and intro; re-run QA | C | ⏸ On hold until then |
+| Open (when B is ready) | Faceless real Reel: B's voice note of the seminar story + 6 phone clips (hands, notebooks, folders, ARC). No on-camera, no AI avatar (decided 29 Nov). | B → C edits | ⏸ Parked by author |
 | Fri 23 Jan 2027 | **Launch day** | — | — |
 
 Every video action ends with: `tools/qa_check.py` + frame review + QA log entry in `QA-ACCEPTANCE.md`.
