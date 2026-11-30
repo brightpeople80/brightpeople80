@@ -1,0 +1,247 @@
+{
+ "source": "song20.mp3 (first 20 s of the @farinafraatz sound; starts at 0.0 s of the Reel audio, checked by cross-correlation)",
+ "model": "ElevenLabs eleven_scribe_v1, 30 Nov 2026",
+ "note": "Automatic transcript, may contain errors; 'over?' is uncertain. 20-34 s not transcribed yet.",
+ "words": [
+  {
+   "text": "Face",
+   "start": 0.48,
+   "end": 0.74
+  },
+  {
+   "text": "to",
+   "start": 0.78,
+   "end": 0.88
+  },
+  {
+   "text": "the",
+   "start": 0.92,
+   "end": 0.98
+  },
+  {
+   "text": "camera,",
+   "start": 1.1,
+   "end": 1.48
+  },
+  {
+   "text": "smile",
+   "start": 1.6,
+   "end": 1.9
+  },
+  {
+   "text": "some",
+   "start": 1.96,
+   "end": 2.18
+  },
+  {
+   "text": "more.",
+   "start": 2.28,
+   "end": 2.5
+  },
+  {
+   "text": "Trending",
+   "start": 2.84,
+   "end": 3.34
+  },
+  {
+   "text": "sound,",
+   "start": 3.46,
+   "end": 3.88
+  },
+  {
+   "text": "but",
+   "start": 4.2,
+   "end": 4.28
+  },
+  {
+   "text": "make",
+   "start": 4.34,
+   "end": 4.48
+  },
+  {
+   "text": "it",
+   "start": 4.52,
+   "end": 4.62
+  },
+  {
+   "text": "yours.",
+   "start": 4.68,
+   "end": 5.08
+  },
+  {
+   "text": "Wait,",
+   "start": 5.86,
+   "end": 6.04
+  },
+  {
+   "text": "why",
+   "start": 7.02,
+   "end": 7.3
+  },
+  {
+   "text": "is",
+   "start": 7.4,
+   "end": 7.6
+  },
+  {
+   "text": "everything",
+   "start": 7.72,
+   "end": 8.42
+  },
+  {
+   "text": "so",
+   "start": 8.52,
+   "end": 8.72
+  },
+  {
+   "text": "over?",
+   "start": 8.96,
+   "end": 9.26
+  },
+  {
+   "text": "They",
+   "start": 9.5,
+   "end": 9.6
+  },
+  {
+   "text": "say",
+   "start": 9.66,
+   "end": 9.78
+  },
+  {
+   "text": "you",
+   "start": 9.84,
+   "end": 9.92
+  },
+  {
+   "text": "need",
+   "start": 9.96,
+   "end": 10.1
+  },
+  {
+   "text": "a",
+   "start": 10.14,
+   "end": 10.2
+  },
+  {
+   "text": "niche.",
+   "start": 10.3,
+   "end": 10.66
+  },
+  {
+   "text": "What",
+   "start": 11.76,
+   "end": 11.86
+  },
+  {
+   "text": "the",
+   "start": 11.9,
+   "end": 12.0
+  },
+  {
+   "text": "[explicit]",
+   "start": 12.12,
+   "end": 12.36
+  },
+  {
+   "text": "is",
+   "start": 12.4,
+   "end": 12.5
+  },
+  {
+   "text": "a",
+   "start": 12.56,
+   "end": 12.6
+  },
+  {
+   "text": "niche?",
+   "start": 12.7,
+   "end": 13.04
+  },
+  {
+   "text": "Post",
+   "start": 14.46,
+   "end": 14.7
+  },
+  {
+   "text": "at",
+   "start": 14.78,
+   "end": 14.96
+  },
+  {
+   "text": "six,",
+   "start": 15.08,
+   "end": 15.42
+  },
+  {
+   "text": "never",
+   "start": 15.64,
+   "end": 15.9
+  },
+  {
+   "text": "at",
+   "start": 15.96,
+   "end": 16.14
+  },
+  {
+   "text": "five.",
+   "start": 16.239,
+   "end": 16.72
+  },
+  {
+   "text": "Hook",
+   "start": 16.8,
+   "end": 16.96
+  },
+  {
+   "text": "'em",
+   "start": 16.98,
+   "end": 17.1
+  },
+  {
+   "text": "in",
+   "start": 17.14,
+   "end": 17.22
+  },
+  {
+   "text": "one",
+   "start": 17.26,
+   "end": 17.36
+  },
+  {
+   "text": "second",
+   "start": 17.4,
+   "end": 17.7
+  },
+  {
+   "text": "or",
+   "start": 17.74,
+   "end": 17.82
+  },
+  {
+   "text": "you",
+   "start": 17.88,
+   "end": 17.96
+  },
+  {
+   "text": "won't",
+   "start": 18.04,
+   "end": 18.22
+  },
+  {
+   "text": "survive.",
+   "start": 18.3,
+   "end": 19.1
+  },
+  {
+   "text": "Three",
+   "start": 19.2,
+   "end": 19.42
+  },
+  {
+   "text": "hashtags",
+   "start": 19.5,
+   "end": 19.98
+  }
+ ]
+}
