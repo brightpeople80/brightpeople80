@@ -18,3 +18,6 @@ Setting from photo 1: warm beige wall, white hydrangeas in a black vase on a gol
 
 ## After generating
 Send the result to Claude for a side-by-side face check against the official portrait before use. Switch on Instagram's "AI info" label for AI-generated versions.
+
+## Done
+- `signature/pointing-realface.jpg`: pointing pose (Belinda's AI image) with her real face from the official portrait (face_swap_real.py). Comparison: `signature/compare-pointing.jpg`. Used in niche-reel.
