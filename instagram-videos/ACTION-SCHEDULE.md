@@ -18,7 +18,11 @@ All times UK. **Who:** C = Claude (strategist), B = Belinda (author).
 | Tue 1 Dec | Pin Discover the Book last, so it shows first | B | To do |
 | **Sat 28 Nov, 20:20** | Talking-photo Reel "56 days until launch" (story version, AI label on) published via Metricool, post id 445773927 | auto | ✅ Scheduled
 | **Wed 2 Dec, 10:00** (proposed) | Museum **Reel** as a Trial Reel (after the fix passes QA), then share to feed | B approves → C schedules | Waiting for approval |
-| Mon 30 Nov, 7 Dec, 14 Dec | Weekly traffic review (Windsor.ai + Metricool) | C | Planned |
+| Mon 30 Nov | Weekly traffic review 1 | C | ✅ Done (see TRAFFIC-PLAN.md) |
+| Mon 7 Dec, Mon 14 Dec | Weekly traffic reviews 2 and 3 | C | Planned |
+| Tue 1 or Wed 2 Dec, evening | Post "What's my niche?" Reel (v3, beat-snapped) from phone with Use Audio + AI label | B | Ready, waiting for author |
+| Thu 3 Dec, 10:00 | "Planning or procrastinating?" carousel | C schedules | Waiting for approval |
+| Daily from 1 Dec | Stories with link sticker for each post; reply to comments in first hour; 10 comments; follow 5 | B | To do |
 | Open | Highlights: post the 18 story frames and add them to the five Highlights | B (C can schedule the stories) | Waiting for decision |
 | Open | Credit-free upgrades while E14 waits: E15 announcement; chapter ads E10, E11, E05, E12 (fix end-card facts, remove music, raise captions). New voice lines may use HeyGen credits (32 left). | C | Waiting for go-ahead |
 | **Sat 26 Dec** | HeyGen credits reset → **rebuild E14's middle scenes (4.9–45 s) as cinematic 3D**, keeping its script, voice and intro; re-run QA | C | ⏸ On hold until then |

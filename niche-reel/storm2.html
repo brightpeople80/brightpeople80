@@ -67,18 +67,18 @@ window.render=function(t){
  // camera: slow push in + beat bump
  const world=document.getElementById('world');
  const push=1+0.06*eio(t/12)-0.03*eio((t-15)/4);
- const shots=[[0,1.0],[2.3,0.92],[8.2,1.3],[12.1,0.92],[15.2,1.1],[19.2,1.22],[23,1.22]];
+ const shots=[[0,1.0],[2.34,0.92],[8.19,1.3],[12.285,0.92],[15.21,1.1],[19.305,1.22],[23,1.22]];
  let s0=1,s1=1,ts=0;for(let i=0;i<shots.length;i++){if(t>=shots[i][0]){s1=shots[i][1];s0=i?shots[i-1][1]:1;ts=shots[i][0];}}
  const camS=s0+(s1-s0)*eio((t-ts)/0.3);
  world.style.transformOrigin='540px 640px';world.style.transform=`scale(${camS*(1+0.02*((t-ts)/4))})`;
  
  
  // titles
- const h=document.getElementById('t0');h.style.opacity=t<22.9?1:1-eo((t-22.9)/.3);const sh=eio((t-2.2)/0.6);h.style.transform=`scale(${1-0.5*sh})`;
+ const h=document.getElementById('t0');h.style.opacity=t<22.815?1:1-eo((t-22.815)/.3);const sh=eio((t-2.2)/0.6);h.style.transform=`scale(${1-0.5*sh})`;
  const words=['Business ideas.','Courses.','Plans.','Notebooks.'];
  const w=document.getElementById('word');
- if(t>=8.2&&t<12.1){const k=Math.min(3,Math.floor((t-8.2)/(B*1.66)));w.textContent=words[k];const lt=(t-8.2)-k*B*1.66;w.style.opacity=eo(lt/.1);w.style.transform=`scale(${1.25-0.25*eo(lt/.25)})`}else w.style.opacity=0;
- show('t1',12.2,15.2,t);show('t2',15.3,19.2,t);show('t3',19.3,23.0,t);
+ if(t>=8.19&&t<12.285){const k=Math.min(3,Math.floor((t-8.19)/(B*1.66)));w.textContent=words[k];const lt=(t-8.19)-k*B*1.66;w.style.opacity=eo(lt/.1);w.style.transform=`scale(${1.25-0.25*eo(lt/.25)})`}else w.style.opacity=0;
+ show('t1',12.285,15.21,t);show('t2',15.21,19.305,t);show('t3',19.305,22.815,t);
  // cards
  cards.forEach((c,n)=>{
   const appear=(n===0?0:n<3?0:2.0+(n-2)*B*2); // first three already bursting at frame 0
@@ -89,13 +89,13 @@ window.render=function(t){
   let x=HEAD.x+Math.cos(ang)*rx*p, y=cy+Math.sin(ang)*ry*p, z=Math.sin(ang);
   let rot=Math.cos(ang)*40, sc=(0.75+0.35*(z+1)/2)*p, op=p;
   // 12-15 box in: cards move to a rectangle around her
-  if(t>=12){const bx=[[170,800],[540,680],[910,800],[130,1080],[950,1080],[220,1320],[860,1320]][n];const k=eio((t-12.1)/0.9);x=x+(bx[0]-x)*k;y=y+(bx[1]-y)*k;rot=rot*(1-k);sc=sc+(1.05-sc)*k;z=1;
-   if(t>=13&&t<15.2){const st=(t-13)/B, sq=0.035*(Math.floor(st)+eo(st-Math.floor(st)));x+=(HEAD.x-x)*sq;y+=(HEAD.y-y)*sq;rot+=(Math.floor(st)%2?1:-1)*3*Math.exp(-(st-Math.floor(st))*5);}}
-  // 15.2 shatter: all but bulb fly out and fall
-  if(t>=15.2&&n!==0){const k=(t-15.2);const dir=(x-HEAD.x)/Math.abs(x-HEAD.x||1);x+=dir*700*eo(k/1.2);y+=-200*eo(k/.5)+1400*k*k*0.5;rot+=dir*220*k;op*=1-cl((k-0.6)/0.8)}
-  // bulb: after 15.2 moves above her head and glows; 22.4 flies to camera
-  if(n===0&&t>=15.2){const k=eio((t-15.2)/0.8);x=x+(870-x)*k;y=y+(720-y)*k;sc=sc+(1.15-sc)*k;rot*=1-k;z=1;
-    if(t>=22.4){const f=eio((t-22.4)/0.7);sc*=1+6*f;op*=1-cl((t-22.9)/0.3)}}
+  if(t>=12){const bx=[[170,800],[540,680],[910,800],[130,1080],[950,1080],[220,1320],[860,1320]][n];const k=eio((t-12.285)/0.9);x=x+(bx[0]-x)*k;y=y+(bx[1]-y)*k;rot=rot*(1-k);sc=sc+(1.05-sc)*k;z=1;
+   if(t>=13&&t<15.21){const st=(t-13)/B, sq=0.035*(Math.floor(st)+eo(st-Math.floor(st)));x+=(HEAD.x-x)*sq;y+=(HEAD.y-y)*sq;rot+=(Math.floor(st)%2?1:-1)*3*Math.exp(-(st-Math.floor(st))*5);}}
+  // 15.21 shatter: all but bulb fly out and fall
+  if(t>=15.21&&n!==0){const k=(t-15.21);const dir=(x-HEAD.x)/Math.abs(x-HEAD.x||1);x+=dir*700*eo(k/1.2);y+=-200*eo(k/.5)+1400*k*k*0.5;rot+=dir*220*k;op*=1-cl((k-0.6)/0.8)}
+  // bulb: after 15.21 moves above her head and glows; 22.23 flies to camera
+  if(n===0&&t>=15.21){const k=eio((t-15.21)/0.8);x=x+(870-x)*k;y=y+(720-y)*k;sc=sc+(1.15-sc)*k;rot*=1-k;z=1;
+    if(t>=22.23){const f=eio((t-22.23)/0.7);sc*=1+6*f;op*=1-cl((t-22.815)/0.3)}}
   if(t>=23)op=0;
   c.style.transform=`translate(${x}px,${y}px) perspective(1400px) rotateY(${rot}deg) rotateZ(${rot*0.15}deg) scale(${sc})`;
   c.style.opacity=op; c.style.zIndex=z>0?15:5;
@@ -103,9 +103,9 @@ window.render=function(t){
  const bg=document.getElementById('bulbglow');const g=t>=15.4&&t<23?eo((t-15.4)/.6)*(0.7+0.3*pulse):0;bg.style.opacity=g;bg.style.left='870px';bg.style.top='720px';
  dots.forEach((o,i)=>{const yy=(o.y-o.v*t*3)%1700;o.d.style.transform=`translate(${o.x+20*Math.sin(t+i)}px,${yy<0?yy+1700:yy}px)`;o.d.style.opacity=(t<15?0.5:0.8)*(0.5+0.5*Math.sin(t*2+i))});
  // end: book
- const end=document.getElementById('end');const eO=eo((t-22.8)/0.35)*(1-eo((t-29.55)/0.45));end.style.opacity=eO;
- const bk=document.getElementById('book');const r=-35+35*eio((t-23)/2.2)+6*Math.sin(t*1.2)*cl((t-25)/1);bk.style.transform=`rotateY(${r}deg) rotateX(${4*Math.sin(t*0.9)}deg) scale(${0.85+0.15*eo((t-22.9)/0.8)+0.01*pulse})`;
- show('e1',23.8,30.5,t,.3);show('e2',26.4,30.5,t,.3);
+ const end=document.getElementById('end');const eO=eo((t-22.815)/0.35)*(1-eo((t-29.55)/0.45));end.style.opacity=eO;
+ const bk=document.getElementById('book');const r=-35+35*eio((t-23)/2.2)+6*Math.sin(t*1.2)*cl((t-25)/1);bk.style.transform=`rotateY(${r}deg) rotateX(${4*Math.sin(t*0.9)}deg) scale(${0.85+0.15*eo((t-22.815)/0.8)+0.01*pulse})`;
+ show('e1',23.985,30.5,t,.3);show('e2',26.325,30.5,t,.3);
 };
 render(0);
 </script></body></html>

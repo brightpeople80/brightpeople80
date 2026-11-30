@@ -57,3 +57,32 @@ These are starting targets for an account at 0 followers; they are revised at ea
 | From Tue 1 Dec | New list of 5 reader accounts a day, prepared by C |
 
 Avoid "make money with AI books" accounts: readers increasingly distrust them, and the association could hurt the book's credibility.
+
+## Weekly review 1: Mon 30 Nov 2026, 14:00 (day 3 of 14)
+Source: Windsor.ai (Instagram insights) and Metricool. Small numbers: directional only.
+
+| Metric | Now | 14-day target | On pace? |
+|---|---|---|---|
+| Followers | **14** (from 0) · following 10 · 7 posts | 100 | Behind (pace ≈ 65) |
+| Reach from non-followers | **85** (28 Nov 1 · 29 Nov 64 · 30 Nov 20 so far) | 2,000 | Well behind |
+| Profile visits (feed posts) | **6** (all from About me) | 150 | Behind |
+| Link taps | **0** | 50 | Not started |
+| Kindle pre-orders | not visible here (KDP report) | 10 | Author to check KDP |
+
+Per post (views · reach · result):
+- About me (image, 29 Nov): 118 · 51 · **6 profile visits, 1 follow, 3 comments**: the only post that converted.
+- Museum Reel (author-posted, 29 Nov): 69 · 45 · 1 share; 64% skipped in 3 s.
+- 56 days talking-photo Reel (28 Nov): 40 · 25 · 3 comments; 50% skipped in 3 s, avg watch 23.5 s of 27.8 s.
+- Discover the Book (29 Nov): 25 · 11 · nothing. Unpopular opinion (28 Nov): 22 · 10 · 1 save. Museum carousel (29 Nov): 20 · 9. Planning Trap (30 Nov 10:03): 17 · 4 so far.
+
+Metricool: everything scheduled was published; **nothing is scheduled from today onwards**.
+
+What drove follows and profile visits: the personal "About me" story (real photo, her words). Book-information carousels drove nothing. Reels reach non-followers but lose half the viewers in the first 3 s.
+
+### Adjustments for 1–7 Dec (existing content only)
+1. Reels carry reach: post the finished "What's my niche?" Reel (v3, beat-snapped) Tue or Wed evening, then one Reel every 2–3 days from approved videos.
+2. Link taps are 0: share every post to Stories with a **link sticker** to the website (lever 3).
+3. Pin order: About me, Discover the Book, Planning Trap.
+4. Carousels for saves, not reach: "Planning or procrastinating?" Thu 3 Dec 10:00 (approval pending).
+5. Engagement every day: reply to every comment within the first hour; 10 comments on similar accounts; follow 5 reader accounts.
+6. Targets kept for now; re-assessed on Mon 7 Dec.
