@@ -1,0 +1,65 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><style>
+@font-face{font-family:"M";src:url("../instagram-foundation/assets/Montserrat-normal.woff2") format("woff2");font-weight:100 900}
+@font-face{font-family:"S";src:url("../instagram-foundation/assets/SourceSerif4-normal.woff2") format("woff2");font-weight:200 900}
+@font-face{font-family:"S";src:url("../instagram-foundation/assets/SourceSerif4-italic.woff2") format("woff2");font-weight:200 900;font-style:italic}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#ece2d0}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;
+ background:radial-gradient(ellipse at 50% 70%,#f6efe2 0%,#ece2d0 55%,#dccdb2 100%)}
+#me{position:absolute;left:50%;bottom:0;height:1240px;transform:translateX(-50%);filter:drop-shadow(0 30px 40px rgba(60,40,10,.25))}
+.t{position:absolute;left:60px;right:60px;top:220px;text-align:center;font-family:S;font-weight:800;color:#0a223c;
+ text-shadow:0 6px 0 rgba(0,0,0,.12),0 14px 28px rgba(0,0,0,.18);line-height:.98;letter-spacing:-.01em;opacity:0}
+.t i{font-style:italic;font-weight:700;color:#a8790b}
+.icon{position:absolute;width:150px;display:flex;flex-direction:column;align-items:center;gap:8px;opacity:0}
+.bub{width:124px;height:124px;border-radius:50%;background:#fffdf7;border:4px solid #fdc202;box-shadow:0 14px 30px rgba(10,34,60,.25);display:flex;align-items:center;justify-content:center}
+.bub svg{width:68px;height:68px;stroke:#0a223c;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lab{font-family:M;font-weight:800;font-size:25px;letter-spacing:.03em;color:#0a223c;background:rgba(255,253,247,.9);padding:4px 10px;border-radius:8px;white-space:nowrap}
+#end{position:absolute;inset:0;background:radial-gradient(circle at 50% 30%,#123257,#0a223c 60%,#071a2f);opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px}
+#end img{height:700px;box-shadow:0 40px 80px rgba(0,0,0,.6);border-radius:4px}
+#end .a{font-family:M;font-weight:800;font-size:44px;letter-spacing:.14em;color:#fff}
+#end .b{font-family:M;font-weight:800;font-size:46px;color:#0a223c;background:#fdc202;padding:20px 44px;border-radius:999px}
+</style></head><body><div id="stage">
+<img id="me" src="me-half.png">
+<div id="icons"></div>
+<div class="t" id="t1" style="font-size:130px">WHAT'S<br>MY NICHE?</div>
+<div class="t" id="t2" style="font-size:96px">I hated being<br><i>boxed in.</i></div>
+<div class="t" id="t3" style="font-size:88px">Then I noticed I wasn't<br><i>finishing any of it.</i></div>
+<div class="t" id="t4" style="font-size:80px">How you do anything<br>is how you do<br><i>everything.</i></div>
+<div id="end"><img src="cover.png"><div class="a">OUT 23 JANUARY 2027</div><div class="b">Comment PLAN</div></div>
+</div>
+<script>
+const I={
+notebook:'<path d="M18 10h34a6 6 0 0 1 6 6v42a6 6 0 0 1-6 6H18z"/><path d="M18 10v54M10 20h14M10 32h14M10 44h14M10 56h14"/><path d="M32 26h16M32 36h16"/>',
+bulb:'<path d="M37 8a20 20 0 0 0-12 36c3 3 4 6 4 10h16c0-4 1-7 4-10A20 20 0 0 0 37 8z"/><path d="M29 62h16M31 70h12"/>',
+business:'<rect x="8" y="22" width="58" height="40" rx="6"/><path d="M26 22v-8h22v8M8 40h58"/>',
+course:'<rect x="10" y="12" width="54" height="36" rx="4"/><path d="M4 56h66"/><path d="M32 22l12 8-12 8z"/>',
+phone:'<rect x="20" y="4" width="34" height="66" rx="7"/><rect x="26" y="14" width="10" height="10"/><rect x="38" y="14" width="10" height="10"/><rect x="26" y="28" width="10" height="10"/><rect x="38" y="28" width="10" height="10"/>',
+freedom:'<path d="M37 66V30"/><path d="M37 30c-8-14-22-14-26-6 8 0 18 2 26 6zM37 30c8-14 22-14 26-6-8 0-18 2-26 6z"/><circle cx="37" cy="14" r="6"/>',
+app:'<rect x="10" y="10" width="22" height="22" rx="6"/><rect x="42" y="10" width="22" height="22" rx="6"/><rect x="10" y="42" width="22" height="22" rx="6"/><path d="M53 44v18M44 53h18"/>',
+monday:'<rect x="8" y="14" width="58" height="52" rx="6"/><path d="M8 28h58M22 8v12M52 8v12"/><path d="M22 52l7-14 8 10 8-10 7 14"/>'};
+const items=[['notebook','NOTEBOOK',30,850],['bulb','NEW IDEA',465,495],['business','BUSINESS IDEA',900,850],
+['course','ONLINE COURSE',90,650],['phone','SAVED SCREENSHOTS',840,650],['freedom','FREEDOM PLAN',250,530],['monday','NEW MONDAY',680,530]];
+const box=document.getElementById('icons');
+items.forEach(([k,l,x,y],n)=>{const d=document.createElement('div');d.className='icon';d.id='ic'+n;d.style.left=x+'px';d.style.top=y+'px';
+ d.innerHTML=`<div class="bub"><svg viewBox="0 0 74 74">${I[k]}</svg></div><div class="lab">${l}</div>`;box.appendChild(d)});
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+function fade(id,a,b,t,f=.35){const e=document.getElementById(id);let o=0;
+ if(t>=a&&t<b)o=Math.min(ease((t-a)/f),ease((b-t)/f));e.style.opacity=o;return o}
+window.DUR=21;
+window.render=function(t){
+ // titles
+ fade('t1',0,3.4,t);fade('t2',8.0,11.0,t);fade('t3',11.0,14.4,t);fade('t4',14.4,17.6,t);
+ const t1=document.getElementById('t1');t1.style.transform=`scale(${1+0.04*Math.sin(t*3)})`;
+ // icons: pop in one by one 3.4-8, float, then fall away 11-13 except the bulb which glows, everything gone at 17.6
+ items.forEach((it,n)=>{const e=document.getElementById('ic'+n);const s=3.4+n*0.55;
+  let p=ease((t-s)/0.35);let y=Math.sin(t*1.6+n)*10;let o=p;let sc=0.6+0.4*p;
+  if(n!==1&&t>11.2){const f=ease((t-11.2-n*0.12)/0.7);y+=f*700;o*=1-f;}
+  if(n===1&&t>11.2){sc*=1+0.25*ease((t-11.2)/0.6);}
+  if(t>17.2)o*=1-ease((t-17.2)/0.4);
+  if(t<8.0&&t>3.4&&n<8){} e.style.opacity=o;e.style.transform=`translateY(${y}px) scale(${sc})`;});
+ const me=document.getElementById('me');me.style.transform=`translateX(-50%) scale(${1+0.015*Math.sin(t*0.8)})`;
+ const end=document.getElementById('end');end.style.opacity=ease((t-17.6)/0.5);
+ const img=end.querySelector('img');img.style.transform=`scale(${0.92+0.08*ease((t-17.6)/0.8)})`;
+};
+render(0);
+</script></body></html>
