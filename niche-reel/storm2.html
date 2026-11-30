@@ -85,7 +85,7 @@ window.render=function(t){
   let p=eo((t-appear)/(n<3?0.6:0.35)); if(n<3&&t<0.6)p=Math.max(p,0.7+0.3*eo(t/0.6));
   let ang=n*(Math.PI*2/7)+2.75+t*(0.55+1.4*eio((t-8)/4))*(t<12?1:0); // orbit speeds up 8-12s, freezes at 12
   if(t>=12)ang=n*(Math.PI*2/7)+2.75+12*(0.55+1.4)-1.2;
-  const rx=470, ry=260, cy=HEAD.y;
+  const rx=470, ry=200, cy=HEAD.y-20;
   let x=HEAD.x+Math.cos(ang)*rx*p, y=cy+Math.sin(ang)*ry*p, z=Math.sin(ang);
   let rot=Math.cos(ang)*40, sc=(0.75+0.35*(z+1)/2)*p, op=p;
   // 12-15 box in: cards move to a rectangle around her
