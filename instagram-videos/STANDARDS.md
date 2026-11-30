@@ -1,0 +1,20 @@
+# Belinda's standards (learned 28–30 Nov 2026)
+
+| Area | Standard |
+|---|---|
+| Face | Exactly hers: short soft rounded chin, full soft jaw, her eyes and brows, warm golden-brown skin, her real fuller figure. No slimming, beautifying or filters. If an AI image changes the face, put her real face back (author-photo/face_swap_real.py). |
+| Words | Her own words verbatim (AUTHOR-BIO.md). Nothing invented about her life. Suggest edits, never apply them unasked. |
+| Look | One signature look from the official portrait (black coat with black fur collar, gold jewellery, bangles, cream armchair, warm room). Signature images: official portrait, standing/pointing (signature/pointing-realface.jpg), seated podcast (to make). |
+| Brand | Navy #0a223c, gold/yellow #fdc202, cream #f4eddc; real cover file; facts checked (Kindle £3.99 pre-order, paperback £9.99 coming soon, 23 Jan 2027, no hardback). |
+| Video | Cinematic and moving (gold standard: Museum Reel). No slideshow stills; something moves on every beat. Her voice with no music underneath; captions inside 230–1440 px. |
+| Design | Balanced, aligned layouts (text aligned to frames), clean branded backgrounds, warm skin tones (no ashy hands). |
+| Process | Explain before generating; agree acceptance criteria before building; run QA before showing her. |
+| AI | Used openly with the Instagram AI label; book images must show the real book. |
+
+## Credit rule (all paid tools)
+1. Agree plan and acceptance criteria before any paid generation.
+2. Build and approve mock-ups, plates and timings with free tools first.
+3. Check the price; run a short test (e.g. 5 s) before the full length.
+4. Fix in post with free tools (face, colour, text, timing); never regenerate to fix.
+5. Maximum two paid attempts per asset; if both fail, change the method.
+6. Log every paid run (tool, cost, result) in CREDIT-LOG.md.
