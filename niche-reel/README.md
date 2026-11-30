@@ -27,3 +27,8 @@ Audio by @farinafraatz
 #overthinking #booksuk #thelifeyoukeepplanning
 
 Build: `node render.js` → frames → ffmpeg (see git history).
+
+## v2: 3D "idea storm" (30 Nov), look B, 30 s
+Files: `storm-silent-9x16.mp4` (post this with Use Audio), `storm-PREVIEW-with-song.mp4` (preview only, song from author's screen recording; do not post), QA sheet `storm-qa.jpg`.
+Acceptance check (12 criteria):
+1 motion every beat: PASS (longest still 0.43 s) · 2 on-beat: built on a 0.585 s grid (103 BPM); final alignment depends on where the sound starts in Instagram: author to check by ear · 3 depth: PASS (arch, author, cards switching in front/behind) · 4/11 first frame: PASS (face, question and cards at frame 0) · 5 real face: PASS (signature image) · 6 text: safe zone PASS (lowest 1320 px); word count: 3 lines exceed 6 words (her approved story lines and the share line) · 7 brand/facts: PASS · 8 Museum-level: author to judge; lip-sync still to add · 9 length 30 s: PASS · 10 format: PASS · 12 one share CTA: PASS.
