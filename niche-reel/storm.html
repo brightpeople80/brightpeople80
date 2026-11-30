@@ -1,0 +1,108 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><style>
+@font-face{font-family:"M";src:url("../instagram-foundation/assets/Montserrat-normal.woff2") format("woff2");font-weight:100 900}
+@font-face{font-family:"S";src:url("../instagram-foundation/assets/SourceSerif4-normal.woff2") format("woff2");font-weight:200 900}
+@font-face{font-family:"S";src:url("../instagram-foundation/assets/SourceSerif4-italic.woff2") format("woff2");font-weight:200 900;font-style:italic}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#f1e6d1}
+#stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(ellipse at 50% 55%,#fbf6ec 0%,#f1e6d1 45%,#dcc7a3 100%)}
+#world{position:absolute;inset:0;transform-origin:50% 60%}
+#arch{position:absolute;left:50%;top:600px;width:900px;height:1400px;margin-left:-450px;border-radius:450px 450px 0 0;background:linear-gradient(180deg,#0a223c,#123257);box-shadow:0 0 0 10px #c9a227}
+#me{position:absolute;left:50%;bottom:0;width:1040px;margin-left:-480px;z-index:10;filter:drop-shadow(0 30px 50px rgba(0,0,0,.35));transform-origin:50% 100%}
+#cards{position:absolute;inset:0;perspective:1400px;transform-style:preserve-3d}
+.card{position:absolute;left:0;top:0;width:190px;height:190px;margin:-95px 0 0 -95px;border-radius:28px;background:#fffdf7;border:4px solid #c9a227;
+ box-shadow:0 24px 44px rgba(40,25,5,.32);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.card svg{width:70px;height:70px;stroke:#0a223c;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.card b{font-family:M;font-weight:800;font-size:19px;letter-spacing:.03em;color:#0a223c;text-align:center;line-height:1.1;padding:0 8px}
+#bulbglow{position:absolute;width:600px;height:600px;margin:-300px 0 0 -300px;border-radius:50%;background:radial-gradient(circle,rgba(253,194,2,.55),rgba(253,194,2,0) 65%);opacity:0;z-index:20}
+.t{position:absolute;left:50px;right:50px;top:250px;text-align:center;font-family:S;font-weight:800;color:#0a223c;line-height:1;letter-spacing:-.01em;opacity:0;z-index:30;text-shadow:0 8px 24px rgba(255,250,240,.9)}
+.t i{font-style:italic;font-weight:700;color:#a8790b}
+#word{position:absolute;left:0;right:0;top:300px;text-align:center;font-family:M;font-weight:900;font-size:110px;letter-spacing:-.01em;color:#0a223c;opacity:0;z-index:30}
+#end{position:absolute;inset:0;z-index:40;opacity:0;background:radial-gradient(circle at 50% 40%,#123257,#0a223c 60%,#071a2f);perspective:1600px}
+#book{position:absolute;left:50%;top:330px;width:520px;height:780px;margin-left:-260px;transform-style:preserve-3d}
+#book .f{position:absolute;inset:0;background:url(cover.png) center/cover;border-radius:3px 8px 8px 3px;box-shadow:0 40px 80px rgba(0,0,0,.55);backface-visibility:hidden}
+#book .s{position:absolute;left:0;top:0;width:60px;height:780px;background:linear-gradient(90deg,#071a2f,#0f2f55);transform-origin:0 50%;transform:rotateY(-90deg)}
+#book .p{position:absolute;right:0;top:6px;width:56px;height:768px;background:repeating-linear-gradient(90deg,#f7f1e3 0 2px,#e9dfc8 2px 3px);transform-origin:100% 50%;transform:rotateY(90deg) translateX(0)}
+.e1{position:absolute;left:0;right:0;top:1180px;text-align:center;font-family:M;font-weight:800;font-size:46px;letter-spacing:.16em;color:#fdc202;opacity:0}
+.e2{position:absolute;left:90px;right:90px;top:1270px;text-align:center;font-family:S;font-weight:700;font-size:56px;line-height:1.15;color:#fff;opacity:0}
+.e2 i{color:#fdc202}
+#spark{position:absolute;inset:0;z-index:25;pointer-events:none}
+.dot{position:absolute;border-radius:50%;background:#e0ad1a}
+</style></head><body><div id="stage"><div id="world">
+<div id="arch"></div>
+<div id="cards"></div>
+<img id="me" src="pointing-cut.png">
+<div id="bulbglow"></div>
+<div id="spark"></div>
+</div>
+<div class="t" id="t0" style="font-size:132px">WHAT'S<br><i>MY NICHE?</i></div>
+<div id="word"></div>
+<div class="t" id="t1" style="font-size:100px">I hated being<br><i>boxed in.</i></div>
+<div class="t" id="t2" style="font-size:86px">Then I noticed I wasn't<br><i>finishing any of it.</i></div>
+<div class="t" id="t3" style="font-size:82px">How you do anything<br>is how you do<br><i>everything.</i></div>
+<div id="end"><div id="book"><div class="s"></div><div class="p"></div><div class="f"></div></div>
+<div class="e1" id="e1">OUT 23 JANUARY 2027</div>
+<div class="e2" id="e2">Send this to the friend with a<br><i>new business idea every week.</i></div></div>
+</div>
+<script>
+const B=0.585; // beat length (s), measured ~103 BPM
+const I={
+notebook:'<path d="M18 10h34a6 6 0 0 1 6 6v42a6 6 0 0 1-6 6H18z"/><path d="M18 10v54M10 20h14M10 32h14M10 44h14M10 56h14"/><path d="M32 26h16M32 36h16"/>',
+bulb:'<path d="M37 8a20 20 0 0 0-12 36c3 3 4 6 4 10h16c0-4 1-7 4-10A20 20 0 0 0 37 8z"/><path d="M29 62h16M31 70h12"/>',
+business:'<rect x="8" y="22" width="58" height="40" rx="6"/><path d="M26 22v-8h22v8M8 40h58"/>',
+course:'<rect x="10" y="12" width="54" height="36" rx="4"/><path d="M4 56h66"/><path d="M32 22l12 8-12 8z"/>',
+phone:'<rect x="20" y="4" width="34" height="66" rx="7"/><rect x="26" y="14" width="10" height="10"/><rect x="38" y="14" width="10" height="10"/><rect x="26" y="28" width="10" height="10"/><rect x="38" y="28" width="10" height="10"/>',
+freedom:'<path d="M37 66V30"/><path d="M37 30c-8-14-22-14-26-6 8 0 18 2 26 6zM37 30c8-14 22-14 26-6-8 0-18 2-26 6z"/><circle cx="37" cy="14" r="6"/>',
+monday:'<rect x="8" y="14" width="58" height="52" rx="6"/><path d="M8 28h58M22 8v12M52 8v12"/><path d="M22 52l7-14 8 10 8-10 7 14"/>'};
+const items=[['bulb','NEW IDEA'],['notebook','NOTEBOOK'],['business','BUSINESS IDEA'],['course','ONLINE COURSE'],['phone','SAVED SCREENSHOTS'],['freedom','FREEDOM PLAN'],['monday','NEW MONDAY']];
+const box=document.getElementById('cards'),cards=[];
+items.forEach(([k,l])=>{const d=document.createElement('div');d.className='card';d.innerHTML=`<svg viewBox="0 0 74 74">${I[k]}</svg><b>${l}</b>`;box.appendChild(d);cards.push(d)});
+// sparks
+const sp=document.getElementById('spark'),dots=[];for(let i=0;i<34;i++){const d=document.createElement('div');d.className='dot';const s=3+((i*37)%7);d.style.width=d.style.height=s+'px';sp.appendChild(d);dots.push({d,x:(i*197)%1080,y:(i*331)%1500+200,v:20+(i*13)%40,s})}
+const cl=x=>x<0?0:x>1?1:x, eo=x=>1-Math.pow(1-cl(x),3), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+function show(id,a,b,t,f=.18){const e=document.getElementById(id);let o=0;if(t>=a&&t<b)o=Math.min(eo((t-a)/f),eo((b-t)/f));e.style.opacity=o;return o}
+const HEAD={x:575,y:1010}; // her head centre in stage px
+window.DUR=30;
+window.render=function(t){
+ const beat=t/B, ph=beat-Math.floor(beat), pulse=Math.exp(-ph*6); // decays after each beat
+ // camera: slow push in + beat bump
+ const world=document.getElementById('world');
+ const push=1+0.06*eio(t/12)-0.03*eio((t-15)/4);
+ world.style.transform=`scale(${push+0.008*pulse}) translateY(${-8*Math.sin(t*0.6)}px)`;
+ document.getElementById('arch').style.transform=`translateY(${10*Math.sin(t*0.5)}px)`;
+ const me=document.getElementById('me');me.style.transform=`scale(${1+0.012*pulse}) rotate(${0.6*Math.sin(t*1.3)}deg)`;
+ // titles
+ const o0=t<2.6?Math.min(1,eo((2.6-t)/.2)):0;document.getElementById('t0').style.opacity=o0;
+ document.getElementById('t0').style.transform=`scale(${1+0.04*pulse})`;
+ const words=['Business ideas.','Courses.','Plans.','Notebooks.'];
+ const w=document.getElementById('word');
+ if(t>=8.2&&t<12.1){const k=Math.min(3,Math.floor((t-8.2)/(B*1.66)));w.textContent=words[k];const lt=(t-8.2)-k*B*1.66;w.style.opacity=eo(lt/.1);w.style.transform=`scale(${1.25-0.25*eo(lt/.25)})`}else w.style.opacity=0;
+ show('t1',12.2,15.2,t);show('t2',15.3,19.2,t);show('t3',19.3,23.0,t);
+ // cards
+ cards.forEach((c,n)=>{
+  const appear=(n===0?0:n<3?0:2.0+(n-2)*B*2); // first three already bursting at frame 0
+  let p=eo((t-appear)/(n<3?0.6:0.35)); if(n<3&&t<0.6)p=Math.max(p,0.7+0.3*eo(t/0.6));
+  let ang=n*(Math.PI*2/7)+t*(0.55+1.4*eio((t-8)/4))*(t<12?1:0); // orbit speeds up 8-12s, freezes at 12
+  if(t>=12)ang=n*(Math.PI*2/7)+12*(0.55+1.4)-1.2;
+  const rx=360, ry=150, cy=HEAD.y-330;
+  let x=HEAD.x+Math.cos(ang)*rx*p, y=cy+Math.sin(ang)*ry*p, z=Math.sin(ang);
+  let rot=Math.cos(ang)*40, sc=(0.75+0.35*(z+1)/2)*p, op=p;
+  // 12-15 box in: cards move to a rectangle around her
+  if(t>=12){const bx=[[230,720],[575,600],[920,720],[150,1080],[960,1080],[230,1450],[920,1450]][n];const k=eio((t-12.1)/0.9);x=x+(bx[0]-x)*k;y=y+(bx[1]-y)*k;rot=rot*(1-k);sc=sc+(1.05-sc)*k;z=1}
+  // 15.2 shatter: all but bulb fly out and fall
+  if(t>=15.2&&n!==0){const k=(t-15.2);const dir=(x-HEAD.x)/Math.abs(x-HEAD.x||1);x+=dir*700*eo(k/1.2);y+=-200*eo(k/.5)+1400*k*k*0.5;rot+=dir*220*k;op*=1-cl((k-0.6)/0.8)}
+  // bulb: after 15.2 moves above her head and glows; 22.4 flies to camera
+  if(n===0&&t>=15.2){const k=eio((t-15.2)/0.8);x=x+(575-x)*k;y=y+(660-y)*k;sc=sc+(1.5-sc)*k;rot*=1-k;z=1;
+    if(t>=22.4){const f=eio((t-22.4)/0.7);sc*=1+6*f;op*=1-cl((t-22.9)/0.3)}}
+  if(t>=23)op=0;
+  c.style.transform=`translate(${x}px,${y}px) rotateY(${rot}deg) rotateZ(${rot*0.15}deg) scale(${sc})`;
+  c.style.opacity=op; c.style.zIndex=z>0?15:5;
+ });
+ const bg=document.getElementById('bulbglow');const g=t>=15.4&&t<23?eo((t-15.4)/.6)*(0.7+0.3*pulse):0;bg.style.opacity=g;bg.style.left='575px';bg.style.top='660px';
+ dots.forEach((o,i)=>{const yy=(o.y-o.v*t*3)%1700;o.d.style.transform=`translate(${o.x+20*Math.sin(t+i)}px,${yy<0?yy+1700:yy}px)`;o.d.style.opacity=(t<15?0.5:0.8)*(0.5+0.5*Math.sin(t*2+i))});
+ // end: book
+ const end=document.getElementById('end');const eO=eo((t-22.8)/0.35)*(1-eo((t-29.55)/0.45));end.style.opacity=eO;
+ const bk=document.getElementById('book');const r=-35+35*eio((t-23)/2.2)+6*Math.sin(t*1.2)*cl((t-25)/1);bk.style.transform=`rotateY(${r}deg) rotateX(${4*Math.sin(t*0.9)}deg) scale(${0.85+0.15*eo((t-22.9)/0.8)+0.01*pulse})`;
+ show('e1',23.8,30.5,t,.3);show('e2',26.4,30.5,t,.3);
+};
+render(0);
+</script></body></html>
