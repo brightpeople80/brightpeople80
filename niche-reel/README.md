@@ -41,3 +41,8 @@ Files: `storm2-silent-9x16.mp4` (post with Use Audio), `storm2-PREVIEW-with-song
 Changes: photo = official author portrait (background removed, real face, no AI face); larger, face in the upper half; camera framings cut on beats (medium 0 s, wide 2.3 s, close-up 8.2 s, wide 12.1 s, medium 15.2 s, close 19.2 s); persistent "What's my niche?" header; no bounce; cards pass in front/behind; share CTA.
 QA: format PASS · safe zone PASS (lowest 1384 px) · loudness PASS · longest still 0.43 s PASS · face vs official (normalised crops) cheek 0.0%, jaw +0.5%, length 0.0% PASS · framings 6 PASS.
 Still open: real hand/body movement and lip-sync (criterion 14) need ElevenLabs paid plan (still free) or HeyGen after 26 Dec; beat alignment to be checked by ear.
+
+## v3.1 (30 Nov): beat-snapped with HyperFrames beat detection
+Beats: `hyperframes beats` on the author's recording → 100.9 BPM, beat every 0.59 s, first beat 0.49 s (`ref/beats.json`). Every designed event moved onto the beat grid and the render time-warped so design beats land on measured beats (`WARP=ref/beats.json`).
+Files: `storm3-silent-9x16.mp4` (post with Use Audio; set the sound to start at its beginning), `storm3-PREVIEW-with-song.mp4`, `storm3-qa.jpg`.
+QA: all automatic checks PASS (safe zone 1384 px, longest still 0.47 s). Beat check: shatter and book reveal within 15 ms of the beat; camera moves start on the beat and peak ~0.12 s later (0.3 s ease).
