@@ -35,3 +35,9 @@ Acceptance check (12 criteria):
 
 ### v2.1 (30 Nov): "What's my niche?" stays as a header throughout; no bounce on her photo (only a slow push-in); cards truly pass in front of and behind her; overlaps fixed. CTA changed to the share line. Caption draft with "niche" for search:
 What's my niche? I used to hate that question. / Business ideas, online courses, new notebooks, a folder full of saved screenshots… I never had a niche problem. I had a finishing problem. / How you do anything is how you do everything. / That's what my book is about. The Life You Keep Planning, out 23 January 2027. / Send this to the friend with a new business idea every week. / Audio by @farinafraatz / #niche #multipassionate #overthinking #booksuk #thelifeyoukeepplanning
+
+## v3 (30 Nov): official portrait, hips-up, camera framings
+Files: `storm2-silent-9x16.mp4` (post with Use Audio), `storm2-PREVIEW-with-song.mp4` (preview only), `storm2-qa.jpg`.
+Changes: photo = official author portrait (background removed, real face, no AI face); larger, face in the upper half; camera framings cut on beats (medium 0 s, wide 2.3 s, close-up 8.2 s, wide 12.1 s, medium 15.2 s, close 19.2 s); persistent "What's my niche?" header; no bounce; cards pass in front/behind; share CTA.
+QA: format PASS · safe zone PASS (lowest 1384 px) · loudness PASS · longest still 0.43 s PASS · face vs official (normalised crops) cheek 0.0%, jaw +0.5%, length 0.0% PASS · framings 6 PASS.
+Still open: real hand/body movement and lip-sync (criterion 14) need ElevenLabs paid plan (still free) or HeyGen after 26 Dec; beat alignment to be checked by ear.
