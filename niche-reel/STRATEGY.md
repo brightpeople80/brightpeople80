@@ -15,3 +15,6 @@ Official portrait: cheek 1.46, jaw 1.18, height 1.80. Video image: cheek 1.56 (+
 ## New acceptance criteria
 13 face ratios within 2% of the official portrait · 14 real body/hand movement (AI image-to-video) and lip-sync on selected lyric lines · 15 framing hips-up, face in the upper half · 16 at least 3 framings.
 Blocked on: ElevenLabs paid plan (still free on 30 Nov) or HeyGen credits after 26 Dec. Credit rule: 5 s test first.
+
+## Correction (30 Nov, later)
+The face measurement above was flawed: the landmark detector gives 5–10% different ratios for the SAME photo depending on crop. Re-measured with identical normalised face crops: previous pointing image vs official = cheek +1.1%, jaw +1.4%, length -0.7% (close, not 7–13%). The fuller look came mainly from the AI image's head angle, lighting and neck/shoulders, not face shape. New version (storm2) uses the official portrait directly: cheek 0.0%, jaw +0.5%, length 0.0% → criterion 13 PASS.
