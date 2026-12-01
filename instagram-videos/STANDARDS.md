@@ -18,3 +18,7 @@
 4. Fix in post with free tools (face, colour, text, timing); never regenerate to fix.
 5. Maximum two paid attempts per asset; if both fail, change the method.
 6. Log every paid run (tool, cost, result) in CREDIT-LOG.md.
+
+## Posting rule (Belinda, 1 Dec 2026)
+- Prompt Belinda before posting, scheduling or changing any post. Show her the final file, caption, time and method (Metricool or her phone), and wait for her clear "yes".
+- An approved caption or a "post this" is not approval of the method or the final file. Ask again whenever a change is made (e.g. volume, file swap).
