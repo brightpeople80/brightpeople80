@@ -1,4 +1,4 @@
-# Tomorrow's Reel: Tuesday 1 December, 7-8 pm
+# Tomorrow's Reel: Wednesday 2 December, 7-8 pm (moved: her "Stop forcing yourself into one niche" Reel posts Tue)
 
 1. Save `1-POST-THIS-niche-reel.mp4` to your phone (it has no sound).
 2. In Instagram, open the @farinafraatz "What Is a Niche" post → tap the sound → **Use Audio**.
