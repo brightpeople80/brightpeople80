@@ -31,4 +31,4 @@ Single source for every bio, caption, Highlight and end card. Written by Belinda
 - Independently published (copyright page).
 
 ## Author contact (verified 1 Dec 2026)
-- Author email: brightwrites@gmail.com (created by Belinda 1 Dec 2026). Use this in public places (Instagram contact button, website, Amazon Author Central, press). Never use her personal email publicly.
+- Author email: belindabrightnauthor@gmail.com (created by Belinda 1 Dec 2026; replaces brightwrites@gmail.com, which was not set up). Use this in public places (Instagram contact button, website, Amazon Author Central, press). Never use her personal email publicly.
