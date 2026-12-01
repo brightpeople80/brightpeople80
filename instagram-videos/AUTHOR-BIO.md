@@ -29,3 +29,6 @@ Single source for every bio, caption, Highlight and end card. Written by Belinda
 - That shift became the SELECT method.
 - Writes for people who see many possibilities but struggle to choose one. Message: you don't need perfect circumstances to begin.
 - Independently published (copyright page).
+
+## Author contact (verified 1 Dec 2026)
+- Author email: brightwrites@gmail.com (created by Belinda 1 Dec 2026). Use this in public places (Instagram contact button, website, Amazon Author Central, press). Never use her personal email publicly.
