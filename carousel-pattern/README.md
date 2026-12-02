@@ -5,3 +5,6 @@ Rebuilt 29 Nov from Belinda's AI-made draft (same wording, same order), fixing: 
 Note: "Planning can become a sophisticated form of procrastination" is social copy, not a quote from the book.
 
 Build: `node render.js` → out/slide-1..7 (saved as JPG). Overview: out/overview.jpg.
+
+## 4-slide version (2 Dec)
+Belinda: 4 slides maximum. out4/ = original slides 1, 2, 5, 7 renumbered 1/4-4/4 (slides4.html, render4.js). Dropped: 3 The pattern, 4 My story, 6 Try this today.
