@@ -30,3 +30,8 @@ All times UK. **Who:** C = Claude (strategist), B = Belinda (author).
 | Fri 23 Jan 2027 | **Launch day** | — | — |
 
 Every video action ends with: `tools/qa_check.py` + frame review + QA log entry in `QA-ACCEPTANCE.md`.
+
+## Parked until the paperback is available (Belinda, 2 Dec 2026)
+- Order an author proof copy once the paperback is live (KDP Bookshelf → paperback → Request printed proof).
+- Then make: unboxing Reel ("holding my book for the first time"); open-book POV Reels with one highlighted line (idea from @bookbins style); real book photos for launch week.
+- Not before: no manuscript text or printed copy is being used for this now.
