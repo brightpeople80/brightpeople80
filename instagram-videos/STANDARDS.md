@@ -22,3 +22,6 @@
 ## Posting rule (Belinda, 1 Dec 2026)
 - Prompt Belinda before posting, scheduling or changing any post. Show her the final file, caption, time and method (Metricool or her phone), and wait for her clear "yes".
 - An approved caption or a "post this" is not approval of the method or the final file. Ask again whenever a change is made (e.g. volume, file swap).
+
+## Carousel rule (Belinda, 2 Dec 2026)
+- Before posting any carousel, research what is trending in her genre first and show her the findings.
