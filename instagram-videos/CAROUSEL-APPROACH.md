@@ -38,3 +38,6 @@ Evidence is mixed: FeedHive (Nov 2026) found 4-5 slides consistent; Socialinside
 
 ## How we judge (72 h and 7 days)
 Non-follower reach, shares (sends), saves, profile visits, follows, website/Amazon clicks. Target for the next 3 carousels: at least 1 save and 1 share each, and reach above 20.
+
+## Last-slide template (approved 2 Dec, "much better")
+Hook question that makes them think of a friend (e.g. "Know someone with 10 ideas and 0 finished?") + cover + "Kindle £3.99 pre-order now / Paperback £9.99 coming soon / Out 23 Jan 2027" + website + gold button "SEND THIS TO THEM" + "Follow @thel.ifeyoukeepplanning for one finishing tool every week". Promise = post at least one Tool carousel a week.
