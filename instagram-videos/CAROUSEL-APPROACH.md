@@ -41,3 +41,4 @@ Non-follower reach, shares (sends), saves, profile visits, follows, website/Amaz
 
 ## Last-slide template (approved 2 Dec, "much better")
 Hook question that makes them think of a friend (e.g. "Know someone with 10 ideas and 0 finished?") + cover + "Kindle £3.99 pre-order now / Paperback £9.99 coming soon / Out 23 Jan 2027" + website + gold button "SEND THIS TO THEM" + "Follow @thel.ifeyoukeepplanning for one finishing tool every week". Promise = post at least one Tool carousel a week.
+- Visuals: every slide gets a simple graphic in brand colours (diagram, icon scene, scale, funnel), not text only (Belinda, 2 Dec).
