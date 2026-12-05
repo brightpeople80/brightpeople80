@@ -34,3 +34,6 @@ Agreed by Belinda 2 Dec: test whether Reels work on her account; if not, pull ba
 | 2 Dec 20:19 Reel, no caption | 10 | 9 | 0.3x | 0 | 0 | 1 comment |
 | 2 Dec 20:56 idea-filter carousel (music) | 7 | 11 | 0.2x | 0 | 0 | hashtag typo |
 Learning: two posts 40 min apart + a missing caption split the evening; no posts 3-5 Dec. Nothing yet meets the keep rule. Consistency (one post a day, captioned) is the first fix.
+
+## 5 Dec
+Belinda: the niche video is her "Stop forcing yourself into one niche" Reel (posted 1 Dec, https://www.instagram.com/reel/DgazxlOPIg9/). The Idea Storm niche Reel (storm4) is set aside as a backup; do not post it unless she asks.
