@@ -26,3 +26,11 @@ Agreed by Belinda 2 Dec: test whether Reels work on her account; if not, pull ba
 - Mon 7 Dec: week 1 review (already scheduled)
 - Mon 14 Dec: week 2 review (already scheduled)
 - Wed 23 Dec: final decision
+
+## 72-hour check (Sat 5 Dec; Windsor data, may lag)
+| Post | Views | Reach | vs typical (29) | Shares | Saves | Note |
+|---|---|---|---|---|---|---|
+| 1 Dec Chapter-2 niche Reel (Use Audio) | 39 | 17 | 1.3x | 0 | 0 | 64% skip at 3 s |
+| 2 Dec 20:19 Reel, no caption | 10 | 9 | 0.3x | 0 | 0 | 1 comment |
+| 2 Dec 20:56 idea-filter carousel (music) | 7 | 11 | 0.2x | 0 | 0 | hashtag typo |
+Learning: two posts 40 min apart + a missing caption split the evening; no posts 3-5 Dec. Nothing yet meets the keep rule. Consistency (one post a day, captioned) is the first fix.
