@@ -26,3 +26,4 @@
 ## Carousel rule (Belinda, 2 Dec 2026)
 - Before posting any carousel, research what is trending in her genre first and show her the findings.
 - Sounds: never default to generic calm music. Pick a currently trending sound that suits the topic, check it in the app, and show Belinda the choice.
+- No repeats: never post the same video, or the same topic with the same sound, twice. Before suggesting a post, check what is already on her grid (Windsor list + her screenshots). Niche topic: done (1 Dec Reel).
