@@ -27,3 +27,9 @@
 - Before posting any carousel, research what is trending in her genre first and show her the findings.
 - Sounds: never default to generic calm music. Pick a currently trending sound that suits the topic, check it in the app, and show Belinda the choice.
 - No repeats: never post the same video, or the same topic with the same sound, twice. Before suggesting a post, check what is already on her grid (Windsor list + her screenshots). Niche topic: done (1 Dec Reel).
+
+## Account status (checked 6 Dec 2026)
+- Restriction 29 Nov - 29 Dec 2026: cannot send DMs ("prohibited commercial practices" flag). No DM-based CTAs ("Comment X and I'll DM you") until it ends.
+- Recommendation eligibility: OK (green). Content removals: OK. Features: OK.
+- Monetisation: "Established presence" not met (new account) - affects Instagram money tools only, not reach.
+- Lower-risk habits: no VPN, no raw URLs in captions ("link in bio"), bio link to Amazon UK until a proper domain exists, max 1-2 posts a day, fewer "pre-order" lines.
