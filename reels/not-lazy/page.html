@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"M";src:url("../../instagram-foundation/assets/Montserrat-normal.woff2") format("woff2");font-weight:100 900}
+@font-face{font-family:"S";src:url("../../instagram-foundation/assets/SourceSerif4-normal.woff2") format("woff2");font-weight:200 900}
+@font-face{font-family:"S";src:url("../../instagram-foundation/assets/SourceSerif4-italic.woff2") format("woff2");font-weight:200 900;font-style:italic}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#0a223c}
+#plate{position:absolute;inset:0;background:url(plate-B.png) center/cover}
+#me{position:absolute;left:50%;bottom:0;width:1150px;margin-left:-575px}
+.t{position:absolute;left:70px;right:70px;top:230px;text-align:center;font-family:S;font-weight:700;color:#0a223c;line-height:1.02;text-shadow:0 6px 24px rgba(255,250,240,.9)}
+.t i{color:#a8790b;font-style:italic}
+.badge{position:absolute;top:120px;left:50%;transform:translateX(-50%);background:#fdc202;color:#0a223c;font-family:M;font-weight:900;font-size:30px;letter-spacing:.06em;padding:12px 24px;border-radius:12px}
+#end{position:absolute;inset:0;background:radial-gradient(circle at 50% 35%,#123257,#0a223c 60%,#071a2f);display:none}
+#end img{position:absolute;left:50%;top:330px;height:640px;transform:translateX(-50%);box-shadow:0 40px 80px rgba(0,0,0,.55)}
+.e{position:absolute;left:80px;right:80px;text-align:center;font-family:M;color:#fff}
+</style></head><body>
+<div id="plate"></div><img id="me" src="portrait-hips.png">
+<div class="badge">49 DAYS TO LAUNCH</div>
+<div class="t" id="t1" style="font-size:120px">You're not<br><i>lazy.</i></div>
+<div class="t" id="t2" style="font-size:92px;display:none">You're scared of<br><i>getting it wrong.</i></div>
+<div class="t" id="t3" style="font-size:80px;display:none">So you plan.<br>And plan.<br><i>And plan.</i></div>
+<div id="end"><div class="e" style="top:150px;font-family:S;font-weight:700;font-size:72px">Start rough.<br><span style="color:#fdc202;font-style:italic">Finish one thing.</span></div>
+<img src="cover.png">
+<div class="e" style="top:1020px;font-weight:800;font-size:34px;color:#fdc202;letter-spacing:.05em">KINDLE £3.99 · OUT 23 JANUARY 2027</div>
+<div class="e" style="top:1080px;font-weight:600;font-size:30px;opacity:.9">Paperback £9.99 coming soon · link in bio</div>
+<div class="e" style="top:1170px;background:#fdc202;color:#0a223c;border-radius:18px;padding:28px 10px;font-weight:900;font-size:33px">➤ SEND THIS TO SOMEONE WHO NEEDS IT</div>
+</div>
+<script>
+window.show=function(n){['t1','t2','t3'].forEach((id,i)=>document.getElementById(id).style.display=(i+1===n)?'block':'none');document.getElementById('end').style.display=n===4?'block':'none';document.querySelector('.badge').style.display=n===4?'none':'block'};
+</script></body></html>

@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"M";src:url("../../instagram-foundation/assets/Montserrat-normal.woff2") format("woff2");font-weight:100 900}
+@font-face{font-family:"S";src:url("../../instagram-foundation/assets/SourceSerif4-normal.woff2") format("woff2");font-weight:200 900}
+@font-face{font-family:"S";src:url("../../instagram-foundation/assets/SourceSerif4-italic.woff2") format("woff2");font-weight:200 900;font-style:italic}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#0a223c}
+#bg{position:absolute;inset:-60px;background-size:cover;background-position:center;filter:blur(40px) brightness(.55)}
+#ph{position:absolute;left:0;top:560px;width:1080px;height:1080px;background-size:cover;background-position:center;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.cap{position:absolute;left:60px;right:60px;top:190px;background:#fffdf7;color:#0a223c;border-radius:22px;padding:40px 44px;font-family:S;font-weight:700;font-size:62px;line-height:1.12;text-align:center;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.cap i{color:#a8790b;font-style:italic}
+.badge{position:absolute;top:90px;left:50%;transform:translateX(-50%);background:#fdc202;color:#0a223c;font-family:M;font-weight:900;font-size:28px;letter-spacing:.06em;padding:10px 22px;border-radius:10px}
+#end{position:absolute;inset:0;background:radial-gradient(circle at 50% 35%,#123257,#0a223c 60%,#071a2f);display:none}
+#end img{position:absolute;left:50%;top:420px;height:600px;transform:translateX(-50%);box-shadow:0 40px 80px rgba(0,0,0,.55)}
+.e{position:absolute;left:80px;right:80px;text-align:center;font-family:M;color:#fff}
+</style></head><body>
+<div id="bg"></div><div id="ph"></div>
+<div class="badge" id="badge">49 DAYS TO LAUNCH</div>
+<div class="cap" id="cap"></div>
+<div id="end">
+<div class="e" style="top:150px;font-family:S;font-weight:700;font-size:70px;line-height:1.1">So I wrote the book<br><span style="color:#fdc202;font-style:italic">about finishing.</span></div>
+<img src="cover.png">
+<div class="e" style="top:1070px;font-weight:800;font-size:34px;color:#fdc202;letter-spacing:.05em">KINDLE £3.99 · OUT 23 JANUARY 2027</div>
+<div class="e" style="top:1130px;font-weight:600;font-size:30px;opacity:.9">Paperback £9.99 coming soon · link in bio</div>
+<div class="e" style="top:1220px;background:#fdc202;color:#0a223c;border-radius:18px;padding:28px 10px;font-weight:900;font-size:33px">➤ SEND THIS TO YOUR BOOK-BUYING FRIEND</div>
+</div>
+<script>
+window.show=function(img,html){if(img){document.getElementById('bg').style.backgroundImage=`url(${img})`;document.getElementById('ph').style.backgroundImage=`url(${img})`;}
+ const c=document.getElementById('cap');c.innerHTML=html||'';c.style.display=html?'block':'none';
+ const end=!img;document.getElementById('end').style.display=end?'block':'none';document.getElementById('badge').style.display=end?'none':'block'};
+</script></body></html>
