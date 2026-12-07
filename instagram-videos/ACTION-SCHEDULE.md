@@ -19,7 +19,12 @@ All times UK. **Who:** C = Claude (strategist), B = Belinda (author).
 | **Sat 28 Nov, 20:20** | Talking-photo Reel "56 days until launch" (story version, AI label on) published via Metricool, post id 445773927 | auto | ✅ Scheduled
 | **Wed 2 Dec, 10:00** (proposed) | Museum **Reel** as a Trial Reel (after the fix passes QA), then share to feed | B approves → C schedules | Waiting for approval |
 | Mon 30 Nov | Weekly traffic review 1 | C | ✅ Done (see TRAFFIC-PLAN.md) |
-| Mon 7 Dec, Mon 14 Dec | Weekly traffic reviews 2 and 3 | C | Planned |
+| Mon 7 Dec | Weekly traffic review 2 | C | ✅ Done (see TRAFFIC-PLAN.md) |
+| Mon 14 Dec | Weekly traffic review 3 | C | Planned |
+| Mon 7 Dec, 19:00 | "Don't wait for January" carousel (Metricool auto) | auto | ✅ Scheduled |
+| Mon 7 Dec, ~19:30 | "Don't wait for January" 10 s Reel as a Story + Amazon link sticker (reminder 18:00) | B | To do |
+| Daily 8-14 Dec | One post a day: real-footage Reels + one tool carousel; Story with link sticker | B + C | Planned |
+| This week | Bio: add "One finishing tool every week"; pins About me / Museum Reel / 56 days; bio link to Amazon UK while restricted | B | To do |
 | Tue 1 or Wed 2 Dec, evening | Post "What's my niche?" Reel (v3, beat-snapped) from phone with Use Audio + AI label | B | Ready, waiting for author |
 | Thu 3 Dec, 10:00 | "Planning or procrastinating?" carousel | C schedules | Waiting for approval |
 | Daily from 1 Dec | Stories with link sticker for each post; reply to comments in first hour; 10 comments; follow 5 | B | To do |

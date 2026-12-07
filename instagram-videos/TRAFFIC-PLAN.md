@@ -86,3 +86,30 @@ What drove follows and profile visits: the personal "About me" story (real photo
 4. Carousels for saves, not reach: "Planning or procrastinating?" Thu 3 Dec 10:00 (approval pending).
 5. Engagement every day: reply to every comment within the first hour; 10 comments on similar accounts; follow 5 reader accounts.
 6. Targets kept for now; re-assessed on Mon 7 Dec.
+
+## Weekly review 2: Mon 7 Dec 2026, 14:00 (day 10 of 14)
+Data: Windsor.ai (Instagram insights) and Metricool, pulled 7 Dec 14:00. Small numbers: directional only.
+
+| Measure | 30 Nov | 7 Dec | 14-day target | Progress |
+|---|---|---|---|---|
+| Followers | 14 | **20** | 100 | 20% |
+| Non-follower reach (daily sum, 30 Nov-6 Dec) | 85 (week 1) | **149** | 2,000 | 7% |
+| Profile visits (feed posts only; Reels not reported) | 6 | 8 (About me) | 150 | 5% |
+| Saves / shares (all posts, lifetime) | 1 / 1 | 1 / 1 | - | no change |
+| Pre-orders | not visible to us | - | 10 | check KDP |
+
+Posts this week (6): 30 Nov Planning Trap carousel + "smarter outfit" Reel; 1 Dec niche Reel; 2 Dec idea-filter carousel (music) + uncaptioned Reel; 5 Dec bookshelf Reel. Metricool: 2 Dec silent idea-filter carousel published then deleted by author; 7 Dec "Don't wait for January" carousel scheduled 19:00.
+
+### What drove reach and follows
+- Reach follows posting: non-follower reach was 26-36 on post days and 5 on the no-post days (3-4 Dec).
+- Best this week: the bookshelf Reel (her real footage + trending sound), 57 reach, 2.2x typical. Real footage beats designed slides on this account.
+- Follows/profile visits still come from the About me post (8 visits, 1 follow). Most posts still reach strangers (80%+ non-followers on post days) but few follow: the profile needs a reason to follow (bio line "One finishing tool every week" and pins: About me, Museum Reel, 56 days).
+- Carousels: 0 saves so far on all four. Two posts 40 min apart on 2 Dec split reach.
+- Account: DM restriction until 29 Dec (no DM CTAs); recommendation eligibility OK.
+
+### Adjustments for 8-14 Dec (existing content only)
+1. Post every day, one post a day, no gaps (gaps cost reach). Never two posts within the same evening.
+2. Lead with real-footage Reels + trending sound (the bookshelf format); keep one tool carousel a week.
+3. Ready to use: "Don't wait for January" 10 s Reel (update dates; Story tonight), FOMO carousel (hold for ~29 Dec), book advert Reel (after the voice line is re-recorded), Idea Storm Reel (backup only).
+4. Profile: add "One finishing tool every week" to the bio; pin About me, Museum Reel, 56 days; bio link to Amazon UK while restricted.
+5. Every post: share to Story with a link sticker; reply to comments in the first hour.
