@@ -49,3 +49,4 @@ Belinda: the niche video is her "Stop forcing yourself into one niche" Reel (pos
 - 7 Dec 19:39: Belinda chose to post with music from her phone. Metricool 19:40 copy turned into a draft (cancelled). The stuck 19:00 post (457238612) cannot be edited; if it ever appears, delete the duplicate.
 - 7 Dec 19:47: the stuck 19:00 post DID publish (silent): https://www.instagram.com/p/DgqMV4DijPP/. Belinda was posting a music version by phone; one must be deleted if both exist.
 - 7 Dec ~19:50: Belinda deleted the silent Metricool copy (DgqMV4DijPP).
+- 7 Dec 19:46: music version published by Belinda: https://www.instagram.com/p/DgqNoUAmGcN/ (this is the one to track). Username is now @thelifeyoukeepplanning.

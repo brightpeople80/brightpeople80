@@ -32,3 +32,6 @@ Single source for every bio, caption, Highlight and end card. Written by Belinda
 
 ## Author contact (verified 1 Dec 2026)
 - Author email: belindabrightnauthor@gmail.com (created by Belinda 1 Dec 2026; replaces brightwrites@gmail.com, which was not set up). Use this in public places (Instagram contact button, website, Amazon Author Central, press). Never use her personal email publicly.
+
+## Instagram handle
+- @thelifeyoukeepplanning (no dot), confirmed 7 Dec 2026 via Instagram data.

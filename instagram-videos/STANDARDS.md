@@ -36,3 +36,7 @@
 
 ## Brand colours: LOCKED (7 Dec 2026)
 Navy #0A223C, Gold #FDC202, Cream #F4EDDC (+ Deep Gold #B8902A for italic words on cream). Source of truth: brand/BRAND-COLOURS.md. Never accept other shades from briefs or tools; run sh brand/check-colours.sh on every new design.
+
+## Instagram handle (changed by Belinda, confirmed 7 Dec 2026)
+- Current handle: @thelifeyoukeepplanning (no dot). Old handle @thel.ifeyoukeepplanning no longer valid.
+- Posts already published with the old handle on the image: 2 Dec idea-filter carousel (slide 4), 7 Dec "Don't wait for January" carousel (slide 4). Captions/bio use the new one from now on.
