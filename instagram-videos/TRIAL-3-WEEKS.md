@@ -47,3 +47,4 @@ Belinda: the niche video is her "Stop forcing yourself into one niche" Reel (pos
 - 7 Dec 19:31: Metricool post 457238612 stuck in PUBLISHING for 31 min. Slides + caption put in Drive folder 14ZqtqtOarSkWnLTl8GzLRYbop86LlV0x for manual posting. Do not post twice.
 - 7 Dec 19:34: Belinda: "Post it now". Stuck post could not be edited (409). New copy scheduled 19:40, post 458311406. If both publish, delete one.
 - 7 Dec 19:39: Belinda chose to post with music from her phone. Metricool 19:40 copy turned into a draft (cancelled). The stuck 19:00 post (457238612) cannot be edited; if it ever appears, delete the duplicate.
+- 7 Dec 19:47: the stuck 19:00 post DID publish (silent): https://www.instagram.com/p/DgqMV4DijPP/. Belinda was posting a music version by phone; one must be deleted if both exist.
