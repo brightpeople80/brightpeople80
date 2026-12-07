@@ -42,3 +42,4 @@ Belinda: the niche video is her "Stop forcing yourself into one niche" Reel (pos
 - Sat 5 Dec 20:44 bookshelf Reel (her footage, @darkfaerietales_ sound): 64 views, 57 reach = 2.2x typical; 0 shares/saves so far. Best December post. https://www.instagram.com/reel/DglKkisP-gq/
 - Sun 6 Dec: no post.
 - Mon 7 Dec plan: "You're not lazy" Reel (47 days badge), awaiting approval.
+- Mon 7 Dec: "Don't wait for January" tool carousel (research topic #1), scheduled Metricool auto 19:00, post 457237138. Approved by Belinda ("Perfect go ahead and post"). "You're not lazy" Reel declined.
