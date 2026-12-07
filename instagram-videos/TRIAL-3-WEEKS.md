@@ -37,3 +37,8 @@ Learning: two posts 40 min apart + a missing caption split the evening; no posts
 
 ## 5 Dec
 Belinda: the niche video is her "Stop forcing yourself into one niche" Reel (posted 1 Dec, https://www.instagram.com/reel/DgazxlOPIg9/). The Idea Storm niche Reel (storm4) is set aside as a backup; do not post it unless she asks.
+
+## 7 Dec
+- Sat 5 Dec 20:44 bookshelf Reel (her footage, @darkfaerietales_ sound): 64 views, 57 reach = 2.2x typical; 0 shares/saves so far. Best December post. https://www.instagram.com/reel/DglKkisP-gq/
+- Sun 6 Dec: no post.
+- Mon 7 Dec plan: "You're not lazy" Reel (47 days badge), awaiting approval.
