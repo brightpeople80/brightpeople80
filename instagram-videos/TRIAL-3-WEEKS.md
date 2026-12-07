@@ -45,3 +45,4 @@ Belinda: the niche video is her "Stop forcing yourself into one niche" Reel (pos
 - Mon 7 Dec: "Don't wait for January" tool carousel (research topic #1), scheduled Metricool auto 19:00, post 457237138. Approved by Belinda ("Perfect go ahead and post"). "You're not lazy" Reel declined.
 - 7 Dec 05:52: slide 2 + caption reworded to "You don't need a new plan for 2027. You need to finish one thing from 2026." Post id now 457238612 (same uuid).
 - 7 Dec 19:31: Metricool post 457238612 stuck in PUBLISHING for 31 min. Slides + caption put in Drive folder 14ZqtqtOarSkWnLTl8GzLRYbop86LlV0x for manual posting. Do not post twice.
+- 7 Dec 19:34: Belinda: "Post it now". Stuck post could not be edited (409). New copy scheduled 19:40, post 458311406. If both publish, delete one.
