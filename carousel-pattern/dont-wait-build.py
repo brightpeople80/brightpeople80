@@ -31,7 +31,7 @@ svg2='''<svg style="position:absolute;left:0;top:600px" width="1080" height="500
 <text x="540" y="250" text-anchor="middle" font-family="M" font-weight="900" font-size="60" fill="#b8902a">vs</text></svg>'''
 s2=f'''2:`<div class="cream" style="position:absolute;inset:0">
  <div class="top">THE LIFE YOU <b>KEEP PLANNING</b></div>
- <h1 style="top:170px;font-size:92px">You don’t need a 2027 plan. You need one <i>finished</i> 2026 thing.</h1>
+ <h1 style="top:170px;font-size:84px">You don’t need a new plan for 2027. You need to <i>finish</i> one thing from 2026.</h1>
  {svg2}
  <div class="num">2/4</div></div>`,'''
 step=lambda n,t:f'<div style="display:flex;gap:34px;align-items:center"><div style="flex:none;width:110px;height:110px;border-radius:50%;background:var(--y);color:var(--navy);font-family:M;font-weight:900;font-size:60px;display:flex;align-items:center;justify-content:center">{n}</div><div style="font-family:S;font-size:50px;line-height:1.15">{t}</div></div>'
