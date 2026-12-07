@@ -33,3 +33,6 @@
 - Recommendation eligibility: OK (green). Content removals: OK. Features: OK.
 - Monetisation: "Established presence" not met (new account) - affects Instagram money tools only, not reach.
 - Lower-risk habits: no VPN, no raw URLs in captions ("link in bio"), bio link to Amazon UK until a proper domain exists, max 1-2 posts a day, fewer "pre-order" lines.
+
+## Brand colours: LOCKED (7 Dec 2026)
+Navy #0A223C, Gold #FDC202, Cream #F4EDDC (+ Deep Gold #B8902A for italic words on cream). Source of truth: brand/BRAND-COLOURS.md. Never accept other shades from briefs or tools; run sh brand/check-colours.sh on every new design.
