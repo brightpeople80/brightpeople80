@@ -1,0 +1,79 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><style>
+@font-face{font-family:"M";src:url("../instagram-foundation/assets/Montserrat-normal.woff2") format("woff2");font-weight:100 900}
+@font-face{font-family:"S";src:url("../instagram-foundation/assets/SourceSerif4-normal.woff2") format("woff2");font-weight:200 900}
+@font-face{font-family:"S";src:url("../instagram-foundation/assets/SourceSerif4-italic.woff2") format("woff2");font-weight:200 900;font-style:italic}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#0a223c;--y:#fdc202;--cream:#f4eddc}
+body{width:1080px;height:1350px;overflow:hidden;font-family:M,sans-serif;position:relative}
+.navy{background:radial-gradient(circle at 80% 10%,#123257 0%,#0a223c 55%,#071a2f 100%);color:#fff}
+.cream{background:var(--cream);color:var(--navy)}
+.top{position:absolute;top:70px;left:90px;right:90px;font-weight:800;font-size:22px;letter-spacing:.32em}
+.top b{color:var(--y)}.cream .top b{color:#b8902a}
+.num{position:absolute;bottom:62px;right:90px;font-weight:800;font-size:24px;letter-spacing:.1em;opacity:.8}
+.foot{position:absolute;bottom:62px;left:90px;font-weight:800;font-size:22px;letter-spacing:.24em}
+.foot span{opacity:.6;font-weight:600;margin-left:14px}
+.swipe{position:absolute;bottom:52px;right:170px;background:var(--y);color:var(--navy);font-weight:800;font-size:22px;padding:12px 22px;border-radius:10px;letter-spacing:.08em}
+.rule{position:absolute;left:90px;width:120px;height:5px;background:var(--y)}
+h1{position:absolute;left:90px;right:90px;font-family:S;font-weight:700;line-height:.98;letter-spacing:-.015em}
+h1 i{font-style:italic;font-weight:600;color:var(--y)}
+.cream h1 i{color:#b8902a}
+.note{position:absolute;background:#fffdf7;color:var(--navy);border-radius:6px;box-shadow:0 22px 50px rgba(0,0,0,.28);padding:46px 54px;font-family:S;font-size:52px;line-height:1.22;transform:rotate(-1.2deg)}
+.note:before{content:'';position:absolute;left:0;right:0;top:0;bottom:0;background:repeating-linear-gradient(180deg,transparent 0 62px,rgba(10,34,60,.07) 62px 64px);border-radius:6px;pointer-events:none}
+.hl{background:linear-gradient(180deg,transparent 55%,rgba(253,194,2,.55) 55%);padding:0 4px}
+.list{display:flex;flex-direction:column;gap:26px}
+.item{display:flex;align-items:center;gap:30px;font-family:S;font-size:56px}
+.box{width:50px;height:50px;border:4px solid var(--navy);border-radius:8px;position:relative;flex:none}
+.box:after{content:'';position:absolute;left:12px;top:-4px;width:16px;height:32px;border:solid #b8902a;border-width:0 7px 7px 0;transform:rotate(40deg)}
+.domino{position:absolute;bottom:200px;left:90px;right:90px;display:flex;gap:18px;align-items:flex-end}
+.d{flex:1 1 0;min-width:0;height:340px;border-radius:14px;background:linear-gradient(180deg,#F4EDDC,#F4EDDC);box-shadow:0 18px 30px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center}
+.d span{transform:rotate(-90deg);white-space:nowrap;font-weight:800;font-size:28px;letter-spacing:.06em;color:var(--navy)}
+.d.g{background:linear-gradient(180deg,#FDC202,#FDC202);height:390px}
+.arch{position:absolute;border:4px solid var(--y);border-radius:260px 260px 16px 16px;padding:14px}
+.arch .in{width:100%;height:100%;border-radius:246px 246px 8px 8px;overflow:hidden;position:relative;background:radial-gradient(circle at 50% 30%,#F4EDDC 0%,#f4eddc 38%,#F4EDDC 100%)}
+.arch img{position:absolute;left:50%;bottom:0;height:88%;transform:translateX(-50%)}
+.card{position:absolute;border-radius:10px;padding:40px 48px;font-family:S;font-size:50px;line-height:1.2;box-shadow:0 22px 50px rgba(0,0,0,.3)}
+.cover{position:absolute;box-shadow:0 30px 60px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08);border-radius:4px}
+</style></head><body><div id="r"></div><script>
+const S={1:`<div class="navy" style="position:absolute;inset:0">
+ <div class="top" style="right:420px">THE LIFE YOU <b>KEEP PLANNING</b></div>
+ <div style="position:absolute;right:80px;top:52px;background:var(--y);color:var(--navy);font-weight:900;font-size:26px;letter-spacing:.06em;padding:12px 20px;border-radius:10px;transform:rotate(2deg)">45 DAYS TO LAUNCH</div>
+ <h1 style="top:170px;font-size:84px;line-height:1.04">Have you noticed how easily we make time for things that <i>other people expect</i> from us?</h1>
+ <div class="arch" style="left:250px;top:600px;width:580px;height:640px"><div class="in"><img src="me-seated.png" style="height:118%;bottom:-6%"></div></div>
+ <div class="foot">BELINDA BRIGHT N.<span>| AUTHOR</span></div><div class="swipe">SWIPE →</div><div class="num">1/6</div></div>`,2:`<div class="cream" style="position:absolute;inset:0">
+ <div class="top">THE LIFE YOU <b>KEEP PLANNING</b></div>
+ <h1 style="top:300px;font-size:100px;line-height:1.04">Yet when it comes to something we want for ourselves, suddenly we need <i>permission.</i></h1>
+ <div style="position:absolute;left:150px;right:150px;top:930px;background:#fffdf7;border-radius:6px;box-shadow:0 22px 50px rgba(10,34,60,.18);padding:40px 50px;transform:rotate(1.5deg)">
+  <div style="font-family:M;font-weight:900;font-size:26px;letter-spacing:.22em;color:#b8902a">PERMISSION SLIP</div>
+  <div style="margin-top:60px;display:flex;align-items:flex-end;gap:16px;font-family:M;font-weight:700;font-size:24px;letter-spacing:.12em;color:#0a223c;opacity:.7">SIGNED:<div style="flex:1;border-bottom:3px dashed rgba(10,34,60,.5);height:2px"></div><span style="font-size:40px;color:#b8902a;opacity:1">?</span></div>
+ </div>
+ <div class="num">2/6</div></div>`,3:`<div class="navy" style="position:absolute;inset:0">
+ <div class="top">THE LIFE YOU <b>KEEP PLANNING</b></div>
+ <div class="note" style="left:110px;right:110px;top:220px;padding:60px 64px 70px">
+  <div style="font-family:M;font-weight:900;font-size:30px;letter-spacing:.22em;color:#b8902a;margin-bottom:34px">PERMISSION SLIP</div>
+  <div style="display:flex;flex-direction:column;gap:44px;font-size:52px;line-height:1.18"><div style="display:flex;gap:30px;align-items:flex-start"><div style="flex:none;margin-top:6px"><svg width="54" height="54" viewBox="0 0 54 54"><rect x="3" y="3" width="48" height="48" rx="9" fill="none" stroke="#0a223c" stroke-width="4"/><path d="M14 28l9 9 18-21" fill="none" stroke="#b8902a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div>Permission to be unavailable.</div></div><div style="display:flex;gap:30px;align-items:flex-start"><div style="flex:none;margin-top:6px"><svg width="54" height="54" viewBox="0 0 54 54"><rect x="3" y="3" width="48" height="48" rx="9" fill="none" stroke="#0a223c" stroke-width="4"/><path d="M14 28l9 9 18-21" fill="none" stroke="#b8902a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div>Permission to disappoint someone.</div></div><div style="display:flex;gap:30px;align-items:flex-start"><div style="flex:none;margin-top:6px"><svg width="54" height="54" viewBox="0 0 54 54"><rect x="3" y="3" width="48" height="48" rx="9" fill="none" stroke="#0a223c" stroke-width="4"/><path d="M14 28l9 9 18-21" fill="none" stroke="#b8902a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div>Permission to spend an afternoon doing something that matters only to us.</div></div></div>
+  <div style="margin-top:56px;border-top:3px solid rgba(10,34,60,.35);padding-top:16px;font-family:M;font-weight:700;font-size:24px;letter-spacing:.14em;opacity:.6">SIGNED: ME</div>
+ </div>
+ <div class="num">3/6</div></div>`,4:`<div class="cream" style="position:absolute;inset:0">
+ <div class="top">THE LIFE YOU <b>KEEP PLANNING</b></div>
+ <h1 style="top:330px;font-size:100px;line-height:1.04">Being generous with your time doesn’t mean everyone else should have <i>first claim on it.</i></h1>
+ <div style="position:absolute;left:90px;right:90px;top:960px">
+  <div style="font-family:M;font-weight:800;font-size:22px;letter-spacing:.2em;opacity:.6;margin-bottom:14px">YOUR DAY</div>
+  <div style="display:flex;gap:8px;height:96px"><div style="flex:1;background:#0a223c;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#f4eddc;font-family:M;font-weight:800;font-size:20px;letter-spacing:.1em">OTHERS</div><div style="flex:1;background:#0a223c;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#f4eddc;font-family:M;font-weight:800;font-size:20px;letter-spacing:.1em">OTHERS</div><div style="flex:1;background:#0a223c;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#f4eddc;font-family:M;font-weight:800;font-size:20px;letter-spacing:.1em">OTHERS</div><div style="flex:1;background:#0a223c;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#f4eddc;font-family:M;font-weight:800;font-size:20px;letter-spacing:.1em">OTHERS</div><div style="flex:1;background:#0a223c;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#f4eddc;font-family:M;font-weight:800;font-size:20px;letter-spacing:.1em">OTHERS</div><div style="flex:none;width:70px;background:#fdc202;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#0a223c;font-family:M;font-weight:900;font-size:20px">YOU</div></div>
+ </div>
+ <div class="num">4/6</div></div>`,5:`<div class="navy" style="position:absolute;inset:0">
+ <div class="top">THE LIFE YOU <b>KEEP PLANNING</b></div>
+ <div style="position:absolute;left:390px;top:170px"><svg width="300" height="300" viewBox="0 0 300 300"><circle cx="150" cy="150" r="130" fill="#123257" stroke="#f4eddc" stroke-width="8"/>
+<path d="M150 150 L150 20 A130 130 0 0 1 280 150 Z" fill="#fdc202"/><line x1="150" y1="30" x2="150" y2="46" stroke="#f4eddc" stroke-width="6" transform="rotate(0 150 150)"/><line x1="150" y1="30" x2="150" y2="40" stroke="#f4eddc" stroke-width="3" transform="rotate(30 150 150)"/><line x1="150" y1="30" x2="150" y2="40" stroke="#f4eddc" stroke-width="3" transform="rotate(60 150 150)"/><line x1="150" y1="30" x2="150" y2="46" stroke="#f4eddc" stroke-width="6" transform="rotate(90 150 150)"/><line x1="150" y1="30" x2="150" y2="40" stroke="#f4eddc" stroke-width="3" transform="rotate(120 150 150)"/><line x1="150" y1="30" x2="150" y2="40" stroke="#f4eddc" stroke-width="3" transform="rotate(150 150 150)"/><line x1="150" y1="30" x2="150" y2="46" stroke="#f4eddc" stroke-width="6" transform="rotate(180 150 150)"/><line x1="150" y1="30" x2="150" y2="40" stroke="#f4eddc" stroke-width="3" transform="rotate(210 150 150)"/><line x1="150" y1="30" x2="150" y2="40" stroke="#f4eddc" stroke-width="3" transform="rotate(240 150 150)"/><line x1="150" y1="30" x2="150" y2="46" stroke="#f4eddc" stroke-width="6" transform="rotate(270 150 150)"/><line x1="150" y1="30" x2="150" y2="40" stroke="#f4eddc" stroke-width="3" transform="rotate(300 150 150)"/><line x1="150" y1="30" x2="150" y2="40" stroke="#f4eddc" stroke-width="3" transform="rotate(330 150 150)"/><line x1="150" y1="150" x2="150" y2="62" stroke="#0a223c" stroke-width="9" stroke-linecap="round"/><line x1="150" y1="150" x2="238" y2="150" stroke="#0a223c" stroke-width="9" stroke-linecap="round"/><circle cx="150" cy="150" r="12" fill="#0a223c"/>
+<text x="205" y="112" text-anchor="middle" font-family="M" font-weight="900" font-size="40" fill="#0a223c">15</text></svg></div>
+ <h1 style="top:560px;font-size:88px;line-height:1.06">Try reserving <i>fifteen minutes</i> tomorrow for something you’ve chosen.</h1>
+ <div style="position:absolute;left:90px;top:1000px;background:var(--y);color:var(--navy);font-family:S;font-style:italic;font-weight:700;font-size:52px;padding:18px 36px;border-radius:12px;transform:rotate(-1.5deg)">No justification required.</div>
+ <div class="num">5/6</div></div>`,6:`<div class="navy" style="position:absolute;inset:0">
+ <div class="top">THE LIFE YOU <b>KEEP PLANNING</b></div>
+ <img class="cover" src="cover.png" style="left:90px;top:170px;height:520px">
+ <div style="position:absolute;left:470px;right:80px;top:180px;font-family:S;font-size:44px;line-height:1.22">In my book, <span style="color:var(--y);font-style:italic;font-weight:700">The Life You Keep Planning,</span> I explore how to make deliberate choices about where your attention goes, with practical exercises to help you follow through.</div>
+ <div style="position:absolute;left:90px;right:90px;top:880px;background:var(--y);color:var(--navy);border-radius:18px;padding:34px 40px;text-align:center;font-weight:800;font-size:46px">Pre-order on Amazon UK.</div>
+ <div style="position:absolute;left:90px;right:90px;top:1050px;text-align:center;font-weight:800;font-size:36px;letter-spacing:.03em">Available from <span style="color:var(--y)">23 January 2027.</span></div>
+ <div style="position:absolute;left:90px;right:90px;top:1130px;text-align:center;font-weight:600;font-size:28px;opacity:.75">Link in bio</div>
+ <div class="num">6/6</div></div>`};
+document.getElementById('r').innerHTML=S[new URLSearchParams(location.search).get('s')];
+</script></body></html>

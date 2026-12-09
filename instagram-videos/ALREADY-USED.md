@@ -97,3 +97,8 @@ Pain points now heavily used (rest them): too many ideas · overthinking · fear
 
 ## 9 Dec: Imagined Self v2 (preview, awaiting approval)
 - Visual metaphors now used: shop sign CLOSED→OPEN, "Finished." book on a shelf, figure walking into a spotlight, dreams playing on a laptop screen, "Untitled.docx" typing and deleting, "Day 1. Not perfect. But started." ✓ Saved.
+
+## 9 Dec: Permission carousel (Belinda's words, awaiting approval)
+- Hook: "Have you noticed how easily we make time for things that other people expect from us?"
+- Ideas: needing permission for yourself; permission to be unavailable / disappoint someone / spend an afternoon on what matters only to us; generosity with time vs first claim; 15 minutes tomorrow, no justification.
+- Visuals: permission slip (unsigned, then signed "me"), "your day" bar (OTHERS x5, YOU), clock with a gold 15-minute wedge, her seated photo in the arch.
