@@ -54,3 +54,4 @@ Belinda: the niche video is her "Stop forcing yourself into one niche" Reel (pos
 ## 9 Dec
 - Permission carousel (7 slides, Belinda's words, score 8.5/10) approved for 19:00. Session restarted before scheduling, so 19:00 was missed. Rescheduled on Metricool auto for 21:00, post 461471711 (uuid 3076613275485949813). If it sticks in PUBLISHING, check Instagram before any repost: do not post twice.
 - FOMO carousel (45 days, fixed) held for another day.
+- 20:51: Belinda moved it to Thu 10 Dec 18:00 ("no further authorisation needed"). Same post (uuid 3076613275485949813, id now 461475690). Cover badge updated 45 → 44 days for the new date.
