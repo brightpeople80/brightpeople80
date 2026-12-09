@@ -59,3 +59,14 @@ Rules:
 - Each ad must give the viewer a new insight.
 - Exempt from the repetition rule: official book facts, method names (SELECT, 30-day programme, Action and Evidence Log) and purchase instructions.
 - Update `ALREADY-USED.md` after every concept is approved or rejected.
+
+## Critical review BEFORE producing anything (Belinda, 9 Dec 2026)
+Run this before rendering or spending anything, and present the answers with the concept:
+1. **Relevance:** whose dream or problem does the picture show? It must be the VIEWER's, not only Belinda's.
+2. **Audience:** who exactly is this for, and would they see themselves in it within 3 seconds?
+3. **Credibility:** could it read as showing off, or as an event or result that hasn't happened? If so, change it.
+4. **Message fit:** does every scene serve the script's actual words (e.g. "the person YOU could become")?
+5. **Evidence:** does what's working on Instagram (the swipe file, our own audit) support the length, hook and format?
+6. **Brand and facts:** true cover colours, the locked palette, the real author photo unaltered, book facts correct.
+7. **Originality:** check against ALREADY-USED.md.
+8. **Weak points:** name the weakest part honestly and fix it before production, not after.
