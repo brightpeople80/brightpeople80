@@ -1,0 +1,227 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><style>
+@font-face{font-family:"M";src:url("../../instagram-foundation/assets/Montserrat-normal.woff2") format("woff2");font-weight:100 900}
+@font-face{font-family:"S";src:url("../../instagram-foundation/assets/SourceSerif4-normal.woff2") format("woff2");font-weight:200 900}
+@font-face{font-family:"S";src:url("../../instagram-foundation/assets/SourceSerif4-italic.woff2") format("woff2");font-weight:200 900;font-style:italic}
+/* LOCKED brand colours: navy #0A223C, gold #FDC202, cream #F4EDDC, deep gold #B8902A (italic on cream only) */
+:root{--navy:#0A223C;--y:#FDC202;--cream:#F4EDDC;--dg:#B8902A}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;position:relative;font-family:M;background:#0A223C}
+.sc{position:absolute;inset:0;overflow:hidden;opacity:0;background:radial-gradient(circle at 70% 18%,#123257 0%,#0A223C 55%,#06182b 100%);color:var(--cream)}
+.kick{position:absolute;top:268px;left:90px;font-weight:800;font-size:24px;letter-spacing:.3em;color:var(--y)}
+.h{position:absolute;left:90px;right:140px;font-family:S;font-weight:700;line-height:1.06;color:var(--cream)}
+.h i{font-style:italic;color:var(--y)}
+.photo{position:absolute;inset:0;background-size:cover;background-repeat:no-repeat;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 260px);mask-image:linear-gradient(to bottom,transparent 0,#000 260px)}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,#0A223C 0%,#0A223C 29%,rgba(10,34,60,.0) 42%,rgba(10,34,60,0) 62%,rgba(10,34,60,.9) 80%,#0A223C 100%)}
+.bulb{position:absolute;width:70px;height:70px;border-radius:50%;background:var(--y);box-shadow:0 0 40px 10px rgba(253,194,2,.45)}
+.step{position:absolute;height:26px;background:var(--cream);border-radius:6px}
+.q{position:absolute;font-family:S;font-weight:800;font-size:64px;color:var(--y)}
+.page{position:absolute;background:var(--cream);border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.line{position:absolute;height:8px;border-radius:4px;background:#0A223C;opacity:.55}
+.cap{position:absolute;left:90px;right:140px;top:1329px;text-align:center;font-weight:800;font-size:46px;line-height:1.28;z-index:50}
+.cap span{background:rgba(10,34,60,.94);color:var(--cream);padding:6px 18px;border-radius:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cap b{color:var(--y)}
+img.cv{position:absolute;box-shadow:0 40px 80px rgba(0,0,0,.55);border-radius:6px}
+.price{position:absolute;left:90px;right:140px;text-align:center;font-weight:800;font-size:46px;color:var(--cream)}
+.price b{color:var(--y)}
+.btn{position:absolute;left:190px;width:650px;height:120px;border-radius:60px;background:var(--y);color:var(--navy);font-weight:900;font-size:46px;letter-spacing:.04em;display:flex;align-items:center;justify-content:center}
+.tag{position:absolute;font-weight:900;font-size:50px;letter-spacing:.06em;color:var(--navy);background:var(--y);padding:10px 26px;border-radius:14px}
+#flash{position:absolute;inset:0;background:var(--cream);opacity:0;z-index:40;pointer-events:none}
+</style></head><body>
+
+<!-- S1 face + hook -->
+<div class="sc" id="s1">
+ <div class="photo" id="ph1" style="top:470px;background-image:url(../../instagram-foundation/assets/author-portrait.jpg)"></div>
+ <div class="shade"></div>
+ <div class="h" id="h1a" style="top:300px;font-size:96px">A notebook full of <i>plans.</i></div>
+ <div class="h" id="h1b" style="top:520px;font-size:96px">A life on <i>pause.</i></div>
+ <svg id="pz" style="position:absolute;left:800px;top:520px" width="110" height="110"><rect x="14" y="10" width="28" height="90" rx="6" fill="#FDC202"/><rect x="66" y="10" width="28" height="90" rx="6" fill="#FDC202"/></svg>
+</div>
+
+<!-- S2 obstacles -->
+<div class="sc" id="s2">
+ <div class="kick">THE OBSTACLE</div>
+ <div id="bulbs"></div>
+ <div class="h" id="o1" style="top:1060px;font-size:84px;text-align:center">Too many <i>ideas.</i></div>
+ <div id="stairs"></div>
+ <div class="h" id="o2" style="top:1060px;font-size:84px;text-align:center">Overthinking <i>every step.</i></div>
+ <svg id="fork" style="position:absolute;left:0;top:330px" width="1080" height="700">
+  <path d="M540 680 L540 380 L250 80" stroke="#F4EDDC" stroke-width="18" fill="none" stroke-linecap="round"/>
+  <path d="M540 380 L830 80" stroke="#F4EDDC" stroke-width="18" fill="none" stroke-linecap="round"/>
+  <circle id="dot" cx="540" cy="420" r="34" fill="#FDC202"/>
+  <text x="200" y="60" font-family="S" font-size="80" font-weight="800" fill="#FDC202">?</text>
+  <text x="820" y="60" font-family="S" font-size="80" font-weight="800" fill="#FDC202">?</text>
+ </svg>
+ <div class="h" id="o3" style="top:1060px;font-size:76px;text-align:center">Scared of picking <i>the wrong one.</i></div>
+</div>
+
+<!-- S3 notebook -->
+<div class="sc" id="s3">
+ <div class="kick">THE COST</div>
+ <div id="nb" style="position:absolute;left:140px;top:380px;width:800px;height:560px">
+  <div class="page" style="left:0;top:0;width:395px;height:560px"></div>
+  <div class="page" id="rp" style="left:405px;top:0;width:395px;height:560px"></div>
+  <div id="lines"></div>
+  <div id="pgn" style="position:absolute;right:30px;bottom:20px;font-weight:900;font-size:34px;color:#0A223C">p.1</div>
+  <div id="flip" class="page" style="left:405px;top:0;width:395px;height:560px;transform-origin:left center"></div>
+ </div>
+ <div class="h" id="n1" style="top:1020px;font-size:80px;text-align:center">Bought in <i>January.</i></div>
+ <div class="h" id="n2" style="top:1020px;font-size:80px;text-align:center">Six pages. <i>Then nothing.</i></div>
+</div>
+
+<!-- S4 folder -->
+<div class="sc" id="s4">
+ <div class="kick">THE COST</div>
+ <div id="papers"></div>
+ <svg style="position:absolute;left:190px;top:560px" width="700" height="460"><path d="M0 60 Q0 30 30 30 L250 30 L290 0 L670 0 Q700 0 700 30 L700 430 Q700 460 670 460 L30 460 Q0 460 0 430 Z" fill="#B8902A"/><rect x="0" y="90" width="700" height="370" rx="26" fill="#FDC202"/><text x="350" y="310" text-anchor="middle" font-family="M" font-weight="900" font-size="96" fill="#0A223C" letter-spacing="10">LATER</text></svg>
+ <div class="h" style="top:1080px;font-size:78px;text-align:center">Saved <i>for later.</i></div>
+</div>
+
+<!-- S5 none failed -->
+<div class="sc" id="s5">
+ <div id="dim"></div>
+ <div class="h" id="f1" style="top:760px;font-size:100px;text-align:center">None of them <i>failed.</i></div>
+ <div class="h" id="f2" style="top:960px;font-size:72px;text-align:center">They never got a <i>fair chance.</i></div>
+</div>
+
+<!-- S6 turn, face -->
+<div class="sc" id="s6">
+ <div class="photo" id="ph6" style="top:560px;background-image:url(../../instagram-foundation/assets/author-portrait.jpg)"></div>
+ <div class="shade"></div>
+ <div id="sweep" style="position:absolute;top:0;bottom:0;width:340px;background:linear-gradient(90deg,transparent,rgba(253,194,2,.35),transparent);transform:skewX(-18deg)"></div>
+ <div class="kick">THE TURN</div>
+ <div class="h" id="t1" style="top:330px;font-size:88px">You don’t need <i>another plan.</i></div>
+ <div class="h" id="t2" style="top:560px;font-size:88px">You need a way <i>to begin.</i></div>
+</div>
+
+<!-- S7 book forms -->
+<div class="sc" id="s7">
+ <div id="fly"></div>
+ <img class="cv" id="c7" src="../../carousel-pattern/cover.png" style="left:330px;top:380px;width:420px">
+ <div class="h" style="top:1080px;font-size:80px;text-align:center" id="g7">So I wrote the book <i>I needed.</i></div>
+</div>
+
+<!-- S8 tangle to arrow -->
+<div class="sc" id="s8">
+ <div class="kick">THE CHANGE</div>
+ <svg style="position:absolute;left:0;top:0" width="1080" height="1920"><path id="tg" fill="none" stroke="#FDC202" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path id="ah" fill="#FDC202"/></svg>
+ <div class="tag" id="l1" style="left:120px;top:1010px">CHOOSE</div>
+ <div class="tag" id="l2" style="left:400px;top:860px">FOCUS</div>
+ <div class="tag" id="l3" style="left:640px;top:700px">MOVE</div>
+ <div class="h" style="top:330px;font-size:70px" id="h8">From stuck <i>to started.</i></div>
+</div>
+
+<!-- S9 offer -->
+<div class="sc" id="s9">
+ <div class="kick">OUT 23 JANUARY 2027</div>
+ <img class="cv" id="c9" src="../../carousel-pattern/cover.png" style="left:330px;top:340px;width:420px">
+ <div class="price" id="k9" style="top:1020px">Kindle <b>£3.99</b> · pre-order now</div>
+ <div class="price" id="p9" style="top:1105px">Paperback <b>£9.99</b> · coming soon</div>
+</div>
+
+<!-- S10 date -->
+<div class="sc" id="s10">
+ <div class="h" style="top:330px;font-size:64px;text-align:center">Official launch</div>
+ <div id="date" style="position:absolute;left:190px;width:700px;top:470px;height:560px;border-radius:36px;background:var(--y);color:var(--navy);text-align:center;transform-origin:center top">
+  <div style="height:110px;background:var(--navy);margin:16px;border-radius:24px;color:var(--y);font-weight:900;font-size:54px;letter-spacing:.2em;line-height:110px">JAN 2027</div>
+  <div style="font-family:S;font-weight:800;font-size:300px;line-height:1">23</div>
+ </div>
+ <div class="h" style="top:1100px;font-size:50px;text-align:center;font-weight:600">by <i>Belinda Bright N.</i></div>
+</div>
+
+<!-- S11 end -->
+<div class="sc" id="s11">
+ <div class="h" style="top:280px;font-size:72px;text-align:center">Know someone with more ideas <i>than time?</i></div>
+ <img class="cv" src="../../carousel-pattern/cover.png" style="left:395px;top:520px;width:290px">
+ <div class="price" style="top:980px;font-size:40px">Kindle <b>£3.99</b> · Paperback <b>£9.99</b></div>
+ <div class="price" style="top:1045px;font-size:36px;font-weight:600">Link in bio</div>
+ <div class="btn" id="btn" style="top:1140px">SEND THIS TO THEM</div>
+ <div class="price" style="top:1300px;font-size:34px;font-weight:600">Follow <b>@thelifeyoukeepplanning</b></div>
+</div>
+
+<div id="flash"></div>
+<div class="cap" id="cap"><span></span></div>
+
+<script>
+const SC=[['s1',0,5.15],['s2',5.15,9.79],['s3',9.79,13.57],['s4',13.57,15.53],['s5',15.53,18.16],['s6',18.16,22.73],['s7',22.73,24.46],['s8',24.46,31.15],['s9',31.15,35.64],['s10',35.64,39.72],['s11',39.72,99]];
+const CAPS=[[0,1.36,'I wrote it because I was'],[1.36,3.4,'the person with a notebook full of <b>plans…</b>'],[3.4,5.0,'and a life still on <b>pause.</b>'],
+[5.15,6.1,'Too many <b>ideas.</b>'],[6.1,7.75,'<b>Overthinking</b> every step.'],[7.75,9.65,'Scared of picking <b>the wrong one.</b>'],
+[9.79,11.45,'The notebook you bought <b>in January.</b>'],[11.45,13.45,'Six pages, <b>then nothing.</b>'],
+[13.57,15.4,'The folder of ideas you saved <b>for later.</b>'],
+[15.53,16.6,'None of them <b>failed.</b>'],[16.6,18.05,'They just never got <b>a fair chance.</b>'],
+[18.16,18.95,'Here’s what I’ve learned.'],[18.95,20.7,'You don’t need <b>another plan.</b>'],[20.7,22.6,'You need <b>a way to begin.</b>'],
+[22.73,24.35,'So I wrote <b>the book I needed.</b>'],
+[24.46,25.91,'<b>The Life You Keep Planning</b>'],[25.91,27.9,'helps you understand what is <b>holding you back,</b>'],[27.9,29.31,'choose what <b>matters,</b>'],[29.31,31.0,'and take practical <b>steps forward.</b>'],
+[31.15,34.0,'My book is available now for <b>pre‑order</b> on Amazon Kindle.'],[34.0,35.5,'Paperback <b>coming soon.</b>'],
+[35.64,37.35,'The official launch date is'],[37.35,39.65,'the <b>23rd of January, 2027.</b>']];
+const cl=x=>Math.max(0,Math.min(1,x)), e=x=>1-Math.pow(1-cl(x),3), $=id=>document.getElementById(id);
+function show(el,t,t0,d=.35,dy=40,t1=1e9){const k=e((t-t0)/d)*(1-e((t-t1)/.2));el.style.opacity=k;el.style.transform=`translateY(${(1-k)*dy}px)`;}
+// build bulbs
+const B=[];for(let i=0;i<14;i++){const d=document.createElement('div');d.className='bulb';const x=110+((i*197)%760),y=360+((i*131)%560);d.style.left=x+'px';d.style.top=y+'px';$('bulbs').appendChild(d);B.push(d);
+ const g=document.createElement('div');g.className='bulb';g.style.left=x+'px';g.style.top=y+'px';$('dim').appendChild(g);}
+// stairs
+const ST=[];for(let i=0;i<5;i++){const s=document.createElement('div');s.className='step';s.style.left=(140+i*150)+'px';s.style.top=(900-i*110)+'px';s.style.width='170px';$('stairs').appendChild(s);
+ const q=document.createElement('div');q.className='q';q.textContent='?';q.style.left=(200+i*150)+'px';q.style.top=(800-i*110)+'px';$('stairs').appendChild(q);ST.push([s,q]);}
+// notebook lines
+const LN=[];for(let i=0;i<9;i++){const l=document.createElement('div');l.className='line';l.style.left='440px';l.style.top=(70+i*52)+'px';l.style.width=(240+((i*53)%110))+'px';$('lines').appendChild(l);LN.push(l);}
+// papers into folder
+const PP=[];for(let i=0;i<7;i++){const p=document.createElement('div');p.className='page';p.style.width='300px';p.style.height='380px';$('papers').appendChild(p);PP.push(p);}
+// flying pages to book
+const FP=[];for(let i=0;i<12;i++){const p=document.createElement('div');p.className='page';p.style.width='150px';p.style.height='200px';$('fly').appendChild(p);FP.push(p);}
+// tangle/arrow points
+const N=90,A0=[150,1050],A1=[880,560];
+function tangle(i){const u=i/(N-1);const bx=A0[0]+(A1[0]-A0[0])*u,by=A0[1]+(A1[1]-A0[1])*u;return [bx+170*Math.sin(u*31)*Math.sin(u*3.1+1),by+160*Math.cos(u*27+.5)*Math.sin(u*3.1+1)];}
+function straight(i){const u=i/(N-1);return [A0[0]+(A1[0]-A0[0])*u,A0[1]+(A1[1]-A0[1])*u];}
+
+window.render=function(t){
+ // scenes with 0.2s crossfade + slight scale (cinematic push)
+ for(const [id,a,b] of SC){const el=$(id);const vis=t>=a-0.001&&t<b+0.2;el.style.display=vis?'block':'none';if(!vis)continue;
+  const kin=id==='s1'?1:e((t-a)/.25),kout=1-cl((t-b)/.2);el.style.opacity=Math.min(kin,kout);el.style.transform=`scale(${1+0.02*cl((t-a)/(b-a))})`;}
+ // flash on the turn
+ $('flash').style.opacity=t>18.1&&t<18.45?0.55*(1-cl((t-18.1)/.35)):0;
+ // captions
+ let c='';for(const [a,b,x] of CAPS) if(t>=a&&t<b) c=x;$('cap').firstChild.innerHTML=c;$('cap').style.opacity=c?1:0;
+ // S1 face Ken Burns toward face
+ const u1=cl(t/5.15);$('ph1').style.backgroundSize=`${(150+15*u1)}%`;$('ph1').style.backgroundPosition=`50% ${6+3*u1}%`;
+ show($('h1a'),t,0,.25);show($('h1b'),t,3.35,.3);$('pz').style.opacity=e((t-3.6)/.3);
+ // S2
+ B.forEach((d,i)=>{const t0=5.2+i*0.06;const k=e((t-t0)/.25);d.style.transform=`scale(${k})`;d.style.opacity=t<6.1?1:Math.max(0,1-(t-6.1)/.25);});
+ show($('o1'),t,5.2,.3,30,6.1);
+ ST.forEach(([s,q],i)=>{const t0=6.15+i*0.22;s.style.opacity=t<7.75?e((t-t0)/.2):Math.max(0,1-(t-7.75)/.2);q.style.opacity=s.style.opacity;q.style.transform=`translateY(${-10*Math.sin((t-t0)*8)}px)`;});
+ show($('o2'),t,6.15,.3,30,7.75);
+ const fk=$('fork');fk.style.opacity=e((t-7.8)/.3);$('dot').setAttribute('cx',540+70*Math.sin((t-7.8)*7)*cl((t-7.8)/.5));
+ show($('o3'),t,7.85,.3);
+ // S3 notebook: write 6 pages then blank flips
+ const lt=t-9.79;const written=lt<1.66;
+ LN.forEach((l,i)=>{l.style.opacity=written?cl((lt-i*0.12)/.1)*.55:0;});
+ const pg=lt<1.66?Math.min(6,1+Math.floor(lt/0.28)):6+Math.floor(Math.max(0,lt-1.66)/0.18);$('pgn').textContent='p.'+pg;
+ const fl=((lt<1.66?lt/0.28:(lt-1.66)/0.18)%1);$('flip').style.transform=`perspective(1600px) rotateY(${-180*fl}deg)`;$('flip').style.opacity=lt>0&&lt<3.4?1:0;
+ show($('n1'),t,9.85,.3,30,11.45);show($('n2'),t,11.5,.3);
+ $('nb').style.filter=lt>1.7?`saturate(${1-cl((lt-1.7)/1)})`:'none';
+ // S4 papers drop into folder
+ PP.forEach((p,i)=>{const t0=13.6+i*0.2;const k=e((t-t0)/.35);p.style.left=(390+((i*37)%80)-40)+'px';p.style.top=(260+k*320)+'px';p.style.opacity=k>0?Math.min(1,k*2):0;p.style.transform=`rotate(${(i%2?1:-1)*(8+i*2)}deg)`;});
+ // S5 dim bulbs
+ document.querySelectorAll('#dim .bulb').forEach((d,i)=>{d.style.opacity=.18;d.style.boxShadow='none';d.style.transform=`scale(${.8})`});
+ show($('f1'),t,15.55,.3);show($('f2'),t,16.6,.3);
+ // S6 face close + sweep
+ const u6=cl((t-18.16)/4.57);$('ph6').style.backgroundSize=`${210+20*u6}%`;$('ph6').style.backgroundPosition=`48% ${9+3*u6}%`;
+ $('sweep').style.left=(-400+1700*cl((t-18.3)/1.2))+'px';
+ show($('t1'),t,18.95,.3);show($('t2'),t,20.7,.3);
+ // S7 pages fly to centre then cover
+ FP.forEach((p,i)=>{const k=e((t-22.75-i*0.03)/.6);const sx=(i*233)%1000-60,sy=280+(i*397)%850;p.style.left=(sx+(465-sx)*k)+'px';p.style.top=(sy+(480-sy)*k)+'px';p.style.opacity=t<23.45?1:Math.max(0,1-(t-23.45)/.2);p.style.transform=`rotate(${(1-k)*(i*37%90-45)}deg)`;});
+ const kc=e((t-23.35)/.4);$('c7').style.opacity=kc;$('c7').style.transform=`scale(${.85+.15*kc})`;show($('g7'),t,22.8,.3);
+ // S8 tangle -> arrow
+ const km=e((t-25.2)/2.2);let d='';for(let i=0;i<N;i++){const a=tangle(i),b=straight(i);const x=a[0]+(b[0]-a[0])*km,y=a[1]+(b[1]-a[1])*km;d+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1);}
+ $('tg').setAttribute('d',d);
+ const ka=cl((km-.85)/.15);const ang=Math.atan2(A1[1]-A0[1],A1[0]-A0[0]);const s=60*ka;const tip=[A1[0]+Math.cos(ang)*s*.6,A1[1]+Math.sin(ang)*s*.6];
+ const p1=[A1[0]+Math.cos(ang+2.5)*s,A1[1]+Math.sin(ang+2.5)*s],p2=[A1[0]+Math.cos(ang-2.5)*s,A1[1]+Math.sin(ang-2.5)*s];
+ $('ah').setAttribute('d',`M${tip} L${p1} L${p2} Z`);
+ show($('l1'),t,27.9,.3,0);show($('l2'),t,28.6,.3,0);show($('l3'),t,29.3,.3,0);show($('h8'),t,24.5,.3);
+ // S9
+ const r9=cl((t-31.15)/4.5);$('c9').style.transform=`perspective(1400px) rotateY(${-14+20*r9}deg) scale(${1+.03*r9})`;
+ show($('k9'),t,31.3);show($('p9'),t,34.0);
+ // S10 calendar flip in
+ const kd=e((t-35.7)/.5);$('date').style.transform=`perspective(1400px) rotateX(${(1-kd)*-80}deg)`;$('date').style.opacity=kd;
+ // S11
+ $('btn').style.transform=`scale(${1+0.04*Math.max(0,Math.sin((t-39.72)*Math.PI*1.6))})`;
+};
+</script></body></html>
