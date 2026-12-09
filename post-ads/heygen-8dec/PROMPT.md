@@ -7,8 +7,9 @@ SCRIPT (say these words exactly):
 2. "If overthinking, competing priorities and endless possibilities keep you stuck, this book is for you."
 3. "The Life You Keep Planning helps you understand what is holding you back, choose what matters, and take practical steps forward."
 4. "My book is available now for pre-order on Amazon Kindle. Paperback coming soon."
-5. "The official launch date is the 23rd of January, 2027."
-Do not say my name. (Last time it came out as "Brighten".)
+5. "I'm Belinda Bright. En. Author of The Life You Keep Planning."
+6. "The official launch date is the 23rd of January, 2027."
+Say my name as two clear words, "Bright" then a short pause, then the letter "N". It must NOT sound like "Brighten".
 
 COLOURS (locked, use only these):
 - Navy #0A223C (main background)
