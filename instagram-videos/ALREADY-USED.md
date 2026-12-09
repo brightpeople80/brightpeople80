@@ -92,4 +92,5 @@ Metaphors now also used: pause button, fork in the road, stairs of question mark
 Pain points now heavily used (rest them): too many ideas · overthinking · fear of choosing wrong · unfinished notebooks/folders · waiting for a fresh start.
 
 ## Proposed, awaiting approval
+- **"The Imagined Self"** (9 Dec, script by Belinda): imagining the future self feels more rewarding than the work; risk being a beginner. See `concepts/2026-12-09-imagined-self.md`.
 - **"Receipts vs Evidence"** (9 Dec): buying the tools before starting; the Action and Evidence Log; Week 1 "Start small". See `concepts/2026-12-09-receipts-vs-evidence.md`.
