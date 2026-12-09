@@ -70,3 +70,10 @@ Run this before rendering or spending anything, and present the answers with the
 6. **Brand and facts:** true cover colours, the locked palette, the real author photo unaltered, book facts correct.
 7. **Originality:** check against ALREADY-USED.md.
 8. **Weak points:** name the weakest part honestly and fix it before production, not after.
+
+## Rate and correct BEFORE sending (Belinda, 9 Dec 2026)
+"Before sending any carousel or video on real rate the video and correct the score."
+- Before any carousel or video is shown to Belinda as ready, score it out of 10 against the 8-point critical review (table: check, score, why).
+- If it scores below 8/10, fix the weak points first, re-render, and score it again. Only then send it.
+- Every delivery shows the final score table, plus any weak point that could not be fixed and why.
+- Fixes must not change her words (verbatim rule). Any new wording, such as a caption save line, is flagged for her approval.
