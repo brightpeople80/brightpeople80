@@ -94,3 +94,6 @@ Pain points now heavily used (rest them): too many ideas · overthinking · fear
 ## Proposed, awaiting approval
 - **"The Imagined Self"** (9 Dec, script by Belinda): imagining the future self feels more rewarding than the work; risk being a beginner. See `concepts/2026-12-09-imagined-self.md`.
 - **"Receipts vs Evidence"** (9 Dec): buying the tools before starting; the Action and Evidence Log; Week 1 "Start small". See `concepts/2026-12-09-receipts-vs-evidence.md`.
+
+## 9 Dec: Imagined Self v2 (preview, awaiting approval)
+- Visual metaphors now used: shop sign CLOSED→OPEN, "Finished." book on a shelf, figure walking into a spotlight, dreams playing on a laptop screen, "Untitled.docx" typing and deleting, "Day 1. Not perfect. But started." ✓ Saved.

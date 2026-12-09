@@ -13,3 +13,9 @@
 - QA notes:
   - The black beat at about 13 s is intentional (before the lamp clicks on).
   - The "safe zone" flag at 10.5 s is printed book covers in the scene, not overlay text.
+
+## v2 (9 Dec): viewer dreams, not launch night
+- `scene2.html`: three viewer dreams (shop sign flips to OPEN, finished book on a shelf, stepping into a spotlight), then the desk at 11:47 PM with "Untitled.docx", the typing and deleting, the dreams playing on the laptop, "Day 1. Not perfect. But started." with "✓ Saved", and a close of the real cover next to Belinda's unaltered photo.
+- Render: `SCENE=scene2.html node render.js frames 0 870`, then `python3 music.py` (29 s), then a +3 dB limiter and mux.
+- `imagined-self-v2-29s.mp4` (4.4 MB). Drive: 1myVKfVgx7JgcVbp4ThI_WtHPrGNYjPVs. No credits spent. Not published.
+- QA: the black segment at 10.7–11.15 s is the intended cut to darkness. The safe-zone flag is the desk edge, not text.

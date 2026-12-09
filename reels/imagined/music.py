@@ -1,6 +1,6 @@
 # Original score composed in code for this Reel. No samples, so free for commercial use.
 import numpy as np, wave
-SR=44100;DUR=34.0;N=int(SR*DUR)
+SR=44100;DUR=29.0;N=int(SR*DUR)
 L=np.zeros(N);Rr=np.zeros(N)
 def f(m):return 440*2**((m-69)/12)
 rng=np.random.default_rng(7)
@@ -24,36 +24,42 @@ def click(v=.3):
     t=np.arange(int(.03*SR))/SR;return v*rng.standard_normal(len(t))*np.exp(-t*300)
 def boom(v=.6):
     t=np.arange(int(3*SR))/SR;return v*np.sin(2*np.pi*(55-15*t)*t)*np.exp(-t*1.6)
-# --- imagined (0-12.8): warm pad + shimmering arpeggio ---
+# --- imagined dreams (0-10.6): warm pad + shimmering arpeggio, a lift on every cut ---
 ch=[[53,57,60,64],[57,60,64,67],[50,57,60,65],[46,53,57,62]]
+starts=[0,2.6,5.4,7.4]
 for k,c in enumerate(ch):
-    add(pad(c,3.9,.14),k*3.2,0)
-    for n in range(12):
-        m=c[n%4]+12+(12 if n%8>4 else 0);add(piano(m,2.2,.13),k*3.2+n*.267,.5*np.sin(n))
-# swell into the cut
-t=np.arange(int(.9*SR))/SR;sw=.25*rng.standard_normal(len(t))*(t/.9)**3;add(sw,11.9,0)
-# hard stop at 12.8 (silence), lamp click at 13.35
-L[int(12.8*SR):int(13.3*SR)]*=0;Rr[int(12.8*SR):int(13.3*SR)]*=0
-add(click(.5),13.35,-.4)
-# --- reality (13.4-23.4): sparse low piano, typing ---
-for t0,m in [(13.6,45),(14.9,52),(16.2,48),(17.6,50),(19.0,45),(20.4,53),(21.8,52)]:
-    add(piano(m,4,.32),t0,-.2);add(piano(m+12,3,.1),t0+.6,.3)
-for k in range(26):
-    tt=15.05+k*.11+.04*rng.random()
-    if tt<17.95 and not(16.4<tt<17.0): add(click(.08),tt,.2)
-# --- turn (23.4-27.2): building ---
-for n in range(16):
-    add(piano([57,60,64,65,64,60][n%6]+(12 if n>9 else 0),2.5,.14+.01*n),23.4+n*.235,.4*np.sin(n))
-add(pad([50,57,62,65],4.2,.1,att=3.0,rel=.6),23.2,0)
-for k in range(10): add(click(.06),23.6+k*.13,.2)
-# --- reveal (27.2-34): resolve ---
-add(boom(.5),27.2);add(pad([41,53,57,60,64],6.8,.2,att=.2,rel=3.0),27.2)
-for n,m in enumerate([65,69,72,76,77]):add(piano(m,4,.2),27.25+n*.12,.3*n-.6)
+    d=(starts[k+1] if k<3 else 10.6)-starts[k]
+    add(pad(c,d+1.0,.16),starts[k],0)
+    n_notes=int(d/.25)
+    for n in range(n_notes):
+        m=c[n%4]+12+(12 if n%8>4 else 0);add(piano(m,2.0,.15),starts[k]+n*.25,.5*np.sin(n))
+for c0 in [2.6,5.4,7.4,8.4,9.5]: add(piano(84,1.5,.12),c0,.3)
+t=np.arange(int(.8*SR))/SR;sw=.28*rng.standard_normal(len(t))*(t/.8)**3;add(sw,9.85,0)
+# silence 10.65-11.1, lamp click at 11.15
+L[int(10.65*SR):int(11.12*SR)]*=0;Rr[int(10.65*SR):int(11.12*SR)]*=0
+add(click(.55),11.15,-.4);add(click(.25),11.25,-.4)
+# --- reality (11.2-20.2): sparse low piano, typing ---
+for t0,m in [(11.4,45),(12.7,52),(14.0,48),(15.4,50),(16.8,45),(18.2,53),(19.5,52)]:
+    add(piano(m,4,.36),t0,-.2);add(piano(m+12,3,.12),t0+.6,.3)
+def typing(a,b,v=.09):
+    tt=a
+    while tt<b:
+        add(click(v),tt,.2);tt+=.09+.06*rng.random()
+typing(12.95,13.3);typing(13.3,14.1);typing(14.6,15.35)
+# --- turn (20.2-23.6): building ---
+for n in range(14):
+    add(piano([57,60,64,65,64,60][n%6]+(12 if n>8 else 0),2.5,.15+.012*n),20.2+n*.24,.4*np.sin(n))
+add(pad([50,57,62,65],3.8,.12,att=2.6,rel=.5),20.0,0)
+typing(20.4,22.4,.08)
+# --- reveal (23.6-29): resolve ---
+add(boom(.55),23.6);add(pad([41,53,57,60,64],5.4,.22,att=.2,rel=2.4),23.6)
+for n,m in enumerate([65,69,72,76,77]):add(piano(m,4,.22),23.65+n*.12,.3*n-.6)
+typing(25.1,26.2,.07)
 # reverb
 def rev(x):
     ir=rng.standard_normal(int(2.2*SR))*np.exp(-np.arange(int(2.2*SR))/SR*2.6);ir/=np.sqrt((ir**2).sum())
     n=len(x)+len(ir);F=np.fft.rfft;y=np.fft.irfft(F(x,n)*F(ir,n),n)[:len(x)];return x+.35*y
 L2,R2=rev(L),rev(Rr)
-fade=np.ones(N);fade[-int(2*SR):]=np.linspace(1,0,int(2*SR))
-st=np.stack([L2*fade,R2*fade],1);st/=np.abs(st).max()/0.89
+fade=np.ones(N);fade[-int(1.2*SR):]=np.linspace(1,0,int(1.2*SR))
+st=np.stack([L2*fade,R2*fade],1);st/=np.abs(st).max()/0.94
 w=wave.open('score.wav','wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(SR);w.writeframes((st*32767).astype(np.int16).tobytes());w.close();print('score ok')
