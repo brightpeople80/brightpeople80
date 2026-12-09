@@ -40,3 +40,22 @@ Navy #0A223C, Gold #FDC202, Cream #F4EDDC (+ Deep Gold #B8902A for italic words 
 ## Instagram handle (changed by Belinda, confirmed 7 Dec 2026)
 - Current handle: @thelifeyoukeepplanning (no dot). Old handle @thel.ifeyoukeepplanning no longer valid.
 - Posts already published with the old handle on the image: 2 Dec idea-filter carousel (slide 4), 7 Dec "Don't wait for January" carousel (slide 4). Captions/bio use the new one from now on.
+
+## Creative Originality and Anti-Repetition Protocol (from Belinda, 9 Dec 2026)
+Before any new ad:
+1. Audit everything produced, approved or rejected, using `ALREADY-USED.md` (the creative register).
+2. List the messages and approaches already used.
+3. Find an unexplored need or angle in the book.
+4. Develop an original story.
+5. Write all-new narration.
+6. Compare it line by line against the register.
+7. Reject repeats BEFORE spending any credits.
+8. Submit ONE concept for approval before rendering.
+
+Rules:
+- Never reuse hooks, rhetorical questions, catchphrases or narrative sequences.
+- No paraphrasing old scripts, and no leaning repeatedly on the same emotional trigger, metaphor or pain point.
+- New background, typography, animation or camera angle is NOT originality.
+- Each ad must give the viewer a new insight.
+- Exempt from the repetition rule: official book facts, method names (SELECT, 30-day programme, Action and Evidence Log) and purchase instructions.
+- Update `ALREADY-USED.md` after every concept is approved or rejected.

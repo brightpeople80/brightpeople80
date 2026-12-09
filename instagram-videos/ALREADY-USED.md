@@ -77,3 +77,19 @@ Sources: **01** = Museum of Unfinished Dreams (gold standard); **E01–E15** = e
 - **Chapters not yet featured:** 2, 4, 7 and 8 (need the author's chapter summaries).
 - **Recognition examples:** waiting until you feel ready; buying tools before starting (the new laptop, the planner, the app); asking everyone's opinion before deciding; restarting from day one after missing a day; a new idea arriving halfway through a project.
 - **Formats:** a quiz-style "Which one are you?" Reel; a week-by-week roadmap Reel; a "five-minute action" challenge.
+
+## Added 9 Dec 2026 (audit for the Creative Originality protocol)
+Posted or produced since the list above:
+- **Niche Reel / "Stop forcing yourself into one niche"** (1 Dec, her video): "My problem was never choosing a niche. It was finishing." Idea Storm format, ideas orbiting her head.
+- **About me** (29 Nov, her words): folders full of ideas, the seminar sentence "How you do anything is how you do everything."
+- **56 days talking photo**: "Fifty-six days until my first book comes out. And honestly? I'm nervous." / "notebook full of plans… a life still on pause" / "Too many ideas. Overthinking every step. Scared of picking the wrong one." / "So I wrote the book I needed."
+- **Carousels:** "Planning or procrastinating?"; "Stop treating every good idea like an instruction" (idea filter, balance scale, funnel); "Don't wait for January" (calendar, finish one thing from 2026, 15 minutes a day); "FOMO isn't about…" (held).
+- **8 Dec HeyGen video**: "So many ideas, so many plans. But when do you actually begin?" (with SELECT + 30-day programme). Recut 9 Dec, then the STORIFY recreation. **REJECTED: it repeated lines from 01 and the 56-days video.**
+- **Bookshelf / page-flip Reel**, **"You're not lazy" Reel** (declined).
+
+Hooks now also used: "So many ideas, so many plans" · "When do you actually begin?" · "Stop forcing yourself into one niche" · "Don't wait for January" · "Planning or procrastinating?" · "Stop treating every good idea like an instruction" · "A life on pause".
+Metaphors now also used: pause button, fork in the road, stairs of question marks, light bulbs multiplying, folder marked LATER, notebook stopping at page six, pages flying into the book, tangle straightening into an arrow (third time: retire it), balance scale, funnel, December calendar.
+Pain points now heavily used (rest them): too many ideas · overthinking · fear of choosing wrong · unfinished notebooks/folders · waiting for a fresh start.
+
+## Proposed, awaiting approval
+- **"Receipts vs Evidence"** (9 Dec): buying the tools before starting; the Action and Evidence Log; Week 1 "Start small". See `concepts/2026-12-09-receipts-vs-evidence.md`.
