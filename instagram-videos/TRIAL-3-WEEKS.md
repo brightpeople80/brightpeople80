@@ -60,3 +60,4 @@ Belinda: the niche video is her "Stop forcing yourself into one niche" Reel (pos
 - Best times (Metricool, IG, UK): 10:00 strongest every day (Wed/Thu/Fri top); 18:00 best evening (Thu strongest); after 19:00 drops fast; weekends ~half.
 - 10 Dec 10:07 check: Imagined Self v2 Reel PUBLISHED at 10:00: https://www.instagram.com/reel/Dgw5KOGBozn/ (track this one). Permission carousel still pending for 18:00.
 - 10 Dec 18:07 check: Permission carousel STUCK in PUBLISHING (same as 7 Dec). Not reposted. Backup slides + caption in Drive folder 1pl1yd60rOrcH39vlO4hlQ3bkL-TN6eoE. Re-check booked 18:40.
+- 10 Dec 18:40 re-check: Permission carousel PUBLISHED (late, after stuck PUBLISHING): https://www.instagram.com/p/Dgxw_MJjd-t/ (track this one). Drive backup not needed.
