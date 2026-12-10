@@ -59,3 +59,4 @@ Belinda: the niche video is her "Stop forcing yourself into one niche" Reel (pos
 - 21:17: Belinda: "Post the reel 10.00am, the carousel 6pm, no permission needed". Imagined Self v2 Reel scheduled Metricool auto Thu 10 Dec 10:00 (uuid -7321681267781122029). Permission carousel stays Thu 10 Dec 18:00. Checks booked 10:07 and 18:07.
 - Best times (Metricool, IG, UK): 10:00 strongest every day (Wed/Thu/Fri top); 18:00 best evening (Thu strongest); after 19:00 drops fast; weekends ~half.
 - 10 Dec 10:07 check: Imagined Self v2 Reel PUBLISHED at 10:00: https://www.instagram.com/reel/Dgw5KOGBozn/ (track this one). Permission carousel still pending for 18:00.
+- 10 Dec 18:07 check: Permission carousel STUCK in PUBLISHING (same as 7 Dec). Not reposted. Backup slides + caption in Drive folder 1pl1yd60rOrcH39vlO4hlQ3bkL-TN6eoE. Re-check booked 18:40.
