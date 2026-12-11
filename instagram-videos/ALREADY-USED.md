@@ -102,3 +102,9 @@ Pain points now heavily used (rest them): too many ideas · overthinking · fear
 - Hook: "Have you noticed how easily we make time for things that other people expect from us?"
 - Ideas: needing permission for yourself; permission to be unavailable / disappoint someone / spend an afternoon on what matters only to us; generosity with time vs first claim; 15 minutes tomorrow, no justification.
 - Visuals: permission slip (unsigned, then signed "me"), "your day" bar (OTHERS x5, YOU), clock with a gold 15-minute wedge, her seated photo in the arch.
+
+## FOMO carousel (posted 11 Dec 2026)
+- Hook: "FOMO isn't about parties." Picking the wrong idea is the fear.
+- Visual: a signpost with a gold YOU circle.
+- 3 steps: regret test, 30 days before judging, one list for the rest.
+- Close: "For anyone who can't pick just one."

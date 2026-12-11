@@ -61,3 +61,9 @@ Belinda: the niche video is her "Stop forcing yourself into one niche" Reel (pos
 - 10 Dec 10:07 check: Imagined Self v2 Reel PUBLISHED at 10:00: https://www.instagram.com/reel/Dgw5KOGBozn/ (track this one). Permission carousel still pending for 18:00.
 - 10 Dec 18:07 check: Permission carousel STUCK in PUBLISHING (same as 7 Dec). Not reposted. Backup slides + caption in Drive folder 1pl1yd60rOrcH39vlO4hlQ3bkL-TN6eoE. Re-check booked 18:40.
 - 10 Dec 18:40 re-check: Permission carousel PUBLISHED (late, after stuck PUBLISHING): https://www.instagram.com/p/Dgxw_MJjd-t/ (track this one). Drive backup not needed.
+
+## Fri 11 Dec 2026
+- 07:48 Scheduled the FOMO carousel (4 slides) for 10:00 UK on Metricool, set to post automatically (id 463540386, uuid 5635824434116183281).
+  - Fixes: handle on every slide, text at least 32px, YOU circle no longer cut off, badge reads 43 days.
+  - Score 8.5/10. Slide 3 works as the recap slide.
+- Check booked for 10:07.
