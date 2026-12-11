@@ -67,3 +67,4 @@ Belinda: the niche video is her "Stop forcing yourself into one niche" Reel (pos
   - Fixes: handle on every slide, text at least 32px, YOU circle no longer cut off, badge reads 43 days.
   - Score 8.5/10. Slide 3 works as the recap slide.
 - Check booked for 10:07.
+- 10:07 check: PUBLISHED on time. https://www.instagram.com/p/DgzeYFOkaj_/ (no delay this time).
