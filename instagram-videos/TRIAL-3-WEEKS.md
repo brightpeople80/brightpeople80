@@ -68,3 +68,7 @@ Belinda: the niche video is her "Stop forcing yourself into one niche" Reel (pos
   - Score 8.5/10. Slide 3 works as the recap slide.
 - Check booked for 10:07.
 - 10:07 check: PUBLISHED on time. https://www.instagram.com/p/DgzeYFOkaj_/ (no delay this time).
+
+## Sat 12 Dec 2026
+- 07:26 Scheduled the Maya Christmas Reel (48 s, Joanna ElevenLabs voice, AI label on) for 10:00 UK on Metricool, set to post automatically (uuid -9079857273113457976). Score 25/28 (A), 8.9/10. Caption v2 (linter READY) swapped in at 07:28 (id now 464923142).
+- 10:07 check: PUBLISHED on time. https://www.instagram.com/reel/Dg2DGlQhiuT/ (track against BRIEF-CHRISTMAS targets: 120+ views, skip under 60%, avg watch 12 s+, 3+ saves/shares, 1+ follow in 7 days).

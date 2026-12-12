@@ -108,3 +108,7 @@ Pain points now heavily used (rest them): too many ideas · overthinking · fear
 - Visual: a signpost with a gold YOU circle.
 - 3 steps: regret test, 30 days before judging, one list for the rest.
 - Close: "For anyone who can't pick just one."
+
+## Maya Christmas Reel (posted 12 Dec 2026)
+- Christmas retelling of the Maya trailer: "Everyone at Christmas dinner said, 'You should sell this.'" Price didn't work, two guests asked to be taught, test of eight paid bookings for one workshop.
+- Close: "This Christmas, test one idea." Joanna voice. https://www.instagram.com/reel/Dg2DGlQhiuT/
