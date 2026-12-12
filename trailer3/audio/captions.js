@@ -1,23 +1,23 @@
 window.CAPS_DATA = [
  {
-  "text": "At Christmas,",
-  "s": 0.4,
-  "e": 1.62
+  "text": "Everyone at Christmas dinner said,",
+  "s": 0.1,
+  "e": 2.08
  },
  {
-  "text": "everyone loved Maya’s cooking.",
-  "s": 1.64,
-  "e": 3.74
+  "text": "“You should sell this.”",
+  "s": 2.1,
+  "e": 3.94
  },
  {
   "text": "Would they pay for it?",
-  "s": 3.76,
-  "e": 5.04
+  "s": 3.96,
+  "e": 5.19
  },
  {
   "text": "The price didn’t work.",
-  "s": 5.06,
-  "e": 6.8
+  "s": 5.21,
+  "e": 6.89
  },
  {
   "text": "But two guests asked,",

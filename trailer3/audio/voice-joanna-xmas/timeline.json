@@ -1,85 +1,97 @@
 [
  {
   "id": "l1",
-  "text": "At Christmas, everyone loved Maya's cooking.",
-  "start": 0.45,
-  "dur": 3.22,
+  "text": "Everyone at Christmas dinner said, \"You should sell this.\"",
+  "start": 0.15,
+  "dur": 3.52,
   "words": [
    {
-    "w": "At",
-    "t": 0.45
+    "w": "Everyone",
+    "t": 0.15
    },
    {
-    "w": "Christmas,",
-    "t": 0.89
+    "w": "at",
+    "t": 0.67
    },
    {
-    "w": "everyone",
-    "t": 1.69
+    "w": "Christmas",
+    "t": 0.79
    },
    {
-    "w": "loved",
-    "t": 2.13
+    "w": "dinner",
+    "t": 1.19
    },
    {
-    "w": "Maya's",
-    "t": 2.53
+    "w": "said,",
+    "t": 1.59
    },
    {
-    "w": "cooking.",
-    "t": 2.89
+    "w": "\"You",
+    "t": 2.15
+   },
+   {
+    "w": "should",
+    "t": 2.39
+   },
+   {
+    "w": "sell",
+    "t": 2.71
+   },
+   {
+    "w": "this.\"",
+    "t": 3.03
    }
   ]
  },
  {
   "id": "l2",
   "text": "Would they pay for it?",
-  "start": 3.75,
+  "start": 3.95,
   "dur": 1.16,
   "words": [
    {
     "w": "Would",
-    "t": 3.81
+    "t": 4.01
    },
    {
     "w": "they",
-    "t": 3.97
+    "t": 4.17
    },
    {
     "w": "pay",
-    "t": 4.13
+    "t": 4.33
    },
    {
     "w": "for",
-    "t": 4.37
+    "t": 4.57
    },
    {
     "w": "it?",
-    "t": 4.53
+    "t": 4.73
    }
   ]
  },
  {
   "id": "l3",
   "text": "The price didn't work.",
-  "start": 5.05,
+  "start": 5.2,
   "dur": 1.4,
   "words": [
    {
     "w": "The",
-    "t": 5.11
+    "t": 5.26
    },
    {
     "w": "price",
-    "t": 5.27
+    "t": 5.42
    },
    {
     "w": "didn't",
-    "t": 5.67
+    "t": 5.82
    },
    {
     "w": "work.",
-    "t": 5.91
+    "t": 6.06
    }
   ]
  },

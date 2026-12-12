@@ -3,7 +3,7 @@ Christmas version (12 Dec 2026), Joanna voice. Run from the project root: python
 import json
 TL = {l['id']: l for l in json.load(open('audio/timeline.json'))}
 # (line id, first word, last word, display text). l12 ("Tap the link in bio.") is shown as the end-card button instead.
-P = [('l1', 0, 1, 'At Christmas,'), ('l1', 2, 5, 'everyone loved Maya’s cooking.'), ('l2', 0, 4, 'Would they pay for it?'),
+P = [('l1', 0, 4, 'Everyone at Christmas dinner said,'), ('l1', 5, 8, '“You should sell this.”'), ('l2', 0, 4, 'Would they pay for it?'),
      ('l3', 0, 3, 'The price didn’t work.'), ('l4', 0, 3, 'But two guests asked,'), ('l4', 4, 7, '“Could you teach us?”'),
      ('l5', 0, 5, 'So instead of waiting for January,'), ('l5', 6, 9, 'Maya set a test:'), ('l5', 10, 12, 'eight paid bookings'), ('l5', 13, 15, 'for one workshop.'),
      ('l6', 0, 4, 'The Life You Keep Planning'), ('l6', 5, 11, 'shows you how to test an idea,'), ('l6', 12, 15, 'move one project forward'),
