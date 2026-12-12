@@ -1,0 +1,43 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><style>
+@font-face{font-family:"Montserrat";src:url("../instagram-foundation/assets/Montserrat-normal.woff2") format("woff2");font-weight:100 900}
+@font-face{font-family:"SS4";src:url("../instagram-foundation/assets/SourceSerif4-normal.woff2") format("woff2");font-weight:200 900}
+@font-face{font-family:"SS4";src:url("../instagram-foundation/assets/SourceSerif4-italic.woff2") format("woff2");font-weight:200 900;font-style:italic}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:#0a223c;font-family:Montserrat,sans-serif;color:#fff;position:relative;overflow:hidden}
+.glow{position:absolute;left:-200px;top:120px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(253,194,2,.10),rgba(253,194,2,0) 65%)}
+.rule{position:absolute;left:46px;top:64px;bottom:196px;width:2px;background:#fdc202;opacity:.85}
+.brand{position:absolute;top:58px;left:0;right:0;text-align:center;font-weight:800;font-size:22px;letter-spacing:.34em;color:#fff}
+.brand b{color:#fdc202;font-weight:800}
+.frame{position:absolute;left:84px;top:182px;width:432px;height:952px;border-radius:216px 216px 18px 18px;border:3px solid #fdc202;padding:12px}
+.photo{position:relative;width:100%;height:100%;border-radius:204px 204px 10px 10px;overflow:hidden;background:radial-gradient(circle at 50% 30%,#fffaf0 0%,#f4eddc 38%,#e6d4ac 100%)}
+.photo:before{content:'';position:absolute;left:-20%;right:-20%;bottom:0;height:22%;background:linear-gradient(180deg,rgba(214,190,140,0) 0%,#d8c08f 100%)}
+.photo img{position:absolute;left:50%;bottom:0;height:var(--h,92%);transform:translateX(-50%)}
+.h{position:absolute;left:566px;top:178px;font-family:SS4;font-weight:600;font-size:122px;line-height:.86;letter-spacing:-.02em;color:#fff}
+.h i{font-weight:500;color:#fdc202}
+.line{position:absolute;left:572px;right:60px;top:428px;height:3px;background:#fdc202}
+.txt{position:absolute;left:572px;right:56px;top:452px;font-size:19.5px;line-height:1.42;color:#e9eef5;display:flex;flex-direction:column;gap:9px}
+.txt .q{font-family:SS4;font-style:italic;font-size:25px;line-height:1.3;color:#fdc202;padding:2px 0 2px 16px;border-left:3px solid #fdc202}
+.txt em{font-family:SS4;font-style:italic;font-size:24px;color:#fdc202}
+.band{position:absolute;left:0;right:0;bottom:0;height:150px;background:#fdc202;display:flex;align-items:center;justify-content:center;gap:28px}
+.band .t{font-weight:800;font-size:34px;letter-spacing:.06em;color:#0a223c;text-transform:uppercase}
+.band .a{font-weight:700;font-size:22px;letter-spacing:.28em;color:#0a223c;text-transform:uppercase;opacity:.85}
+.band .d{width:2px;height:46px;background:#0a223c;opacity:.5}
+</style></head><body>
+<div class="glow"></div><div class="rule"></div>
+<div class="brand">THE LIFE YOU <b>KEEP PLANNING</b></div>
+<div class="frame"><div class="photo" id="ph"><img id="im"></div></div>
+<div class="h">about<br><i>me.</i></div>
+<div class="line"></div>
+<div class="txt">
+<p>I've never been short of ideas. Finishing them, however, was a different story.</p>
+<p>For years, I had folders full of ideas, unfinished projects and plans I genuinely believed in. I often wondered why I struggled to follow through.</p>
+<p>Then, at a seminar, I heard a sentence that changed the way I thought:</p>
+<p class="q">&ldquo;How you do anything is how you do everything.&rdquo;</p>
+<p>I started asking myself different questions. What if I focused on one thing at a time? What if I finished the book I had started a year earlier?</p>
+<p>That shift in thinking led to the SELECT method and, eventually, The Life You Keep Planning.</p>
+<p>This book is personal to me. I wrote it because I understand what it feels like to see so many possibilities and struggle to choose just one.</p>
+<p>I'm Belinda Bright N., and this is the story behind my book.</p>
+</div>
+<div class="band"><div class="t">Belinda Bright N.</div><div class="d"></div><div class="a">Author</div></div>
+<script>const q=new URLSearchParams(location.search);document.getElementById('im').src=q.get('img')||'seated-34.png';if(q.get('pos'))document.getElementById('ph').style.setProperty('--h',q.get('pos'));</script>
+</body></html>

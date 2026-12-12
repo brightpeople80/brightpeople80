@@ -1,0 +1,87 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><style>
+@font-face{font-family:"M";src:url("../instagram-foundation/assets/Montserrat-normal.woff2") format("woff2");font-weight:100 900}
+@font-face{font-family:"S";src:url("../instagram-foundation/assets/SourceSerif4-normal.woff2") format("woff2");font-weight:200 900}
+@font-face{font-family:"S";src:url("../instagram-foundation/assets/SourceSerif4-italic.woff2") format("woff2");font-weight:200 900;font-style:italic}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#0a223c;--y:#fdc202;--cream:#f4eddc}
+body{width:1080px;height:1350px;overflow:hidden;font-family:M,sans-serif;position:relative}
+.navy{background:radial-gradient(circle at 80% 10%,#123257 0%,#0a223c 55%,#071a2f 100%);color:#fff}
+.cream{background:var(--cream);color:var(--navy)}
+.top{position:absolute;top:70px;left:90px;right:90px;font-weight:800;font-size:22px;letter-spacing:.32em}
+.top b{color:var(--y)}.cream .top b{color:#b8902a}
+.num{position:absolute;bottom:62px;right:90px;font-weight:800;font-size:24px;letter-spacing:.1em;opacity:.8}
+.foot{position:absolute;bottom:62px;left:90px;font-weight:800;font-size:22px;letter-spacing:.24em}
+.foot span{opacity:.6;font-weight:600;margin-left:14px}
+.swipe{position:absolute;bottom:52px;right:170px;background:var(--y);color:var(--navy);font-weight:800;font-size:22px;padding:12px 22px;border-radius:10px;letter-spacing:.08em}
+.rule{position:absolute;left:90px;width:120px;height:5px;background:var(--y)}
+h1{position:absolute;left:90px;right:90px;font-family:S;font-weight:700;line-height:.98;letter-spacing:-.015em}
+h1 i{font-style:italic;font-weight:600;color:var(--y)}
+.cream h1 i{color:#b8902a}
+.note{position:absolute;background:#fffdf7;color:var(--navy);border-radius:6px;box-shadow:0 22px 50px rgba(0,0,0,.28);padding:46px 54px;font-family:S;font-size:52px;line-height:1.22;transform:rotate(-1.2deg)}
+.note:before{content:'';position:absolute;left:0;right:0;top:0;bottom:0;background:repeating-linear-gradient(180deg,transparent 0 62px,rgba(10,34,60,.07) 62px 64px);border-radius:6px;pointer-events:none}
+.hl{background:linear-gradient(180deg,transparent 55%,rgba(253,194,2,.55) 55%);padding:0 4px}
+.list{display:flex;flex-direction:column;gap:26px}
+.item{display:flex;align-items:center;gap:30px;font-family:S;font-size:56px}
+.box{width:50px;height:50px;border:4px solid var(--navy);border-radius:8px;position:relative;flex:none}
+.box:after{content:'';position:absolute;left:12px;top:-4px;width:16px;height:32px;border:solid #b8902a;border-width:0 7px 7px 0;transform:rotate(40deg)}
+.domino{position:absolute;bottom:200px;left:90px;right:90px;display:flex;gap:18px;align-items:flex-end}
+.d{flex:1 1 0;min-width:0;height:340px;border-radius:14px;background:linear-gradient(180deg,#F4EDDC,#F4EDDC);box-shadow:0 18px 30px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center}
+.d span{transform:rotate(-90deg);white-space:nowrap;font-weight:800;font-size:28px;letter-spacing:.06em;color:var(--navy)}
+.d.g{background:linear-gradient(180deg,#FDC202,#FDC202);height:390px}
+.arch{position:absolute;border:4px solid var(--y);border-radius:260px 260px 16px 16px;padding:14px}
+.arch .in{width:100%;height:100%;border-radius:246px 246px 8px 8px;overflow:hidden;position:relative;background:radial-gradient(circle at 50% 30%,#F4EDDC 0%,#f4eddc 38%,#F4EDDC 100%)}
+.arch img{position:absolute;left:50%;bottom:0;height:88%;transform:translateX(-50%)}
+.card{position:absolute;border-radius:10px;padding:40px 48px;font-family:S;font-size:50px;line-height:1.2;box-shadow:0 22px 50px rgba(0,0,0,.3)}
+.cover{position:absolute;box-shadow:0 30px 60px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08);border-radius:4px}
+</style></head><body><div id="r"></div><script>
+const S={
+1:`<div class="navy" style="position:absolute;inset:0">
+ <div class="top">THE LIFE YOU <b>KEEP PLANNING</b></div>
+ <h1 style="top:210px;font-size:132px">Planning or<br><i>procrastinating?</i></h1>
+ <div class="rule" style="top:520px"></div>
+ <div class="note" style="left:90px;right:110px;top:650px;font-size:68px;padding:60px 64px">Planning can become a <span class="hl">sophisticated form of procrastination.</span></div>
+ <div class="foot">BELINDA BRIGHT N.<span>| AUTHOR</span></div><div class="swipe">SWIPE →</div><div class="num">1/4</div></div>`,
+2:`<div class="cream" style="position:absolute;inset:0">
+ <div class="top">THE LIFE YOU <b>KEEP PLANNING</b></div>
+ <h1 style="top:180px;font-size:120px">Let's talk<br>about it.</h1>
+ <div class="note" style="left:90px;right:90px;top:520px;transform:rotate(.8deg);padding:64px 60px"><div class="list" style="gap:44px">
+  <div class="item"><div class="box"></div>Another notebook.</div>
+  <div class="item"><div class="box"></div>Another business idea.</div>
+  <div class="item"><div class="box"></div>Another perfect plan.</div></div>
+  <div style="margin-top:64px;font-weight:700;font-size:66px"><span class="hl">But what happened to the last one?</span></div></div>
+ <div class="num">2/4</div></div>`,
+3:`<div class="navy" style="position:absolute;inset:0">
+ <div class="top">THE LIFE YOU <b>KEEP PLANNING</b></div>
+ <h1 style="top:180px;font-size:130px">The <i>pattern</i></h1>
+ <div class="rule" style="top:350px"></div>
+ <div style="position:absolute;left:90px;right:90px;top:410px;font-size:60px;line-height:1.28;font-weight:600">Sometimes, starting something new feels easier than finishing something difficult.</div>
+ <div class="domino"><div class="d"><span>NEW IDEA</span></div><div class="d"><span>NEW PLAN</span></div><div class="d"><span>NEW PROJECT</span></div><div class="d"><span>NEW IDEA</span></div><div class="d g"><span>UNFINISHED</span></div></div>
+ <div class="num">3/7</div></div>`,
+4:`<div class="navy" style="position:absolute;inset:0">
+ <div class="top">THE LIFE YOU <b>KEEP PLANNING</b></div>
+ <h1 style="top:160px;font-size:110px;left:560px">My<br><i>story</i></h1>
+ <div class="arch" style="left:70px;top:160px;width:460px;height:900px"><div class="in"><img src="me.png"></div></div>
+ <div class="note" style="left:470px;right:70px;top:520px;font-size:46px;padding:40px 44px">I had folders full of ideas and very few finished projects.<div style="margin-top:26px;font-weight:700"><span class="hl">I know this pattern because I lived it.</span></div></div>
+ <div class="foot">BELINDA BRIGHT N.<span>| AUTHOR</span></div><div class="num">4/7</div></div>`,
+5:`<div class="navy" style="position:absolute;inset:0">
+ <div class="top">THE LIFE YOU <b>KEEP PLANNING</b></div>
+ <h1 style="top:180px;font-size:130px">What<br><i>changed?</i></h1>
+ <div class="card" style="font-size:66px;padding:54px 60px;left:90px;right:170px;top:580px;background:#fffdf7;color:#0a223c;transform:rotate(-1.5deg)">I stopped asking what else I could <b>start.</b></div>
+ <div class="card" style="font-size:66px;padding:54px 60px;left:170px;right:90px;top:900px;background:var(--y);color:#0a223c;transform:rotate(1.2deg);font-weight:600">I started asking what I could <b>finish.</b></div>
+ <div class="num">3/4</div></div>`,
+6:`<div class="cream" style="position:absolute;inset:0">
+ <div class="top">THE LIFE YOU <b>KEEP PLANNING</b></div>
+ <h1 style="top:180px;font-size:130px">Try this<br><i>today</i></h1>
+ <div class="note" style="left:90px;right:90px;top:560px;transform:rotate(-.6deg);padding:70px 60px"><div class="list" style="gap:70px">
+  <div class="item"><div class="box"></div>Choose one unfinished project.</div>
+  <div class="item"><div class="box"></div>Give it 10 minutes today.</div>
+  <div class="item"><div class="box"></div>No new plan required.</div></div></div>
+ <div class="num">6/7</div></div>`,
+7:`<div class="navy" style="position:absolute;inset:0">
+ <div class="top">THE LIFE YOU <b>KEEP PLANNING</b></div>
+ <h1 style="top:170px;font-size:84px;line-height:1.08">What have you been planning for months but <i>still haven't finished?</i></h1>
+ <img class="cover" src="cover.png" style="left:50%;transform:translateX(-50%);top:550px;height:580px">
+ <div style="position:absolute;left:90px;right:90px;bottom:120px;text-align:center;font-size:32px;font-weight:700;letter-spacing:.04em">Tell me in the comments.</div>
+ <div class="num">4/4</div></div>`};
+document.getElementById('r').innerHTML=S[new URLSearchParams(location.search).get('s')];
+</script></body></html>
