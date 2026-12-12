@@ -35,7 +35,7 @@ const [W, H] = format === 'landscape' ? [1920, 1080] : [1080, 1920];
     return;
   }
 
-  const outFile = path.join(outDir, `maya-trailer-vertical-1080x1920.mp4`);
+  const outFile = path.join(outDir, process.env.OUT || 'maya-trailer-vertical-1080x1920.mp4');
   // soundtrack (voice + music) is muxed in when audio/soundtrack.wav exists
   const audio = path.join(__dirname, 'audio', 'soundtrack.wav');
   const audioArgs = fs.existsSync(audio) ? ['-i', audio, '-map', '0:v', '-map', '1:a', '-c:a', 'aac', '-b:a', '192k', '-shortest'] : [];

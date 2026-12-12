@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Maya's Test</title>
+<title>Maya's Test (Christmas)</title>
 <style>
   @font-face { font-family: 'Montserrat'; font-weight: 100 900; src: url(../assets/fonts/Montserrat-normal.woff2) format('woff2'); }
   @font-face { font-family: 'Source Serif 4'; font-style: normal; font-weight: 200 900; src: url(../assets/fonts/SourceSerif4-normal.woff2) format('woff2'); }
@@ -46,6 +46,19 @@
   #e-quiz .gl { position: absolute; top: 0; bottom: 0; width: 120px; left: -160px; background: linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent); }
   #e-url { left: 64px; top: 1288px; font: 700 34px Montserrat; color: #fff; white-space: nowrap; letter-spacing: .005em; }
   #e-line { left: 0; top: 0; opacity: 1 !important; }
+  /* ---- Christmas layers (12 Dec 2026) ---- */
+  #e-xmas { left: 66px; top: 520px; font: italic 600 40px 'Source Serif 4'; color: var(--gold); white-space: nowrap; }
+  #e-cta { left: 64px; top: 1392px; padding: 18px 40px; border-radius: 60px; background: var(--gold); color: var(--navy); font: 900 50px Montserrat; white-space: nowrap; box-shadow: 0 14px 40px rgba(251,195,18,.35); }
+  #snow { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+  #lights { position: absolute; left: 0; top: 0; }
+  #hook { position: absolute; left: 84px; top: 300px; opacity: 0; }
+  #hook .a { font: 800 56px Montserrat; color: var(--ivory); text-shadow: 0 4px 24px rgba(3,9,20,.95); }
+  #hook .b { font: 700 90px/1.0 Caveat; color: var(--gold); text-shadow: 0 6px 30px rgba(3,9,20,.95); margin-top: 6px; }
+  #badge { position: absolute; right: 64px; top: 250px; width: 150px; opacity: 0; transform-origin: 50% 60%; }
+  #badge img { width: 150px; display: block; border-radius: 4px; box-shadow: 0 16px 34px rgba(0,0,0,.6); }
+  #badge .t { margin-top: 10px; font: 800 24px Montserrat; color: var(--gold); text-align: center; text-shadow: 0 3px 12px rgba(3,9,20,.9); }
+  #badge .gl { position: absolute; left: 0; top: 0; width: 150px; height: 225px; overflow: hidden; border-radius: 4px; }
+  #badge .gl i { position: absolute; top: -20px; width: 60px; height: 280px; left: -90px; background: linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent); transform: rotate(12deg); }
 </style>
 </head>
 <body>
@@ -58,16 +71,22 @@
     <div id="e-title">The Life You<br>Keep Planning</div>
     <div id="e-author">Belinda Bright N.</div>
     <div id="e-date">Out 23 January 2027</div>
+    <div id="e-xmas">This Christmas, test one idea.</div>
     <img id="e-stack" src="assets/book-stack-soft.png" alt="">
     <div id="e-reader"><img src="assets/front-cover.png" alt=""></div>
     <!-- PHONE SCREEN: replace the stand-in image with the real quiz recording (assets/quiz.mp4) -->
     <div id="e-phone"><div class="scr"><img id="phone-media" src="assets/phone-screen-standin.png" alt=""></div><div class="notch"></div></div>
     <div id="e-paper" class="price">Paperback <b>£9.99</b><small>Coming soon</small></div>
-    <div id="e-kindle" class="price">Kindle <b>£3.99</b></div>
+    <div id="e-kindle" class="price">Kindle <b>£3.99</b><small>Pre-order now</small></div>
     <div id="e-quiz">Take the free quiz<span class="gl"></span></div>
-    <div id="e-url">thelifeyoukeepplanningbook.netlify.app</div>
+    <div id="e-url">thelifeyoukeepplanning.com</div>
+    <div id="e-cta">Tap the link in bio</div>
   </div>
   <div class="layer" id="testL"><div id="test"><div class="k">Maya’s test:</div><div class="v">8 paid bookings</div><div class="rule"></div></div></div>
+  <div class="layer" id="badgeL"><div id="badge"><img src="assets/front-cover.png" alt=""><div class="gl"><i></i></div><div class="t">Out 23.01.27</div></div></div>
+  <div class="layer" id="hookL"><div id="hook"><div class="a">Christmas dinner.</div><div class="b">“You should sell this!”</div></div></div>
+  <div class="layer" id="snowL"><canvas id="snow" width="1080" height="1920"></canvas></div>
+  <div class="layer" id="lightsL"><svg id="lights" width="1080" height="200" viewBox="0 0 1080 200"></svg></div>
   <div class="layer" id="caps"></div>
 </div>
 <script src="audio/captions.js"></script>
@@ -75,7 +94,7 @@
 import * as THREE from './vendor/three.module.js';
 import { RoomEnvironment } from './vendor/RoomEnvironment.js';
 
-const DURATION = 33.0;
+const DURATION = 48.0;
 window.DURATION = DURATION;
 const params = new URLSearchParams(location.search);
 
@@ -345,6 +364,7 @@ const CAM = [
   [25.4, [-1.0, 9.2, 1.5], 0, 44, 31],
   [27.0, [-1.0, 9.2, 1.5], 0, 44, 35],
   [33.0, [-1.0, 9.2, 1.5], 0, 44, 35.6],
+  [48.0, [-1.0, 9.2, 1.5], 0, 44, 36.4],
 ];
 function setCamera(t) {
   let i = 0; while (i < CAM.length - 2 && t > CAM[i + 1][0]) i++;
@@ -373,6 +393,27 @@ function place(obj, t, born, focusIn, focusOut, park, parkScale, pageAnchor) {
 // ------------------------------------------------------------------ seek
 const capsEl = document.getElementById('caps');
 let CAPS = [];
+const snowCv = document.getElementById('snow'), snowG = snowCv.getContext('2d');
+const FLAKES = Array.from({ length: 150 }, (_, i) => { const r = (n) => { const x = Math.sin(i * 127.1 + n * 311.7) * 43758.5453; return x - Math.floor(x); };
+  return { x: r(1) * 1080, y: r(2) * 1920, s: 1.4 + r(3) * 4.2, v: 40 + r(4) * 90, w: .6 + r(5) * 1.6, p: r(6) * 6.28, a: .35 + r(7) * .55 }; });
+function drawSnow(t, alpha) {
+  snowG.clearRect(0, 0, 1080, 1920);
+  for (const f of FLAKES) { const y = (f.y + f.v * t) % 1960 - 20, x = (f.x + Math.sin(t * f.w + f.p) * 26 + 1080) % 1080;
+    snowG.globalAlpha = f.a * alpha; snowG.fillStyle = '#fff8ea'; snowG.beginPath(); snowG.arc(x, y, f.s, 0, 6.283); snowG.fill(); }
+  snowG.globalAlpha = 1;
+}
+const lightsSvg = document.getElementById('lights'); const BULBS = [];
+(function buildLights() {
+  const ns = 'http://www.w3.org/2000/svg', wire = document.createElementNS(ns, 'path');
+  wire.setAttribute('d', 'M -20 40 Q 140 130 300 60 Q 460 130 620 60 Q 780 130 940 60 Q 1020 100 1100 50');
+  wire.setAttribute('fill', 'none'); wire.setAttribute('stroke', '#2b3a52'); wire.setAttribute('stroke-width', '3'); lightsSvg.appendChild(wire);
+  const L = wire.getTotalLength();
+  for (let i = 0; i < 18; i++) { const p = wire.getPointAtLength(L * (i + .5) / 18), g = document.createElementNS(ns, 'circle'), c = document.createElementNS(ns, 'circle');
+    g.setAttribute('cx', p.x); g.setAttribute('cy', p.y + 12); g.setAttribute('r', 22); g.setAttribute('fill', 'rgba(251,195,18,.28)');
+    c.setAttribute('cx', p.x); c.setAttribute('cy', p.y + 12); c.setAttribute('r', 8); c.setAttribute('fill', i % 3 === 1 ? '#fff4d6' : '#fbc312');
+    lightsSvg.appendChild(g); lightsSvg.appendChild(c); BULBS.push([g, c, i]); }
+})();
+function drawLights(t) { for (const [g, c, i] of BULBS) { const tw = .55 + .45 * Math.sin(t * 2.4 + i * 1.7); g.style.opacity = tw; c.style.opacity = .65 + .35 * tw; } }
 function render(t) {
   setCamera(t);
   // ---- shot 1: drawer, card, line, kitchen
@@ -450,19 +491,30 @@ function render(t) {
   canvas.style.filter = dim > 0 ? `blur(${(dim * 9).toFixed(2)}px) brightness(${(1 - dim * .35).toFixed(3)})` : '';
   const S = (id, a, b, dy = 40) => { const el = document.getElementById(id), x = eo(k(t, a, b)); el.style.opacity = x; el.style.transform = `translateY(${((1 - x) * dy).toFixed(1)}px)`; };
   document.getElementById('endbg').style.opacity = dim;
-  S('e-title', 26.15, 26.6); S('e-author', 26.3, 26.7, 20); S('e-date', 26.4, 26.8, 20);
-  S('e-stack', 26.25, 26.8, 120); S('e-reader', 26.45, 26.95, 120); S('e-phone', 26.3, 27.0, 520);
-  S('e-paper', 26.7, 27.0, 20); S('e-kindle', 26.75, 27.05, 20); S('e-quiz', 26.6, 26.95, 30); S('e-url', 26.7, 27.0, 20);
+  S('e-title', 26.15, 26.6); S('e-author', 26.3, 26.7, 20); S('e-date', 26.4, 26.8, 20); S('e-xmas', 27.0, 27.5, 20);
+  S('e-stack', 26.25, 26.8, 120); S('e-reader', 26.45, 26.95, 120); S('e-phone', 40.1, 40.8, 520);
+  S('e-kindle', 29.6, 29.95, 20); S('e-paper', 33.2, 33.55, 20); S('e-quiz', 40.2, 40.55, 30); S('e-url', 40.35, 40.7, 20); S('e-cta', 45.6, 45.95, 30);
+  const pz = (id, a) => { const el = document.getElementById(id), x = Math.sin(k(t, a, a + .55) * Math.PI); el.style.transform += ` scale(${(1 + .07 * x).toFixed(4)})`; el.style.transformOrigin = '0 50%'; };
+  pz('e-kindle', 30.6); pz('e-paper', 34.2); pz('e-date', 36.3); pz('e-cta', 46.3);
   const path = document.getElementById('e-path'), PL = path.getTotalLength();
   path.style.strokeDasharray = PL; path.style.strokeDashoffset = PL * (1 - eio(k(t, 26.2, 27.0)));
   path.style.opacity = t > 26.15 ? 1 : 0;
-  document.querySelector('#e-quiz .gl').style.left = `${lerp(-160, 860, eio(k(t, 28.3, 28.95)))}px`;
-  const q = document.getElementById('e-quiz'), pulse = Math.sin(k(t, 28.3, 28.8) * Math.PI);
+  document.querySelector('#e-quiz .gl').style.left = `${lerp(-160, 860, eio(k(t, 41.4, 42.05)))}px`;
+  const q = document.getElementById('e-quiz'), pulse = Math.sin(k(t, 41.4, 41.9) * Math.PI);
   q.style.transform += ` scale(${(1 + .04 * pulse).toFixed(4)})`; q.style.transformOrigin = '0 50%';
   // Maya's test
   const tin = eo(k(t, 16.55, 16.9)), tout = eio(k(t, 17.75, 18.05)), te = document.getElementById('test');
   te.style.opacity = tin * (1 - tout); te.style.transform = `translateY(${((1 - tin) * 26).toFixed(1)}px)`;
   te.querySelector('.rule').style.width = `${(560 * eio(k(t, 16.75, 17.25))).toFixed(1)}px`;
+  // ---- Christmas: hook, corner book, snow, fairy lights
+  const hk = document.getElementById('hook'), hin = eo(k(t, .05, .35)), hout = eio(k(t, 2.7, 3.1));
+  hk.style.opacity = hin * (1 - hout); hk.style.transform = `translateY(${((1 - hin) * 24).toFixed(1)}px)`;
+  const bg = document.getElementById('badge'), bin = bo(k(t, .5, 1.1)), bout = eio(k(t, 16.2, 16.5));
+  bg.style.opacity = clamp(bin) * (1 - bout);
+  bg.style.transform = `perspective(600px) rotateY(${(lerp(-80, 0, clamp(bin))).toFixed(1)}deg) scale(${(lerp(.6, 1, clamp(bin)) * (1 - .3 * bout)).toFixed(3)})`;
+  bg.querySelector('.gl i').style.left = `${lerp(-90, 190, eio(k(t, 1.15, 1.75)))}px`;
+  drawSnow(t, 1 - .55 * eio(k(t, 26.0, 26.6)));
+  drawLights(t);
   // captions
   for (const c of CAPS) { const a = eo(k(t, c.s - .04, c.s + .12)) * (1 - k(t, c.e - .1, c.e)); c.el.style.opacity = a; c.el.style.transform = `translateY(${((1 - eo(k(t, c.s - .04, c.s + .16))) * 14).toFixed(1)}px)`; }
 }

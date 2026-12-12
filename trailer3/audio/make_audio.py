@@ -2,10 +2,12 @@
 usage: python make_audio.py <voice_dir_with_wavs_and_timeline.json> [out.wav]
 To use the final Joanna recording, place its sentence WAVs + timeline.json in a folder and pass that folder.
 """
-import sys, json, numpy as np, soundfile as sf
+import sys, os, json, numpy as np, soundfile as sf
 from scipy import signal
 
-SR, T = 48000, 33.0
+SR, T = 48000, float(os.environ.get('T', 33.0))
+END = float(os.environ.get('END', 26.6))          # when the end-card resolve chord lands
+DUCK = float(os.environ.get('DUCK', .45))         # 1.0 = no music under speech (acceptance P2)
 N = int(SR * T)
 rng = np.random.default_rng(11)
 voice_dir = sys.argv[1]; out = sys.argv[2] if len(sys.argv) > 2 else 'audio/soundtrack.wav'
@@ -81,9 +83,9 @@ for b in range(int((T - t0) / bar) + 1):
         add(MUS, note(ch[p] + 12, 1.2, .8), at + i * step, level * .9, pan=(-.35 if i % 2 else .35))
     if at >= 18.6:
         add(MUS, note(ch[0] - 12, bar * .95, .4), at, .9)
-add(MUS, pad([50, 57, 62, 65, 69], 6.5), 26.6, 1.4)                 # resolve on the end card
+add(MUS, pad([50, 57, 62, 65, 69], 6.5), END, 1.4)                 # resolve on the end card
 for i, m in enumerate([74, 77, 81, 86]):
-    add(MUS, note(m, 2.5), 27.0 + i * .12, .55, pan=-.3 + i * .2)
+    add(MUS, note(m, 2.5), END + .4 + i * .12, .55, pan=-.3 + i * .2)
 
 # reverb on music
 ir_t = tt(2.4)
@@ -102,7 +104,7 @@ for line in timeline:
 duck = signal.sosfiltfilt(signal.butter(1, 3, 'low', fs=SR, output='sos'), active)
 def rms(x, m): return np.sqrt((x[m > .5] ** 2).mean())
 v_rms = rms(vo, active)
-mus = MUS * (1 - .45 * np.clip(duck, 0, 1))
+mus = MUS * (1 - DUCK * np.clip(duck * (1.6 if DUCK >= 1 else 1), 0, 1))
 mus *= v_rms * 10 ** (-17 / 20) / rms(mus.mean(0), active)          # music sits ~17 dB under Joanna
 FX *= v_rms * 10 ** (-7 / 20) / max(1e-9, np.abs(FX).max() * .3)
 fade = np.clip((T - np.arange(N) / SR) / 1.2, 0, 1)
