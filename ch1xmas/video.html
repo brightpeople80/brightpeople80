@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chapter 1 Ad</title>
+<style>
+  @font-face { font-family: 'Montserrat'; font-weight: 100 900; src: url(../assets/fonts/Montserrat-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Serif 4'; font-style: normal; font-weight: 200 900; src: url(../assets/fonts/SourceSerif4-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Source Serif 4'; font-style: italic; font-weight: 200 900; src: url(../assets/fonts/SourceSerif4-italic.woff2) format('woff2'); }
+  :root { --navy: #0b1a31; --gold: #fbc312; --ivory: #f4eddc; --brass: #c99a2e; }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #07111f; }
+  .sc { position: absolute; inset: 0; overflow: hidden; opacity: 0; }
+  .paper { background: url(assets/navy-paper.png) 0 0 / 1080px 1920px, #13284a; }
+  .full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+  .vig { position: absolute; inset: 0; background: radial-gradient(120% 90% at 50% 45%, transparent 45%, rgba(5,10,20,.75)); }
+  .warm { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(255,170,80,.10), rgba(0,0,0,0) 50%, rgba(5,10,20,.6)); mix-blend-mode: normal; }
+  .stamp { position: absolute; left: 80px; top: 250px; font: 800 44px Montserrat; letter-spacing: .18em; color: #fff; text-shadow: 0 3px 16px rgba(0,0,0,.8); }
+  .stamp b { color: var(--gold); font-weight: 800; }
+  .stamp i { display: inline-block; width: 16px; height: 44px; background: var(--gold); vertical-align: -6px; margin-left: 6px; font-style: normal; }
+  #log { position: absolute; left: 80px; top: 560px; width: 920px; }
+  #log div { font: 700 44px/1.3 Montserrat; color: #fff; margin-bottom: 44px; opacity: 0; text-shadow: 0 3px 18px rgba(0,0,0,.85); }
+  #log div b { display: block; font: 800 30px Montserrat; letter-spacing: .2em; color: var(--gold); margin-bottom: 6px; }
+  #flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
+  #pc { position: absolute; inset: 0; }
+  #q1 { position: absolute; left: 80px; width: 920px; top: 520px; font: 800 82px/1.08 Montserrat; color: #fff; opacity: 0; }
+  #q2 { position: absolute; left: 80px; width: 920px; top: 880px; font: 800 82px/1.08 Montserrat; color: var(--gold); opacity: 0; }
+  #qchip { position: absolute; left: 80px; top: 390px; opacity: 0; }
+  .chip { display: inline-block; font: 800 26px Montserrat; letter-spacing: .14em; color: var(--navy); background: var(--gold); padding: 10px 18px; border-radius: 10px; }
+  #qsrc { position: absolute; left: 80px; top: 1190px; font: 700 28px Montserrat; letter-spacing: .1em; color: var(--ivory); opacity: 0; }
+  #cv { position: absolute; left: 290px; top: 340px; width: 500px; height: 750px; box-shadow: 0 50px 100px rgba(0,0,0,.65), -7px 0 0 #0b1a31; border-radius: 2px 6px 6px 2px; }
+  #cvchip { position: absolute; left: 0; right: 0; top: 1112px; text-align: center; opacity: 0; }
+  #cvt { position: absolute; left: 60px; right: 60px; top: 1168px; text-align: center; font: 600 40px/1.25 'Source Serif 4'; color: #fff; opacity: 0; }
+  /* scene: end */
+  #e > * { position: absolute; opacity: 0; }
+  #e-title { left: 64px; top: 196px; font: 600 86px/1.0 'Source Serif 4'; color: #fff; }
+  #e-by { left: 64px; top: 384px; display: flex; align-items: center; gap: 18px; font: 800 32px Montserrat; letter-spacing: .12em; color: var(--gold); }
+  #e-by img { width: 74px; height: 74px; border-radius: 50%; object-fit: cover; object-position: 50% 22%; box-shadow: 0 0 0 3px var(--gold); }
+  #e-stack { left: 40px; top: 486px; width: 360px; }
+  #e-reader { left: 440px; top: 610px; width: 200px; height: 290px; border-radius: 22px; background: linear-gradient(160deg,#2a2f38,#121419); box-shadow: 0 30px 60px rgba(0,0,0,.6), inset 0 0 0 2px #3a404b; }
+  #e-reader img { position: absolute; left: 14px; top: 16px; width: 172px; height: 258px; border-radius: 3px; }
+  .price { font: 800 32px Montserrat; color: #fff; white-space: nowrap; }
+  .price b { color: var(--gold); }
+  .price small { display: block; font: 600 23px Montserrat; color: var(--ivory); opacity: .85; margin-top: 4px; }
+  #e-fmt { left: 66px; top: 930px; } #e-fmt .row { position: relative; opacity: 0; }
+  #e-fmt .row { font: 800 30px/46px Montserrat; color: #fff; white-space: nowrap; }
+  #e-fmt .row b { color: var(--gold); font-weight: 800; }
+  #e-fmt .row i { font-style: normal; font-weight: 600; color: var(--ivory); }
+  #e-avail { left: 66px; top: 1030px; font: italic 600 46px 'Source Serif 4'; color: #fff; white-space: nowrap; }
+  #e-avail b { color: var(--gold); font-weight: 600; }
+  #e-btn { left: 64px; top: 1206px; }
+  #e-btn div { position: relative; overflow: hidden; padding: 22px 34px; border-radius: 999px; background: var(--gold); color: var(--navy); font: 900 38px Montserrat; white-space: nowrap; box-shadow: 0 9px 0 #b8890b, 0 22px 40px rgba(0,0,0,.45); }
+  #e-btn .gl { position: absolute; top: 0; bottom: 0; width: 140px; left: -180px; background: linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent); }
+  #e-url { left: 66px; top: 1158px; font: 700 31px Montserrat; color: var(--ivory); white-space: nowrap; }
+  #e-url b { color: var(--gold); font-weight: 800; }
+  #caps .cap { position: absolute; left: 84px; width: 740px; top: 1300px; font: 800 44px/1.3 Montserrat; color: #fff; opacity: 0; }
+  #caps .cap span { background: rgba(7,17,31,.8); padding: 6px 18px; border-radius: 14px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  #e-quiz { left: 64px; top: 1092px; font: 900 54px Montserrat; color: var(--gold); white-space: nowrap; overflow: hidden; }
+  #e-quiz .gl { position: absolute; top: 0; bottom: 0; width: 120px; left: -160px; background: linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent); }
+  #cxmas { position: absolute; left: 0; right: 0; top: 1222px; text-align: center; font: italic 600 52px 'Source Serif 4'; color: var(--gold); opacity: 0; }
+  #snow, #lights { position: absolute; left: 0; top: 0; pointer-events: none; }
+  #grain { position: absolute; inset: 0; background: url(assets/navy-paper.png) 0 0 / 540px 960px; mix-blend-mode: overlay; opacity: .45; pointer-events: none; }
+</style>
+</head>
+<body>
+<!-- 1-2. Sunday evening (Canva-generated image) -->
+<div class="sc" id="s1"><img class="full" id="i1" src="assets/sunday-notebook.jpg" alt=""><div class="warm"></div><div class="vig"></div>
+  <div class="stamp"><b>SUN</b> · <span id="t1"></span><i id="cur1"></i></div></div>
+<!-- 3. Monday (Canva-generated image; the clock in the picture reads 8:45) -->
+<div class="sc" id="s3"><img class="full" id="i3" src="assets/monday-rain.jpg" alt=""><div class="vig"></div>
+  <div class="stamp"><b>MON</b> · <span id="t3"></span></div></div>
+<!-- 4. the week slips (the book's own beats) -->
+<div class="sc" id="s4"><img class="full" src="assets/monday-rain.jpg" alt="" style="filter: blur(26px) brightness(.32)">
+  <div id="log"><div id="g1"><b>MON · 19:40</b>Work runs late.</div><div id="g2"><b>TUE</b>Can’t decide which task comes first.</div><div id="g3"><b>THU</b>Researching something new.</div></div></div>
+<!-- 5. the book's line, in the navy and gold particle style -->
+<div class="sc paper" id="s5"><canvas id="pc" width="1080" height="1920"></canvas>
+  <div id="qchip"><span class="chip">CHAPTER 1</span></div>
+  <div id="q1">Thinking explores what might happen.</div>
+  <div id="q2">A well-chosen action helps reveal what actually happens.</div>
+  <div id="qsrc">FROM <i>THE LIFE YOU KEEP PLANNING</i></div></div>
+<!-- 6. the real cover -->
+<div class="sc paper" id="s6"><img id="cv" src="assets/front-cover.png" alt="">
+  <div id="cvchip"><span class="chip">CHAPTER 1</span></div><div id="cvt">The Life You’re Always About to Start</div><div id="cxmas">This Christmas, test one idea.</div></div>
+<div class="sc paper" id="s7"><div id="e">
+  <div id="e-title">The Life You<br>Keep Planning</div>
+  <div id="e-by"><img src="assets/author-portrait.jpg" alt="">Belinda Bright N.</div>
+  <img id="e-stack" src="assets/book-stack-soft.png" alt="">
+  <div id="e-reader"><img src="assets/front-cover.png" alt=""></div>
+    <div id="e-fmt"><div class="row" id="fk">Kindle eBook <b>£3.99</b> <i>· Pre-order now</i></div><div class="row" id="fp">Paperback <b>£9.99</b> <i>· Coming soon</i></div></div>
+  <div id="e-avail">Available from <b>23 January 2027</b></div>
+  <div id="e-quiz">Take the free quiz<span class="gl"></span></div>
+  <div id="e-btn"><div>Tap the link in bio<span class="gl"></span></div></div>
+  <div id="e-url"><b>thelifeyoukeepplanning.com</b></div>
+</div></div>
+<canvas id="snow" width="1080" height="1920"></canvas><svg id="lights" width="1080" height="200" viewBox="0 0 1080 200"></svg>
+<div id="flash"></div>
+<div class="sc" id="caps" style="opacity:1"></div>
+<div id="grain"></div>
+<script src="audio/captions.js"></script>
+<script>
+const DURATION = 47.5; window.DURATION = DURATION;
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, k) => a + (b - a) * k;
+const k = (t, a, b) => clamp((t - a) / (b - a));
+const eo = x => 1 - Math.pow(1 - x, 3);
+const eio = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const $ = id => document.getElementById(id);
+const SC = [['s1', 0, 11.12], ['s3', 11.08, 12.45], ['s4', 12.3, 16.2], ['s5', 16.05, 22.6], ['s6', 22.45, 28.85], ['s7', 28.7, 99]];
+const pop = (id, t, a, dy = 30, dur = .45) => { const el = $(id), x = eo(k(t, a, a + dur)); el.style.opacity = x; el.style.transform = `translateY(${((1 - x) * dy).toFixed(1)}px)`; return x; };
+// deterministic gold particles
+let seed = 11; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+const P = Array.from({ length: 140 }, () => ({ x: rnd() * 1080, y: rnd() * 1920, r: 1 + rnd() * 3.2, v: 8 + rnd() * 30, a: .4 + rnd() * .55, ph: rnd() * 6.28 }));
+const pc = $('pc').getContext('2d');
+function particles(t) {
+  pc.clearRect(0, 0, 1080, 1920);
+  const g = pc.createLinearGradient(0, 300, 1080, 1500); g.addColorStop(0, 'rgba(251,195,18,0)'); g.addColorStop(.5, 'rgba(251,195,18,.32)'); g.addColorStop(1, 'rgba(251,195,18,0)');
+  pc.strokeStyle = g; pc.lineWidth = 3;
+  for (let j = 0; j < 3; j++) { pc.beginPath(); for (let x = 0; x <= 1080; x += 20) { const y = 300 + j * 90 + Math.sin(x / 180 + t * .6 + j) * 70; x ? pc.lineTo(x, y) : pc.moveTo(x, y); } pc.stroke(); }
+  for (const p of P) { const y = (p.y - p.v * t + 1920) % 1920, x = p.x + Math.sin(t * .8 + p.ph) * 14;
+    pc.fillStyle = `rgba(251,195,18,${(p.a * (.6 + .4 * Math.sin(t * 2 + p.ph))).toFixed(3)})`; pc.beginPath(); pc.arc(x, y, p.r, 0, 6.29); pc.fill(); }
+}
+const type = (id, txt, t, a, cps = 14) => { $(id).textContent = txt.slice(0, Math.floor(clamp((t - a) * cps, 0, txt.length))); };
+let CAPS = [];
+const snowCv = document.getElementById('snow'), snowG = snowCv.getContext('2d');
+const FLAKES = Array.from({ length: 150 }, (_, i) => { const r = (n) => { const x = Math.sin(i * 127.1 + n * 311.7) * 43758.5453; return x - Math.floor(x); };
+  return { x: r(1) * 1080, y: r(2) * 1920, s: 1.4 + r(3) * 4.2, v: 40 + r(4) * 90, w: .6 + r(5) * 1.6, p: r(6) * 6.28, a: .35 + r(7) * .55 }; });
+function drawSnow(t, alpha) {
+  snowG.clearRect(0, 0, 1080, 1920);
+  for (const f of FLAKES) { const y = (f.y + f.v * t) % 1960 - 20, x = (f.x + Math.sin(t * f.w + f.p) * 26 + 1080) % 1080;
+    snowG.globalAlpha = f.a * alpha; snowG.fillStyle = '#fff8ea'; snowG.beginPath(); snowG.arc(x, y, f.s, 0, 6.283); snowG.fill(); }
+  snowG.globalAlpha = 1;
+}
+const lightsSvg = document.getElementById('lights'); const BULBS = [];
+(function buildLights() {
+  const ns = 'http://www.w3.org/2000/svg', wire = document.createElementNS(ns, 'path');
+  wire.setAttribute('d', 'M -20 40 Q 140 130 300 60 Q 460 130 620 60 Q 780 130 940 60 Q 1020 100 1100 50');
+  wire.setAttribute('fill', 'none'); wire.setAttribute('stroke', '#2b3a52'); wire.setAttribute('stroke-width', '3'); lightsSvg.appendChild(wire);
+  const L = wire.getTotalLength();
+  for (let i = 0; i < 18; i++) { const p = wire.getPointAtLength(L * (i + .5) / 18), g = document.createElementNS(ns, 'circle'), c = document.createElementNS(ns, 'circle');
+    g.setAttribute('cx', p.x); g.setAttribute('cy', p.y + 12); g.setAttribute('r', 22); g.setAttribute('fill', 'rgba(251,195,18,.28)');
+    c.setAttribute('cx', p.x); c.setAttribute('cy', p.y + 12); c.setAttribute('r', 8); c.setAttribute('fill', i % 3 === 1 ? '#fff4d6' : '#fbc312');
+    lightsSvg.appendChild(g); lightsSvg.appendChild(c); BULBS.push([g, c, i]); }
+})();
+function drawLights(t) { for (const [g, c, i] of BULBS) { const tw = .55 + .45 * Math.sin(t * 2.4 + i * 1.7); g.style.opacity = tw; c.style.opacity = .65 + .35 * tw; } }
+
+function render(t) {
+  for (const [id, a, b] of SC) { const o = Math.min(id === 's3' ? 1 : k(t, a, a + .3), 1 - k(t, b - .3, b)); const el = $(id); el.style.opacity = (t >= a ? o : 0).toFixed(3); el.style.display = t < a || o <= 0 ? 'none' : ''; }
+  // Sunday: slow push towards the notebook; the clock rolls on from 21:43 to 23:43
+  $('i1').style.transformOrigin = '42% 78%'; $('i1').style.transform = `scale(${lerp(1.0, 1.18, eio(k(t, 0, 11.1))).toFixed(4)})`;
+  const mins = 21 * 60 + 43 + Math.floor(120 * eio(k(t, 8.2, 9.4)));
+  type('t1', `${String(Math.floor(mins / 60)).padStart(2, '0')}:${String(mins % 60).padStart(2, '0')}`, t, .35, 10);
+  $('cur1').style.opacity = Math.floor(t * 2) % 2 ? 1 : 0;
+  // Monday: a hard cut with a flash on "Monday"
+  $('flash').style.opacity = Math.max(0, 1 - Math.abs(t - 11.1) / .12).toFixed(3);
+  $('i3').style.transform = `scale(${lerp(1.08, 1.0, eo(k(t, 11.08, 12.4))).toFixed(4)})`; type('t3', '08:45', t, 11.2, 12);
+  // the week slips
+  pop('g1', t, 12.45, 24); pop('g2', t, 13.1, 24); pop('g3', t, 13.75, 24);
+  // the book's line
+  if (t > 15.95 && t < 22.7) particles(t);
+  pop('qchip', t, 16.2, 16); pop('q1', t, 16.3, 30, .5); pop('q2', t, 18.55, 30, .5); pop('qsrc', t, 20.0, 16);
+  // the real cover
+  const cv = eo(k(t, 22.5, 23.1)); $('cv').style.transform = `perspective(1600px) translateY(${((1 - cv) * 90).toFixed(1)}px) rotateY(${lerp(-18, 6, eio(k(t, 22.5, 25.5))).toFixed(2)}deg) scale(${lerp(.9, 1, cv).toFixed(3)})`;
+  pop('cvchip', t, 22.7, 16); pop('cvt', t, 23.0, 16); pop('cxmas', t, 26.2, 24, .6);
+  // end card
+  const E = (id, a, dy = 30) => pop(id, t, a, dy);
+  E('e-title', 28.8); E('e-by', 29.0, 20); E('e-stack', 28.9, 140); E('e-reader', 29.05, 140); $('e-fmt').style.opacity = t > 29 ? 1 : 0; E('fk', 29.2, 20); E('fp', 32.85, 20); E('e-avail', 35.85, 20); E('e-quiz', 39.65); E('e-url', 39.9, 20); E('e-btn', 45.2);
+  document.querySelector('#e-quiz .gl').style.left = `${lerp(-160, 760, eio(k(t, 40.6, 41.3)))}px`;
+  { const dp = Math.sin(Math.PI * k(t, 36.0, 36.6)); $('e-avail').style.transform += ` scale(${(1 + .06 * dp).toFixed(4)})`; $('e-avail').style.transformOrigin = '0 50%'; }
+  drawSnow(t, t > 28.7 ? .45 : 1); drawLights(t);
+  const pl = Math.sin(Math.PI * k(t, 45.4, 45.9)); $('e-btn').style.transform += ` scale(${(1 + .05 * pl).toFixed(4)})`; $('e-btn').style.transformOrigin = '0 50%';
+  document.querySelector('#e-btn .gl').style.left = `${lerp(-180, 900, eio(k(t, 45.6, 46.3)))}px`;
+  for (const c of CAPS) { const a = eo(k(t, c.s - .04, c.s + .12)) * (1 - k(t, c.e - .1, c.e)); c.el.style.opacity = a; c.el.style.transform = `translateY(${((1 - eo(k(t, c.s - .04, c.s + .16))) * 14).toFixed(1)}px)`; }
+}
+window.seek = t => render(t);
+window.READY = (async () => {
+  await Promise.all(['800 40px Montserrat', '700 40px Montserrat', '600 40px "Source Serif 4"', 'italic 600 40px "Source Serif 4"'].map(f => document.fonts.load(f)));
+  CAPS = (window.CAPS_DATA || []).map(c => ({ ...c }));
+  for (const c of CAPS) { const d = document.createElement('div'); d.className = 'cap'; const s = document.createElement('span'); s.textContent = c.text; d.appendChild(s); $('caps').appendChild(d); c.el = d; }
+  for (const img of document.images) if (!img.complete) await new Promise(r => { img.onload = r; img.onerror = r; });
+  render(0); return true;
+})();
+if (!new URLSearchParams(location.search).has('render')) READY.then(() => { const t0 = performance.now(); const loop = () => { render(((performance.now() - t0) / 1000) % DURATION); requestAnimationFrame(loop); }; loop(); });
+</script>
+</body>
+</html>

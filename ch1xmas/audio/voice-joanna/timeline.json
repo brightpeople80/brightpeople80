@@ -1,0 +1,514 @@
+[
+ {
+  "id": "l1",
+  "text": "Nine forty-three, Sunday evening. The idea that could change everything is finally on paper.",
+  "start": 0.4,
+  "dur": 6.84,
+  "words": [
+   {
+    "w": "Nine",
+    "t": 0.4
+   },
+   {
+    "w": "forty-three,",
+    "t": 0.8
+   },
+   {
+    "w": "Sunday",
+    "t": 2.0
+   },
+   {
+    "w": "evening.",
+    "t": 2.24
+   },
+   {
+    "w": "The",
+    "t": 3.16
+   },
+   {
+    "w": "idea",
+    "t": 3.28
+   },
+   {
+    "w": "that",
+    "t": 3.76
+   },
+   {
+    "w": "could",
+    "t": 3.92
+   },
+   {
+    "w": "change",
+    "t": 4.08
+   },
+   {
+    "w": "everything",
+    "t": 4.56
+   },
+   {
+    "w": "is",
+    "t": 5.32
+   },
+   {
+    "w": "finally",
+    "t": 5.52
+   },
+   {
+    "w": "on",
+    "t": 6.08
+   },
+   {
+    "w": "paper.",
+    "t": 6.24
+   }
+  ]
+ },
+ {
+  "id": "l2",
+  "text": "For two hours, the future feels possible. Then Monday arrives.",
+  "start": 7.25,
+  "dur": 5.22,
+  "words": [
+   {
+    "w": "For",
+    "t": 7.31
+   },
+   {
+    "w": "two",
+    "t": 7.47
+   },
+   {
+    "w": "hours,",
+    "t": 7.79
+   },
+   {
+    "w": "the",
+    "t": 8.51
+   },
+   {
+    "w": "future",
+    "t": 8.67
+   },
+   {
+    "w": "feels",
+    "t": 9.15
+   },
+   {
+    "w": "possible.",
+    "t": 9.75
+   },
+   {
+    "w": "Then",
+    "t": 10.75
+   },
+   {
+    "w": "Monday",
+    "t": 11.15
+   },
+   {
+    "w": "arrives.",
+    "t": 11.59
+   }
+  ]
+ },
+ {
+  "id": "l3",
+  "text": "Work runs late. By Thursday, there's a newer idea.",
+  "start": 12.4,
+  "dur": 3.82,
+  "words": [
+   {
+    "w": "Work",
+    "t": 12.46
+   },
+   {
+    "w": "runs",
+    "t": 12.66
+   },
+   {
+    "w": "late.",
+    "t": 12.98
+   },
+   {
+    "w": "By",
+    "t": 13.74
+   },
+   {
+    "w": "Thursday,",
+    "t": 13.94
+   },
+   {
+    "w": "there's",
+    "t": 14.7
+   },
+   {
+    "w": "a",
+    "t": 14.873
+   },
+   {
+    "w": "newer",
+    "t": 14.98
+   },
+   {
+    "w": "idea.",
+    "t": 15.42
+   }
+  ]
+ },
+ {
+  "id": "l4",
+  "text": "Thinking explores what might happen. A well-chosen action helps reveal what actually happens.",
+  "start": 16.25,
+  "dur": 6.22,
+  "words": [
+   {
+    "w": "Thinking",
+    "t": 16.31
+   },
+   {
+    "w": "explores",
+    "t": 16.59
+   },
+   {
+    "w": "what",
+    "t": 17.27
+   },
+   {
+    "w": "might",
+    "t": 17.47
+   },
+   {
+    "w": "happen.",
+    "t": 17.79
+   },
+   {
+    "w": "A",
+    "t": 18.59
+   },
+   {
+    "w": "well-chosen",
+    "t": 18.75
+   },
+   {
+    "w": "action",
+    "t": 19.55
+   },
+   {
+    "w": "helps",
+    "t": 19.87
+   },
+   {
+    "w": "reveal",
+    "t": 20.11
+   },
+   {
+    "w": "what",
+    "t": 20.67
+   },
+   {
+    "w": "actually",
+    "t": 21.11
+   },
+   {
+    "w": "happens.",
+    "t": 21.43
+   }
+  ]
+ },
+ {
+  "id": "l5",
+  "text": "Chapter one of The Life You Keep Planning.",
+  "start": 22.7,
+  "dur": 2.7,
+  "words": [
+   {
+    "w": "Chapter",
+    "t": 22.76
+   },
+   {
+    "w": "one",
+    "t": 23.08
+   },
+   {
+    "w": "of",
+    "t": 23.48
+   },
+   {
+    "w": "The",
+    "t": 23.88
+   },
+   {
+    "w": "Life",
+    "t": 24.04
+   },
+   {
+    "w": "You",
+    "t": 24.36
+   },
+   {
+    "w": "Keep",
+    "t": 24.52
+   },
+   {
+    "w": "Planning.",
+    "t": 24.76
+   }
+  ]
+ },
+ {
+  "id": "l6",
+  "text": "This Christmas, test one idea.",
+  "start": 26.2,
+  "dur": 2.52,
+  "words": [
+   {
+    "w": "This",
+    "t": 26.26
+   },
+   {
+    "w": "Christmas,",
+    "t": 26.5
+   },
+   {
+    "w": "test",
+    "t": 27.22
+   },
+   {
+    "w": "one",
+    "t": 27.54
+   },
+   {
+    "w": "idea.",
+    "t": 27.94
+   }
+  ]
+ },
+ {
+  "id": "l7",
+  "text": "The Kindle edition is three pounds ninety-nine to pre-order now.",
+  "start": 29.1,
+  "dur": 3.48,
+  "words": [
+   {
+    "w": "The",
+    "t": 29.16
+   },
+   {
+    "w": "Kindle",
+    "t": 29.24
+   },
+   {
+    "w": "edition",
+    "t": 29.76
+   },
+   {
+    "w": "is",
+    "t": 30.04
+   },
+   {
+    "w": "three",
+    "t": 30.28
+   },
+   {
+    "w": "pounds",
+    "t": 30.52
+   },
+   {
+    "w": "ninety-nine",
+    "t": 30.84
+   },
+   {
+    "w": "to",
+    "t": 31.4
+   },
+   {
+    "w": "pre-order",
+    "t": 31.56
+   },
+   {
+    "w": "now.",
+    "t": 32.12
+   }
+  ]
+ },
+ {
+  "id": "l8",
+  "text": "The paperback, nine ninety-nine, is coming soon.",
+  "start": 32.8,
+  "dur": 2.76,
+  "words": [
+   {
+    "w": "The",
+    "t": 32.86
+   },
+   {
+    "w": "paperback,",
+    "t": 33.1
+   },
+   {
+    "w": "nine",
+    "t": 33.74
+   },
+   {
+    "w": "ninety-nine,",
+    "t": 33.9
+   },
+   {
+    "w": "is",
+    "t": 34.58
+   },
+   {
+    "w": "coming",
+    "t": 34.7
+   },
+   {
+    "w": "soon.",
+    "t": 35.02
+   }
+  ]
+ },
+ {
+  "id": "l9",
+  "text": "It's out on the twenty-third of January, twenty twenty-seven.",
+  "start": 35.8,
+  "dur": 3.43,
+  "words": [
+   {
+    "w": "It's",
+    "t": 35.86
+   },
+   {
+    "w": "out",
+    "t": 36.14
+   },
+   {
+    "w": "on",
+    "t": 36.34
+   },
+   {
+    "w": "the",
+    "t": 36.42
+   },
+   {
+    "w": "twenty-third",
+    "t": 36.58
+   },
+   {
+    "w": "of",
+    "t": 37.14
+   },
+   {
+    "w": "January,",
+    "t": 37.22
+   },
+   {
+    "w": "twenty",
+    "t": 37.78
+   },
+   {
+    "w": "twenty-seven.",
+    "t": 38.1
+   }
+  ]
+ },
+ {
+  "id": "l10",
+  "text": "On the website, take the free self-reflection quiz to find the pattern that keeps you stuck.",
+  "start": 39.6,
+  "dur": 5.27,
+  "words": [
+   {
+    "w": "On",
+    "t": 39.66
+   },
+   {
+    "w": "the",
+    "t": 39.78
+   },
+   {
+    "w": "website,",
+    "t": 40.1
+   },
+   {
+    "w": "take",
+    "t": 40.62
+   },
+   {
+    "w": "the",
+    "t": 40.82
+   },
+   {
+    "w": "free",
+    "t": 40.98
+   },
+   {
+    "w": "self-reflection",
+    "t": 41.3
+   },
+   {
+    "w": "quiz",
+    "t": 42.18
+   },
+   {
+    "w": "to",
+    "t": 42.5
+   },
+   {
+    "w": "find",
+    "t": 42.7
+   },
+   {
+    "w": "the",
+    "t": 42.86
+   },
+   {
+    "w": "pattern",
+    "t": 42.98
+   },
+   {
+    "w": "that",
+    "t": 43.38
+   },
+   {
+    "w": "keeps",
+    "t": 43.54
+   },
+   {
+    "w": "you",
+    "t": 43.86
+   },
+   {
+    "w": "stuck.",
+    "t": 44.02
+   }
+  ]
+ },
+ {
+  "id": "l11",
+  "text": "Tap the link in bio.",
+  "start": 45.2,
+  "dur": 1.48,
+  "words": [
+   {
+    "w": "Tap",
+    "t": 45.26
+   },
+   {
+    "w": "the",
+    "t": 45.42
+   },
+   {
+    "w": "link",
+    "t": 45.5
+   },
+   {
+    "w": "in",
+    "t": 45.74
+   },
+   {
+    "w": "bio.",
+    "t": 45.9
+   }
+  ]
+ }
+]
