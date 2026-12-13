@@ -58,6 +58,11 @@
   #e-quiz .gl { position: absolute; top: 0; bottom: 0; width: 120px; left: -160px; background: linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent); }
   #cxmas { position: absolute; left: 0; right: 0; top: 1222px; text-align: center; font: italic 600 52px 'Source Serif 4'; color: var(--gold); opacity: 0; }
   #snow, #lights { position: absolute; left: 0; top: 0; pointer-events: none; }
+  #badge { position: absolute; left: 680px; top: 250px; width: 150px; opacity: 0; transform-origin: 50% 60%; }
+  #badge img { width: 150px; display: block; border-radius: 4px; box-shadow: 0 16px 34px rgba(0,0,0,.6); }
+  #badge .t { white-space: nowrap; margin-left: -20px; margin-right: -20px; margin-top: 10px; font: 800 24px Montserrat; color: var(--gold); text-align: center; text-shadow: 0 3px 12px rgba(3,9,20,.9); }
+  #badge .gl { position: absolute; left: 0; top: 0; width: 150px; height: 225px; overflow: hidden; border-radius: 4px; }
+  #badge .gl i { position: absolute; top: -20px; width: 60px; height: 280px; left: -90px; background: linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent); transform: rotate(12deg); }
   #grain { position: absolute; inset: 0; background: url(assets/navy-paper.png) 0 0 / 540px 960px; mix-blend-mode: overlay; opacity: .45; pointer-events: none; }
 </style>
 </head>
@@ -92,6 +97,7 @@
   <div id="e-url"><b>thelifeyoukeepplanning.com</b></div>
 </div></div>
 <canvas id="snow" width="1080" height="1920"></canvas><svg id="lights" width="1080" height="200" viewBox="0 0 1080 200"></svg>
+<div id="badge"><img src="assets/front-cover.png" alt=""><div class="gl"><i></i></div><div class="t">Out 23.01.27</div></div>
 <div id="flash"></div>
 <div class="sc" id="caps" style="opacity:1"></div>
 <div id="grain"></div>
@@ -166,6 +172,11 @@ function render(t) {
   document.querySelector('#e-quiz .gl').style.left = `${lerp(-160, 760, eio(k(t, 40.6, 41.3)))}px`;
   { const dp = Math.sin(Math.PI * k(t, 36.0, 36.6)); $('e-avail').style.transform += ` scale(${(1 + .06 * dp).toFixed(4)})`; $('e-avail').style.transformOrigin = '0 50%'; }
   drawSnow(t, t > 28.7 ? .45 : 1); drawLights(t);
+  { const bo = x => { x = clamp(x); return 1 + 2.7 * Math.pow(x - 1, 3) + 1.7 * Math.pow(x - 1, 2); };
+    const bg = $('badge'), bin = bo(k(t, .5, 1.1)), bout = eio(k(t, 22.2, 22.5));
+    bg.style.opacity = clamp(bin) * (1 - bout);
+    bg.style.transform = `perspective(600px) rotateY(${lerp(-80, 0, clamp(bin)).toFixed(1)}deg) scale(${(lerp(.6, 1, clamp(bin)) * (1 - .3 * bout)).toFixed(3)})`;
+    bg.querySelector('.gl i').style.left = `${lerp(-90, 190, eio(k(t, 1.15, 1.75)))}px`; }
   const pl = Math.sin(Math.PI * k(t, 45.4, 45.9)); $('e-btn').style.transform += ` scale(${(1 + .05 * pl).toFixed(4)})`; $('e-btn').style.transformOrigin = '0 50%';
   document.querySelector('#e-btn .gl').style.left = `${lerp(-180, 900, eio(k(t, 45.6, 46.3)))}px`;
   for (const c of CAPS) { const a = eo(k(t, c.s - .04, c.s + .12)) * (1 - k(t, c.e - .1, c.e)); c.el.style.opacity = a; c.el.style.transform = `translateY(${((1 - eo(k(t, c.s - .04, c.s + .16))) * 14).toFixed(1)}px)`; }
