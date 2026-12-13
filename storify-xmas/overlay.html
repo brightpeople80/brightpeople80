@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: 'Source Serif 4'; font-style: italic; font-weight: 200 900; src: url(../assets/fonts/SourceSerif4-italic.woff2) format('woff2'); }
+@font-face { font-family: 'Montserrat'; font-weight: 100 900; src: url(../assets/fonts/Montserrat-normal.woff2) format('woff2'); }
+html, body { margin: 0; width: 720px; height: 1280px; background: transparent; overflow: hidden; }
+canvas, svg { position: absolute; left: 0; top: 0; }
+#card { position: absolute; left: 34px; top: 60px; width: 330px; padding: 26px 22px; background: #0A223C; border-radius: 14px; box-shadow: 0 0 0 4px #FDC202, 0 18px 40px rgba(0,0,0,.35); opacity: 0; text-align: center; }
+#card .a { font: italic 700 46px/1.05 'Source Serif 4'; color: #FDC202; }
+#card .b { margin-top: 14px; font: 700 22px/1.3 Montserrat; color: #F4EDDC; }
+</style></head><body>
+<canvas id="sn" width="720" height="1280"></canvas>
+<svg id="lights" width="720" height="90" viewBox="0 0 1080 135"></svg>
+<div id="card"><div class="a">Merry<br>Christmas</div><div class="b">This Christmas,<br>choose one idea.</div></div>
+<script>
+const D = 35.5; window.DURATION = D;
+const cl = (x,a=0,b=1)=>Math.min(b,Math.max(a,x)), k=(t,a,b)=>cl((t-a)/(b-a)), eo=x=>1-Math.pow(1-x,3);
+const g = document.getElementById('sn').getContext('2d');
+const F = Array.from({length: 70}, (_, i) => { const r = n => { const x = Math.sin(i*127.1+n*311.7)*43758.5453; return x-Math.floor(x); };
+  return { x: r(1)*720, y: r(2)*1280, s: 1.2+r(3)*2.6, v: 25+r(4)*55, w: .6+r(5)*1.4, p: r(6)*6.28, gold: r(8) < .55 }; });
+const ns='http://www.w3.org/2000/svg', sv=document.getElementById('lights'), B=[];
+const wire=document.createElementNS(ns,'path'); wire.setAttribute('d','M -20 30 Q 140 110 300 40 Q 460 110 620 40 Q 780 110 940 40 Q 1020 80 1100 30');
+wire.setAttribute('fill','none'); wire.setAttribute('stroke','#0A223C'); wire.setAttribute('stroke-width','3'); sv.appendChild(wire);
+const L=wire.getTotalLength();
+for (let i=0;i<16;i++){ const p=wire.getPointAtLength(L*(i+.5)/16), h=document.createElementNS(ns,'circle'), c=document.createElementNS(ns,'circle');
+  h.setAttribute('cx',p.x); h.setAttribute('cy',p.y+12); h.setAttribute('r',20); h.setAttribute('fill','rgba(253,194,2,.35)');
+  c.setAttribute('cx',p.x); c.setAttribute('cy',p.y+12); c.setAttribute('r',8); c.setAttribute('fill', i%3===1 ? '#B8902A' : '#FDC202');
+  sv.appendChild(h); sv.appendChild(c); B.push([h,c,i]); }
+window.seek = t => {
+  g.clearRect(0,0,720,1280);
+  for (const f of F) { const y=(f.y+f.v*t)%1300-10, x=(f.x+Math.sin(t*f.w+f.p)*18+720)%720, tw=.55+.45*Math.sin(t*3+f.p*3);
+    g.globalAlpha = .75*tw; g.fillStyle = f.gold ? '#FDC202' : '#ffffff';
+    if (!f.gold) { g.shadowColor='rgba(10,34,60,.55)'; g.shadowBlur=3; } else g.shadowBlur=0;
+    g.beginPath(); g.arc(x,y,f.s,0,6.283); g.fill(); }
+  g.globalAlpha=1; g.shadowBlur=0;
+  sv.style.opacity = k(t, 3.0, 3.6);
+  for (const [h,c,i] of B){ const tw=.5+.5*Math.sin(t*2.4+i*1.7); h.style.opacity=tw; c.style.opacity=.6+.4*tw; }
+  const cd=document.getElementById('card'), x=eo(k(t,28.6,29.2)); cd.style.opacity=x; cd.style.transform=`translateY(${((1-x)*30).toFixed(1)}px) scale(${(.92+.08*x).toFixed(3)})`;
+};
+window.READY = document.fonts.load('italic 700 40px "Source Serif 4"').then(()=>document.fonts.load('700 20px Montserrat')).then(()=>{seek(0);return true;});
+</script></body></html>
