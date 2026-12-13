@@ -1,0 +1,706 @@
+[
+ {
+  "id": "l1",
+  "text": "Don't spend another Sunday planning a life you won't start on Monday. At nine forty-three on Sunday evening, Maya is convinced she has found the idea that could change her life. Three ways of running it. Fifteen saved articles. Four logos. Not one customer. Then Monday arrives. By Thursday, she's reading about a completely different way to earn money. \"I always do this.\" \"Maybe I'm just not disciplined.\" Neither of those explains anything. Planning gives you direction. Only action gives you information. So this Christmas, don't draw another logo. Price one ingredient. Ask one customer. Five minutes. Two months later, Maya is standing in a hired kitchen in front of nine strangers. The Life You Keep Planning.",
+  "start": 0.3,
+  "dur": 46.17,
+  "words": [
+   {
+    "w": "Don't",
+    "t": 0.3
+   },
+   {
+    "w": "spend",
+    "t": 0.605
+   },
+   {
+    "w": "another",
+    "t": 0.91
+   },
+   {
+    "w": "Sunday",
+    "t": 1.367
+   },
+   {
+    "w": "planning",
+    "t": 1.9
+   },
+   {
+    "w": "a",
+    "t": 2.243
+   },
+   {
+    "w": "life",
+    "t": 2.357
+   },
+   {
+    "w": "you",
+    "t": 2.662
+   },
+   {
+    "w": "won't",
+    "t": 2.89
+   },
+   {
+    "w": "start",
+    "t": 3.119
+   },
+   {
+    "w": "on",
+    "t": 3.462
+   },
+   {
+    "w": "Monday.",
+    "t": 3.576
+   },
+   {
+    "w": "At",
+    "t": 4.567
+   },
+   {
+    "w": "nine",
+    "t": 4.795
+   },
+   {
+    "w": "forty-three",
+    "t": 5.024
+   },
+   {
+    "w": "on",
+    "t": 5.633
+   },
+   {
+    "w": "Sunday",
+    "t": 5.862
+   },
+   {
+    "w": "evening,",
+    "t": 6.243
+   },
+   {
+    "w": "Maya",
+    "t": 6.852
+   },
+   {
+    "w": "is",
+    "t": 7.233
+   },
+   {
+    "w": "convinced",
+    "t": 7.386
+   },
+   {
+    "w": "she",
+    "t": 8.071
+   },
+   {
+    "w": "has",
+    "t": 8.224
+   },
+   {
+    "w": "found",
+    "t": 8.376
+   },
+   {
+    "w": "the",
+    "t": 8.643
+   },
+   {
+    "w": "idea",
+    "t": 8.757
+   },
+   {
+    "w": "that",
+    "t": 9.214
+   },
+   {
+    "w": "could",
+    "t": 9.405
+   },
+   {
+    "w": "change",
+    "t": 9.671
+   },
+   {
+    "w": "her",
+    "t": 9.9
+   },
+   {
+    "w": "life.",
+    "t": 10.052
+   },
+   {
+    "w": "Three",
+    "t": 10.929
+   },
+   {
+    "w": "ways",
+    "t": 11.119
+   },
+   {
+    "w": "of",
+    "t": 11.386
+   },
+   {
+    "w": "running",
+    "t": 11.5
+   },
+   {
+    "w": "it.",
+    "t": 11.843
+   },
+   {
+    "w": "Fifteen",
+    "t": 12.338
+   },
+   {
+    "w": "saved",
+    "t": 12.871
+   },
+   {
+    "w": "articles.",
+    "t": 13.252
+   },
+   {
+    "w": "Four",
+    "t": 14.281
+   },
+   {
+    "w": "logos.",
+    "t": 14.471
+   },
+   {
+    "w": "Not",
+    "t": 15.5
+   },
+   {
+    "w": "one",
+    "t": 15.843
+   },
+   {
+    "w": "customer.",
+    "t": 16.148
+   },
+   {
+    "w": "Then",
+    "t": 17.29
+   },
+   {
+    "w": "Monday",
+    "t": 17.671
+   },
+   {
+    "w": "arrives.",
+    "t": 17.976
+   },
+   {
+    "w": "By",
+    "t": 18.852
+   },
+   {
+    "w": "Thursday,",
+    "t": 19.043
+   },
+   {
+    "w": "she's",
+    "t": 19.652
+   },
+   {
+    "w": "reading",
+    "t": 19.919
+   },
+   {
+    "w": "about",
+    "t": 20.11
+   },
+   {
+    "w": "a",
+    "t": 20.376
+   },
+   {
+    "w": "completely",
+    "t": 20.529
+   },
+   {
+    "w": "different",
+    "t": 21.1
+   },
+   {
+    "w": "way",
+    "t": 21.481
+   },
+   {
+    "w": "to",
+    "t": 21.71
+   },
+   {
+    "w": "earn",
+    "t": 21.862
+   },
+   {
+    "w": "money.",
+    "t": 22.014
+   },
+   {
+    "w": "\"I",
+    "t": 22.776
+   },
+   {
+    "w": "always",
+    "t": 23.005
+   },
+   {
+    "w": "do",
+    "t": 23.462
+   },
+   {
+    "w": "this.\"",
+    "t": 23.614
+   },
+   {
+    "w": "\"Maybe",
+    "t": 24.3
+   },
+   {
+    "w": "I'm",
+    "t": 24.529
+   },
+   {
+    "w": "just",
+    "t": 24.681
+   },
+   {
+    "w": "not",
+    "t": 24.833
+   },
+   {
+    "w": "disciplined.\"",
+    "t": 25.1
+   },
+   {
+    "w": "Neither",
+    "t": 26.129
+   },
+   {
+    "w": "of",
+    "t": 26.433
+   },
+   {
+    "w": "those",
+    "t": 26.586
+   },
+   {
+    "w": "explains",
+    "t": 26.89
+   },
+   {
+    "w": "anything.",
+    "t": 27.767
+   },
+   {
+    "w": "Planning",
+    "t": 28.643
+   },
+   {
+    "w": "gives",
+    "t": 28.948
+   },
+   {
+    "w": "you",
+    "t": 29.176
+   },
+   {
+    "w": "direction.",
+    "t": 29.557
+   },
+   {
+    "w": "Only",
+    "t": 30.395
+   },
+   {
+    "w": "action",
+    "t": 30.624
+   },
+   {
+    "w": "gives",
+    "t": 31.157
+   },
+   {
+    "w": "you",
+    "t": 31.348
+   },
+   {
+    "w": "information.",
+    "t": 31.462
+   },
+   {
+    "w": "So",
+    "t": 32.681
+   },
+   {
+    "w": "this",
+    "t": 32.833
+   },
+   {
+    "w": "Christmas,",
+    "t": 32.986
+   },
+   {
+    "w": "don't",
+    "t": 33.748
+   },
+   {
+    "w": "draw",
+    "t": 33.976
+   },
+   {
+    "w": "another",
+    "t": 34.281
+   },
+   {
+    "w": "logo.",
+    "t": 34.662
+   },
+   {
+    "w": "Price",
+    "t": 35.69
+   },
+   {
+    "w": "one",
+    "t": 36.033
+   },
+   {
+    "w": "ingredient.",
+    "t": 36.49
+   },
+   {
+    "w": "Ask",
+    "t": 37.176
+   },
+   {
+    "w": "one",
+    "t": 37.633
+   },
+   {
+    "w": "customer.",
+    "t": 37.862
+   },
+   {
+    "w": "Five",
+    "t": 38.776
+   },
+   {
+    "w": "minutes.",
+    "t": 39.081
+   },
+   {
+    "w": "Two",
+    "t": 39.995
+   },
+   {
+    "w": "months",
+    "t": 40.148
+   },
+   {
+    "w": "later,",
+    "t": 40.567
+   },
+   {
+    "w": "Maya",
+    "t": 40.986
+   },
+   {
+    "w": "is",
+    "t": 41.29
+   },
+   {
+    "w": "standing",
+    "t": 41.443
+   },
+   {
+    "w": "in",
+    "t": 41.862
+   },
+   {
+    "w": "a",
+    "t": 41.976
+   },
+   {
+    "w": "hired",
+    "t": 42.09
+   },
+   {
+    "w": "kitchen",
+    "t": 42.433
+   },
+   {
+    "w": "in",
+    "t": 42.89
+   },
+   {
+    "w": "front",
+    "t": 43.043
+   },
+   {
+    "w": "of",
+    "t": 43.271
+   },
+   {
+    "w": "nine",
+    "t": 43.5
+   },
+   {
+    "w": "strangers.",
+    "t": 43.805
+   },
+   {
+    "w": "The",
+    "t": 44.91
+   },
+   {
+    "w": "Life",
+    "t": 45.024
+   },
+   {
+    "w": "You",
+    "t": 45.405
+   },
+   {
+    "w": "Keep",
+    "t": 45.557
+   },
+   {
+    "w": "Planning.",
+    "t": 46.014
+   }
+  ]
+ },
+ {
+  "id": "l2",
+  "text": "The Kindle edition is three pounds ninety-nine to pre-order now.",
+  "start": 46.75,
+  "dur": 3.48,
+  "words": [
+   {
+    "w": "The",
+    "t": 46.81
+   },
+   {
+    "w": "Kindle",
+    "t": 46.89
+   },
+   {
+    "w": "edition",
+    "t": 47.41
+   },
+   {
+    "w": "is",
+    "t": 47.69
+   },
+   {
+    "w": "three",
+    "t": 47.93
+   },
+   {
+    "w": "pounds",
+    "t": 48.17
+   },
+   {
+    "w": "ninety-nine",
+    "t": 48.49
+   },
+   {
+    "w": "to",
+    "t": 49.05
+   },
+   {
+    "w": "pre-order",
+    "t": 49.21
+   },
+   {
+    "w": "now.",
+    "t": 49.77
+   }
+  ]
+ },
+ {
+  "id": "l3",
+  "text": "The paperback, nine ninety-nine, is coming soon.",
+  "start": 50.38,
+  "dur": 2.76,
+  "words": [
+   {
+    "w": "The",
+    "t": 50.44
+   },
+   {
+    "w": "paperback,",
+    "t": 50.68
+   },
+   {
+    "w": "nine",
+    "t": 51.32
+   },
+   {
+    "w": "ninety-nine,",
+    "t": 51.48
+   },
+   {
+    "w": "is",
+    "t": 52.16
+   },
+   {
+    "w": "coming",
+    "t": 52.28
+   },
+   {
+    "w": "soon.",
+    "t": 52.6
+   }
+  ]
+ },
+ {
+  "id": "l4",
+  "text": "It's out on the twenty-third of January, twenty twenty-seven.",
+  "start": 53.3,
+  "dur": 3.43,
+  "words": [
+   {
+    "w": "It's",
+    "t": 53.36
+   },
+   {
+    "w": "out",
+    "t": 53.64
+   },
+   {
+    "w": "on",
+    "t": 53.84
+   },
+   {
+    "w": "the",
+    "t": 53.92
+   },
+   {
+    "w": "twenty-third",
+    "t": 54.08
+   },
+   {
+    "w": "of",
+    "t": 54.64
+   },
+   {
+    "w": "January,",
+    "t": 54.72
+   },
+   {
+    "w": "twenty",
+    "t": 55.28
+   },
+   {
+    "w": "twenty-seven.",
+    "t": 55.6
+   }
+  ]
+ },
+ {
+  "id": "l5",
+  "text": "On the website, take the free self-reflection quiz to find the pattern that keeps you stuck.",
+  "start": 56.9,
+  "dur": 5.27,
+  "words": [
+   {
+    "w": "On",
+    "t": 56.96
+   },
+   {
+    "w": "the",
+    "t": 57.08
+   },
+   {
+    "w": "website,",
+    "t": 57.4
+   },
+   {
+    "w": "take",
+    "t": 57.92
+   },
+   {
+    "w": "the",
+    "t": 58.12
+   },
+   {
+    "w": "free",
+    "t": 58.28
+   },
+   {
+    "w": "self-reflection",
+    "t": 58.6
+   },
+   {
+    "w": "quiz",
+    "t": 59.48
+   },
+   {
+    "w": "to",
+    "t": 59.8
+   },
+   {
+    "w": "find",
+    "t": 60.0
+   },
+   {
+    "w": "the",
+    "t": 60.16
+   },
+   {
+    "w": "pattern",
+    "t": 60.28
+   },
+   {
+    "w": "that",
+    "t": 60.68
+   },
+   {
+    "w": "keeps",
+    "t": 60.84
+   },
+   {
+    "w": "you",
+    "t": 61.16
+   },
+   {
+    "w": "stuck.",
+    "t": 61.32
+   }
+  ]
+ },
+ {
+  "id": "l6",
+  "text": "Tap the link in bio.",
+  "start": 62.35,
+  "dur": 1.48,
+  "words": [
+   {
+    "w": "Tap",
+    "t": 62.41
+   },
+   {
+    "w": "the",
+    "t": 62.57
+   },
+   {
+    "w": "link",
+    "t": 62.65
+   },
+   {
+    "w": "in",
+    "t": 62.89
+   },
+   {
+    "w": "bio.",
+    "t": 63.05
+   }
+  ]
+ }
+]

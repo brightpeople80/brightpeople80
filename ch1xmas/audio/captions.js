@@ -1,97 +1,167 @@
 window.CAPS_DATA = [
  {
-  "text": "9:43, Sunday evening.",
-  "s": 0.35,
-  "e": 3.14
+  "text": "Don’t spend another Sunday planning a life you",
+  "s": 0.25,
+  "e": 2.87
  },
  {
-  "text": "The idea that could change everything is finally on paper.",
-  "s": 3.11,
-  "e": 7.39
+  "text": "won’t start on Monday.",
+  "s": 2.84,
+  "e": 4.547
  },
  {
-  "text": "For two hours, the future feels possible.",
-  "s": 7.26,
-  "e": 10.73
+  "text": "At 9:43 on Sunday evening,",
+  "s": 4.517,
+  "e": 6.832
+ },
+ {
+  "text": "Maya is convinced she has found the idea",
+  "s": 6.802,
+  "e": 9.194
+ },
+ {
+  "text": "that could change her life.",
+  "s": 9.164,
+  "e": 10.909
+ },
+ {
+  "text": "Three ways of running it.",
+  "s": 10.879,
+  "e": 12.318
+ },
+ {
+  "text": "Fifteen saved articles.",
+  "s": 12.288,
+  "e": 14.261
+ },
+ {
+  "text": "Four logos.",
+  "s": 14.231,
+  "e": 15.48
+ },
+ {
+  "text": "Not one customer.",
+  "s": 15.45,
+  "e": 17.27
  },
  {
   "text": "Then Monday arrives.",
-  "s": 10.7,
-  "e": 12.62
+  "s": 17.24,
+  "e": 18.832
  },
  {
-  "text": "Work runs late.",
-  "s": 12.41,
-  "e": 13.72
+  "text": "By Thursday, she’s reading about a completely different",
+  "s": 18.802,
+  "e": 21.461
  },
  {
-  "text": "By Thursday, there’s a newer idea.",
-  "s": 13.69,
-  "e": 16.37
+  "text": "way to earn money.",
+  "s": 21.431,
+  "e": 22.756
  },
  {
-  "text": "Thinking explores what might happen.",
-  "s": 16.26,
-  "e": 18.57
+  "text": "“I always do this.”",
+  "s": 22.726,
+  "e": 24.28
  },
  {
-  "text": "A well-chosen action helps reveal what actually happens.",
-  "s": 18.54,
-  "e": 22.62
+  "text": "“Maybe I’m just not disciplined.”",
+  "s": 24.25,
+  "e": 26.109
  },
  {
-  "text": "Chapter 1 of The Life You Keep Planning.",
-  "s": 22.71,
-  "e": 25.55
+  "text": "Neither of those explains anything.",
+  "s": 26.079,
+  "e": 28.623
  },
  {
-  "text": "This Christmas, test one idea.",
-  "s": 26.21,
-  "e": 28.87
+  "text": "Planning gives you direction.",
+  "s": 28.593,
+  "e": 30.375
+ },
+ {
+  "text": "Only action gives you information.",
+  "s": 30.345,
+  "e": 32.661
+ },
+ {
+  "text": "So this Christmas, don’t draw another logo.",
+  "s": 32.631,
+  "e": 35.67
+ },
+ {
+  "text": "Price one ingredient.",
+  "s": 35.64,
+  "e": 37.156
+ },
+ {
+  "text": "Ask one customer.",
+  "s": 37.126,
+  "e": 38.756
+ },
+ {
+  "text": "Five minutes.",
+  "s": 38.726,
+  "e": 39.975
+ },
+ {
+  "text": "Two months later, Maya is standing in a",
+  "s": 39.945,
+  "e": 42.07
+ },
+ {
+  "text": "hired kitchen in front of nine strangers.",
+  "s": 42.04,
+  "e": 44.89
+ },
+ {
+  "text": "The Life You Keep Planning.",
+  "s": 44.86,
+  "e": 46.57
  },
  {
   "text": "The Kindle edition is",
-  "s": 29.11,
-  "e": 30.26
+  "s": 46.76,
+  "e": 47.91
  },
  {
   "text": "£3.99 to pre-order now.",
-  "s": 30.23,
-  "e": 32.73
+  "s": 47.88,
+  "e": 50.33
  },
  {
   "text": "The paperback, £9.99,",
-  "s": 32.81,
-  "e": 34.56
+  "s": 50.39,
+  "e": 52.14
  },
  {
   "text": "is coming soon.",
-  "s": 34.53,
-  "e": 35.71
+  "s": 52.11,
+  "e": 53.24
  },
  {
   "text": "Out 23 January 2027.",
-  "s": 35.81,
-  "e": 39.38
+  "s": 53.31,
+  "e": 56.83
  },
  {
   "text": "On the website,",
-  "s": 39.61,
-  "e": 40.6
+  "s": 56.91,
+  "e": 57.9
  },
  {
   "text": "take the free self-reflection quiz",
-  "s": 40.57,
-  "e": 42.48
+  "s": 57.87,
+  "e": 59.78
  },
  {
   "text": "to find the pattern",
-  "s": 42.45,
-  "e": 43.36
+  "s": 59.75,
+  "e": 60.66
  },
  {
   "text": "that keeps you stuck.",
-  "s": 43.33,
-  "e": 45.02
+  "s": 60.63,
+  "e": 62.27
  }
 ];

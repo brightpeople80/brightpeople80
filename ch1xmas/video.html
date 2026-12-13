@@ -29,7 +29,7 @@
   #qsrc { position: absolute; left: 80px; top: 1190px; font: 700 28px Montserrat; letter-spacing: .1em; color: var(--ivory); opacity: 0; }
   #cv { position: absolute; left: 290px; top: 340px; width: 500px; height: 750px; box-shadow: 0 50px 100px rgba(0,0,0,.65), -7px 0 0 #0b1a31; border-radius: 2px 6px 6px 2px; }
   #cvchip { position: absolute; left: 0; right: 0; top: 1112px; text-align: center; opacity: 0; }
-  #cvt { position: absolute; left: 60px; right: 60px; top: 1168px; text-align: center; font: 600 40px/1.25 'Source Serif 4'; color: #fff; opacity: 0; }
+  #cvt { position: absolute; left: 60px; right: 60px; top: 1160px; text-align: center; font: italic 600 46px/1.25 'Source Serif 4'; color: #fff; opacity: 0; }
   /* scene: end */
   #e > * { position: absolute; opacity: 0; }
   #e-title { left: 64px; top: 196px; font: 600 86px/1.0 'Source Serif 4'; color: #fff; }
@@ -57,6 +57,22 @@
   #e-quiz { left: 64px; top: 1092px; font: 900 54px Montserrat; color: var(--gold); white-space: nowrap; overflow: hidden; }
   #e-quiz .gl { position: absolute; top: 0; bottom: 0; width: 120px; left: -160px; background: linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent); }
   #cxmas { position: absolute; left: 0; right: 0; top: 1222px; text-align: center; font: italic 600 52px 'Source Serif 4'; color: var(--gold); opacity: 0; }
+  #dim { position: absolute; inset: 0; background: rgba(5,10,20,.62); opacity: 0; }
+  #hook { position: absolute; left: 80px; top: 330px; width: 900px; font: 900 92px/1.06 Montserrat; color: #fff; text-shadow: 0 4px 24px rgba(0,0,0,.8); opacity: 0; }
+  #hook b { color: var(--gold); }
+  #notes { position: absolute; left: 80px; top: 590px; }
+  #notes div { font: 800 66px/1.15 Montserrat; color: #fff; margin-bottom: 26px; opacity: 0; text-shadow: 0 4px 20px rgba(0,0,0,.85); }
+  #notes div b { color: var(--gold); }
+  #notes #n4 { font-size: 84px; color: var(--gold); margin-top: 20px; }
+  #log .q { font: italic 700 58px/1.2 'Source Serif 4'; text-decoration-color: var(--gold); text-decoration-thickness: 7px; }
+  #neither { position: absolute; left: 80px; top: 1060px; width: 900px; font: 800 60px/1.15 Montserrat; color: var(--gold); opacity: 0; }
+  #act { position: absolute; left: 80px; top: 500px; width: 900px; }
+  #act > div { opacity: 0; }
+  #act .row { font: 800 70px/1.2 Montserrat; color: #fff; margin-bottom: 30px; }
+  #act .row s { text-decoration-color: var(--gold); text-decoration-thickness: 8px; color: rgba(255,255,255,.55); }
+  #act .row b { color: var(--gold); }
+  #timer { font: 900 150px Montserrat; color: var(--gold); margin-top: 20px; }
+  #achip { position: absolute; left: 80px; top: 390px; opacity: 0; }
   #snow, #lights { position: absolute; left: 0; top: 0; pointer-events: none; }
   #badge { position: absolute; left: 680px; top: 250px; width: 150px; opacity: 0; transform-origin: 50% 60%; }
   #badge img { width: 150px; display: block; border-radius: 4px; box-shadow: 0 16px 34px rgba(0,0,0,.6); }
@@ -69,22 +85,26 @@
 <body>
 <!-- 1-2. Sunday evening (Canva-generated image) -->
 <div class="sc" id="s1"><img class="full" id="i1" src="assets/sunday-notebook.jpg" alt=""><div class="warm"></div><div class="vig"></div>
-  <div class="stamp"><b>SUN</b> · <span id="t1"></span><i id="cur1"></i></div></div>
+  <div id="dim"></div><div class="stamp"><b>SUN</b> · <span id="t1"></span><i id="cur1"></i></div>
+  <div id="hook">Don’t spend another Sunday planning a life you won’t start on <b>Monday.</b></div>
+  <div id="notes"><div id="n1"><b>3</b> ways of running it</div><div id="n2"><b>15</b> saved articles</div><div id="n3"><b>4</b> logos</div><div id="n4">0 customers</div></div></div>
 <!-- 3. Monday (Canva-generated image; the clock in the picture reads 8:45) -->
 <div class="sc" id="s3"><img class="full" id="i3" src="assets/monday-rain.jpg" alt=""><div class="vig"></div>
   <div class="stamp"><b>MON</b> · <span id="t3"></span></div></div>
 <!-- 4. the week slips (the book's own beats) -->
 <div class="sc" id="s4"><img class="full" src="assets/monday-rain.jpg" alt="" style="filter: blur(26px) brightness(.32)">
-  <div id="log"><div id="g1"><b>MON · 19:40</b>Work runs late.</div><div id="g2"><b>TUE</b>Can’t decide which task comes first.</div><div id="g3"><b>THU</b>Researching something new.</div></div></div>
+  <div id="log"><div id="g1"><b>THU</b>A completely different way to earn money.</div><div id="g2" class="q">“I always do this.”</div><div id="g3" class="q">“Maybe I’m just not disciplined.”</div></div><div id="neither">Neither of those explains anything.</div></div>
 <!-- 5. the book's line, in the navy and gold particle style -->
 <div class="sc paper" id="s5"><canvas id="pc" width="1080" height="1920"></canvas>
   <div id="qchip"><span class="chip">CHAPTER 1</span></div>
-  <div id="q1">Thinking explores what might happen.</div>
-  <div id="q2">A well-chosen action helps reveal what actually happens.</div>
-  <div id="qsrc">FROM <i>THE LIFE YOU KEEP PLANNING</i></div></div>
+  <div id="q1">Planning gives you direction.</div>
+  <div id="q2">Only action gives you information.</div>
+  <div id="qsrc">FROM <i>THE LIFE YOU KEEP PLANNING</i></div>
+  <div id="achip"><span class="chip">THIS CHRISTMAS</span></div>
+  <div id="act"><div class="row" id="a1"><s>Another logo</s></div><div class="row" id="a2"><b>✓</b> Price one ingredient</div><div class="row" id="a3"><b>✓</b> Ask one customer</div><div id="timer">5:00</div></div></div>
 <!-- 6. the real cover -->
 <div class="sc paper" id="s6"><img id="cv" src="assets/front-cover.png" alt="">
-  <div id="cvchip"><span class="chip">CHAPTER 1</span></div><div id="cvt">The Life You’re Always About to Start</div><div id="cxmas">This Christmas, test one idea.</div></div>
+  <div id="cvchip"><span class="chip">CHAPTER 1</span></div><div id="cvt">Two months later: a hired kitchen,<br>nine strangers.</div></div>
 <div class="sc paper" id="s7"><div id="e">
   <div id="e-title">The Life You<br>Keep Planning</div>
   <div id="e-by"><img src="assets/author-portrait.jpg" alt="">Belinda Bright N.</div>
@@ -103,14 +123,14 @@
 <div id="grain"></div>
 <script src="audio/captions.js"></script>
 <script>
-const DURATION = 47.5; window.DURATION = DURATION;
+const DURATION = 64.5; window.DURATION = DURATION;
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const lerp = (a, b, k) => a + (b - a) * k;
 const k = (t, a, b) => clamp((t - a) / (b - a));
 const eo = x => 1 - Math.pow(1 - x, 3);
 const eio = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
 const $ = id => document.getElementById(id);
-const SC = [['s1', 0, 11.12], ['s3', 11.08, 12.45], ['s4', 12.3, 16.2], ['s5', 16.05, 22.6], ['s6', 22.45, 28.85], ['s7', 28.7, 99]];
+const SC = [['s1', 0, 17.7], ['s3', 17.66, 18.85], ['s4', 18.7, 28.6], ['s5', 28.45, 39.95], ['s6', 39.8, 46.75], ['s7', 46.6, 99]];
 const pop = (id, t, a, dy = 30, dur = .45) => { const el = $(id), x = eo(k(t, a, a + dur)); el.style.opacity = x; el.style.transform = `translateY(${((1 - x) * dy).toFixed(1)}px)`; return x; };
 // deterministic gold particles
 let seed = 11; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
@@ -151,34 +171,42 @@ function drawLights(t) { for (const [g, c, i] of BULBS) { const tw = .55 + .45 *
 function render(t) {
   for (const [id, a, b] of SC) { const o = Math.min(id === 's3' ? 1 : k(t, a, a + .3), 1 - k(t, b - .3, b)); const el = $(id); el.style.opacity = (t >= a ? o : 0).toFixed(3); el.style.display = t < a || o <= 0 ? 'none' : ''; }
   // Sunday: slow push towards the notebook; the clock rolls on from 21:43 to 23:43
-  $('i1').style.transformOrigin = '42% 78%'; $('i1').style.transform = `scale(${lerp(1.0, 1.18, eio(k(t, 0, 11.1))).toFixed(4)})`;
-  const mins = 21 * 60 + 43 + Math.floor(120 * eio(k(t, 8.2, 9.4)));
-  type('t1', `${String(Math.floor(mins / 60)).padStart(2, '0')}:${String(mins % 60).padStart(2, '0')}`, t, .35, 10);
-  $('cur1').style.opacity = Math.floor(t * 2) % 2 ? 1 : 0;
+  $('i1').style.transformOrigin = '42% 78%'; $('i1').style.transform = `scale(${lerp(1.0, 1.18, eio(k(t, 0, 17.6))).toFixed(4)})`;
+  const mins = 21 * 60 + 43;
+  type('t1', `${String(Math.floor(mins / 60)).padStart(2, '0')}:${String(mins % 60).padStart(2, '0')}`, t, 4.55, 10);
+  { const h = eo(k(t, .05, .35)) * (1 - k(t, 4.1, 4.4)); $('hook').style.opacity = h; $('hook').style.transform = `translateY(${((1 - eo(k(t, .05, .4))) * 26).toFixed(1)}px) scale(${(1 + .02 * k(t, 0, 4.4)).toFixed(4)})`;
+    $('dim').style.opacity = Math.max(.85 * (1 - k(t, 4.1, 4.6)), .7 * eo(k(t, 10.8, 11.2))).toFixed(3);
+    pop('n1', t, 10.9, 24); pop('n2', t, 12.3, 24); pop('n3', t, 14.25, 24); const n4 = pop('n4', t, 15.45, 30); $('n4').style.transform += ` scale(${(1 + .08 * Math.sin(Math.PI * k(t, 15.6, 16.2))).toFixed(4)})`; $('n4').style.transformOrigin = '0 50%'; }
+  $('cur1').style.opacity = t > 4.5 && Math.floor(t * 2) % 2 ? 1 : 0;
   // Monday: a hard cut with a flash on "Monday"
-  $('flash').style.opacity = Math.max(0, 1 - Math.abs(t - 11.1) / .12).toFixed(3);
-  $('i3').style.transform = `scale(${lerp(1.08, 1.0, eo(k(t, 11.08, 12.4))).toFixed(4)})`; type('t3', '08:45', t, 11.2, 12);
+  $('flash').style.opacity = Math.max(0, 1 - Math.abs(t - 17.67) / .12).toFixed(3);
+  $('i3').style.transform = `scale(${lerp(1.08, 1.0, eo(k(t, 17.66, 18.8))).toFixed(4)})`; type('t3', '08:45', t, 17.75, 12);
   // the week slips
-  pop('g1', t, 12.45, 24); pop('g2', t, 13.1, 24); pop('g3', t, 13.75, 24);
+  pop('g1', t, 18.85, 24); pop('g2', t, 22.75, 24); pop('g3', t, 24.25, 24); pop('neither', t, 26.1, 24);
+  for (const id of ['g2', 'g3']) { const on = t > 26.15; $(id).style.textDecorationLine = on ? 'line-through' : 'none'; if (on) $(id).style.opacity = .55; }
   // the book's line
-  if (t > 15.95 && t < 22.7) particles(t);
-  pop('qchip', t, 16.2, 16); pop('q1', t, 16.3, 30, .5); pop('q2', t, 18.55, 30, .5); pop('qsrc', t, 20.0, 16);
+  if (t > 28.4 && t < 40.0) particles(t);
+  { const out = 1 - k(t, 32.4, 32.7);
+    pop('qchip', t, 28.6, 16); pop('q1', t, 28.65, 30, .5); pop('q2', t, 30.4, 30, .5); pop('qsrc', t, 31.2, 16);
+    for (const id of ['qchip', 'q1', 'q2', 'qsrc']) $(id).style.opacity = (+$(id).style.opacity * out).toFixed(3); }
+  pop('achip', t, 32.65, 16); $('act').style.opacity = 1; pop('a1', t, 33.7, 24); pop('a2', t, 35.65, 24); pop('a3', t, 37.15, 24); pop('timer', t, 38.7, 30);
+  { const sec = Math.max(0, 300 - Math.floor(Math.max(0, t - 38.9) * 4)); $('timer').textContent = `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`; }
   // the real cover
-  const cv = eo(k(t, 22.5, 23.1)); $('cv').style.transform = `perspective(1600px) translateY(${((1 - cv) * 90).toFixed(1)}px) rotateY(${lerp(-18, 6, eio(k(t, 22.5, 25.5))).toFixed(2)}deg) scale(${lerp(.9, 1, cv).toFixed(3)})`;
-  pop('cvchip', t, 22.7, 16); pop('cvt', t, 23.0, 16); pop('cxmas', t, 26.2, 24, .6);
+  const cv = eo(k(t, 39.85, 40.45)); $('cv').style.transform = `perspective(1600px) translateY(${((1 - cv) * 90).toFixed(1)}px) rotateY(${lerp(-18, 6, eio(k(t, 39.85, 43.5))).toFixed(2)}deg) scale(${lerp(.9, 1, cv).toFixed(3)})`;
+  pop('cvchip', t, 40.0, 16); pop('cvt', t, 40.1, 16);
   // end card
   const E = (id, a, dy = 30) => pop(id, t, a, dy);
-  E('e-title', 28.8); E('e-by', 29.0, 20); E('e-stack', 28.9, 140); E('e-reader', 29.05, 140); $('e-fmt').style.opacity = t > 29 ? 1 : 0; E('fk', 29.2, 20); E('fp', 32.85, 20); E('e-avail', 35.85, 20); E('e-quiz', 39.65); E('e-url', 39.9, 20); E('e-btn', 45.2);
-  document.querySelector('#e-quiz .gl').style.left = `${lerp(-160, 760, eio(k(t, 40.6, 41.3)))}px`;
-  { const dp = Math.sin(Math.PI * k(t, 36.0, 36.6)); $('e-avail').style.transform += ` scale(${(1 + .06 * dp).toFixed(4)})`; $('e-avail').style.transformOrigin = '0 50%'; }
-  drawSnow(t, t > 28.7 ? .45 : 1); drawLights(t);
+  E('e-title', 46.7); E('e-by', 46.9, 20); E('e-stack', 46.8, 140); E('e-reader', 46.95, 140); $('e-fmt').style.opacity = t > 46.9 ? 1 : 0; E('fk', 47.0, 20); E('fp', 50.4, 20); E('e-avail', 53.3, 20); E('e-quiz', 56.9); E('e-url', 57.15, 20); E('e-btn', 62.35);
+  document.querySelector('#e-quiz .gl').style.left = `${lerp(-160, 760, eio(k(t, 57.9, 58.6)))}px`;
+  { const dp = Math.sin(Math.PI * k(t, 53.5, 54.1)); $('e-avail').style.transform += ` scale(${(1 + .06 * dp).toFixed(4)})`; $('e-avail').style.transformOrigin = '0 50%'; }
+  drawSnow(t, t > 46.6 ? .45 : 1); drawLights(t);
   { const bo = x => { x = clamp(x); return 1 + 2.7 * Math.pow(x - 1, 3) + 1.7 * Math.pow(x - 1, 2); };
-    const bg = $('badge'), bin = bo(k(t, .5, 1.1)), bout = eio(k(t, 22.2, 22.5));
+    const bg = $('badge'), bin = bo(k(t, 4.5, 5.1)), bout = eio(k(t, 39.6, 39.9));
     bg.style.opacity = clamp(bin) * (1 - bout);
     bg.style.transform = `perspective(600px) rotateY(${lerp(-80, 0, clamp(bin)).toFixed(1)}deg) scale(${(lerp(.6, 1, clamp(bin)) * (1 - .3 * bout)).toFixed(3)})`;
-    bg.querySelector('.gl i').style.left = `${lerp(-90, 190, eio(k(t, 1.15, 1.75)))}px`; }
-  const pl = Math.sin(Math.PI * k(t, 45.4, 45.9)); $('e-btn').style.transform += ` scale(${(1 + .05 * pl).toFixed(4)})`; $('e-btn').style.transformOrigin = '0 50%';
-  document.querySelector('#e-btn .gl').style.left = `${lerp(-180, 900, eio(k(t, 45.6, 46.3)))}px`;
+    bg.querySelector('.gl i').style.left = `${lerp(-90, 190, eio(k(t, 5.15, 5.75)))}px`; }
+  const pl = Math.sin(Math.PI * k(t, 62.55, 63.05)); $('e-btn').style.transform += ` scale(${(1 + .05 * pl).toFixed(4)})`; $('e-btn').style.transformOrigin = '0 50%';
+  document.querySelector('#e-btn .gl').style.left = `${lerp(-180, 900, eio(k(t, 62.75, 63.45)))}px`;
   for (const c of CAPS) { const a = eo(k(t, c.s - .04, c.s + .12)) * (1 - k(t, c.e - .1, c.e)); c.el.style.opacity = a; c.el.style.transform = `translateY(${((1 - eo(k(t, c.s - .04, c.s + .16))) * 14).toFixed(1)}px)`; }
 }
 window.seek = t => render(t);

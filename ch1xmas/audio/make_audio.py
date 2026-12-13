@@ -5,7 +5,7 @@ To use the final Joanna recording, place its sentence WAVs + timeline.json in a 
 import sys, json, numpy as np, soundfile as sf
 from scipy import signal
 
-SR, T = 48000, 47.5
+SR, T = 48000, 64.5
 N = int(SR * T)
 rng = np.random.default_rng(11)
 voice_dir = sys.argv[1]; out = sys.argv[2] if len(sys.argv) > 2 else 'audio/soundtrack.wav'
@@ -47,13 +47,13 @@ def pop():
     t = tt(.25); f = 380 + 900 * (1 - np.exp(-t / .03))
     return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / .05) * .35
 
-for i, at in enumerate((.35, .45, .55, .65, .75)):               # the timestamp types out
+for i, at in enumerate((4.6, 4.7, 4.8, 4.9, 5.0)):               # the timestamp types out
     add(FX, tap(), at, .25, pan=.3)
-add(FX, paper(.4), 8.2, .4)                                        # a page turns as the hours pass
-add(FX, brass_click(), 11.1, 1.1)                                  # the hard cut to Monday
-for at in (12.45, 13.1, 13.75):                                     # diary lines land
+add(FX, paper(.4), 10.9, .4)                                        # a page turns as the hours pass
+add(FX, brass_click(), 17.67, 1.1)                                  # the hard cut to Monday
+for at in (12.3, 14.25, 15.45, 18.9, 22.75, 24.3):                                     # diary lines land
     add(FX, tap(), at, .45, pan=-.3)
-for at in (16.2, 22.5, 28.8, 45.2):                                # chapter, cover, end card, button
+for at in (26.1, 28.6, 38.75, 39.95, 46.65, 62.35):                                # chapter, cover, end card, button
     add(FX, brass_click(), at, .9, pan=rng.uniform(-.2, .2))
 
 # ---------- music: soft felt-piano plucks over a warm pad, 96 bpm
@@ -72,16 +72,16 @@ for b in range(int((T - t0) / bar) + 1):
     at = t0 + b * bar; ch = prog[b % 4]
     if at > T: break
     add(MUS, pad(ch, bar + 1.2), at, 1.0)
-    level = .45 if at < 16.0 else .75
+    level = .45 if at < 28.6 else .75
     pattern = [0, 2, 1, 3, 2, 1, 3, 2] if at >= 4.0 else [0, 2, 1, 3]
     step = bar / len(pattern)
     for i, p in enumerate(pattern):
         add(MUS, note(ch[p] + 12, 1.2, .8), at + i * step, level * .9, pan=(-.35 if i % 2 else .35))
-    if at >= 16.0:
+    if at >= 28.6:
         add(MUS, note(ch[0] - 12, bar * .95, .4), at, .9)
-add(MUS, pad([50, 57, 62, 65, 69], 6.6), 28.7, 1.4)                 # resolve on the end card
+add(MUS, pad([50, 57, 62, 65, 69], 6.6), 46.6, 1.4)                 # resolve on the end card
 for i, m in enumerate([74, 77, 81, 86]):
-    add(MUS, note(m, 2.5), 28.8 + i * .12, .55, pan=-.3 + i * .2)
+    add(MUS, note(m, 2.5), 46.7 + i * .12, .55, pan=-.3 + i * .2)
 
 # reverb on music
 ir_t = tt(2.4)
