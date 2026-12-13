@@ -76,4 +76,5 @@ Belinda: the niche video is her "Stop forcing yourself into one niche" Reel (pos
 ## Sun 13 Dec 2026
 - Chapter 1 "Sunday night" Reel rebuilt for Christmas (ch1xmas/): v2 script from Chapter 1 (hook "Don't spend another Sunday planning a life you won't start on Monday.", 94 STRONG), Joanna voice, AI label on, 64.5 s. Score 25/28 (A), 9.0/10. Credits 171 (v1, discarded) + 358 (v2).
 - 17:59 scheduled for 18:00 UK on Metricool, auto (id 466513824, uuid 8746999123144163600). 5 hashtags.
-- 18:07 check: still PUBLISHING (same delay seen 7 and 10 Dec). Not reposted. Re-check booked 18:40.
+- 18:07 check: still PUBLISHING (same delay seen 7 and 10 Dec). Not reposted.
+- Re-check: PUBLISHED. https://www.instagram.com/reel/Dg5fFs3qmbd/ (track against ch1xmas/BRIEF.md targets).

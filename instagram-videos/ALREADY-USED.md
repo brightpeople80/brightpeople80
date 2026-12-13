@@ -112,3 +112,7 @@ Pain points now heavily used (rest them): too many ideas · overthinking · fear
 ## Maya Christmas Reel (posted 12 Dec 2026)
 - Christmas retelling of the Maya trailer: "Everyone at Christmas dinner said, 'You should sell this.'" Price didn't work, two guests asked to be taught, test of eight paid bookings for one workshop.
 - Close: "This Christmas, test one idea." Joanna voice. https://www.instagram.com/reel/Dg2DGlQhiuT/
+
+## Chapter 1 "Sunday night" Christmas Reel (posted 13 Dec 2026)
+- Hook: "Don't spend another Sunday planning a life you won't start on Monday."
+- Maya at 9:43 on Sunday: 3 ways, 15 articles, 4 logos, 0 customers; "I always do this" crossed out; "Planning gives you direction. Only action gives you information."; price one ingredient, ask one customer, 5-minute timer; payoff "a hired kitchen, nine strangers". Joanna voice. https://www.instagram.com/reel/Dg5fFs3qmbd/
