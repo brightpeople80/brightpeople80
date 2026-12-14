@@ -5,7 +5,7 @@
 | Face | Exactly hers: short soft rounded chin, full soft jaw, her eyes and brows, warm golden-brown skin, her real fuller figure. No slimming, beautifying or filters. If an AI image changes the face, put her real face back (author-photo/face_swap_real.py). |
 | Words | Her own words verbatim (AUTHOR-BIO.md). Nothing invented about her life. Suggest edits, never apply them unasked. |
 | Look | One signature look from the official portrait (black coat with black fur collar, gold jewellery, bangles, cream armchair, warm room). Signature images: official portrait, standing/pointing (signature/pointing-realface.jpg), seated podcast (to make). |
-| Brand | Navy #0a223c, gold/yellow #fdc202, cream #f4eddc; real cover file; facts checked (Kindle £3.99 pre-order, paperback £9.99 coming soon, 23 Jan 2027, no hardback). |
+| Brand | Navy #0a223c, gold/yellow #fdc202, cream #f4eddc; real cover file; facts checked (Kindle £3.99 pre-order, paperback £9.99 release scheduled 23 Jan 2027 (ASIN B0HRVKYF55, not on pre-order; KDP checked 14 Dec), 23 Jan 2027, no hardback). |
 | Video | Cinematic and moving (gold standard: Museum Reel). No slideshow stills; something moves on every beat. Her voice with no music underneath; captions inside 230–1440 px. |
 | Design | Balanced, aligned layouts (text aligned to frames), clean branded backgrounds, warm skin tones (no ashy hands). |
 | Process | Explain before generating; agree acceptance criteria before building; run QA before showing her. |

@@ -5,7 +5,7 @@
 ## 1. Gates (automatic fail, whatever the score)
 | Gate | Rule |
 |---|---|
-| **G1 Facts** | Title, author, Kindle £3.99 pre-order, paperback £9.99 **coming soon**, out 23 January 2027, website address. No hardcover. No paperback release date. |
+| **G1 Facts** | Title, author, Kindle £3.99 pre-order, paperback £9.99 **out 23 January 2027** (release scheduled on KDP, ASIN B0HRVKYF55; not on pre-order, so never "pre-order the paperback"; "coming soon" is still true), out 23 January 2027, website address. No hardcover. (Updated 14 Dec from the author's KDP Bookshelf screenshot.) |
 | **G2 Honesty** | No invented reviews, results, sales, awards or quotes; the quiz is "self-reflection", not a test. |
 | **G3 Format** | Instagram videos are 1080×1920 (9:16), H.264 + AAC, captions inside the safe zone. |
 
