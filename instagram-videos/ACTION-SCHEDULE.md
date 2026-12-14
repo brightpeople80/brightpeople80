@@ -21,7 +21,7 @@ All times UK. **Who:** C = Claude (strategist), B = Belinda (author).
 | Mon 30 Nov | Weekly traffic review 1 | C | ✅ Done (see TRAFFIC-PLAN.md) |
 | Mon 7 Dec | Weekly traffic review 2 | C | ✅ Done (see TRAFFIC-PLAN.md) |
 | Mon 14 Dec | Two-week traffic review | C | ✅ Done (see TRAFFIC-PLAN.md): 23 followers, 318 non-follower reach; Reels at 10:00 win, carousels 0 saves |
-| Mon 14 Dec | Send KDP pre-order count + link taps (Insights → Profile activity) | B | To do |
+| Mon 14 Dec | Send KDP pre-order count + link taps (Insights → Profile activity) | B | Pre-orders done: 3. Link taps still to send |
 | 15–28 Dec | One Reel a day at 10:00 (plan in TRAFFIC-PLAN.md); Story + link sticker for each; ask 5 friends to send each post | B + C | Planned |
 | Wed 23 Dec | Final Reels vs carousels decision | C | Planned |
 | Mon 28 Dec | Next traffic review | C | Planned |

@@ -124,7 +124,7 @@ Data: Windsor.ai (Instagram insights) and Metricool, pulled 14 Dec 14:00. Small 
 | Non-follower reach (daily sum, 28 Nov–13 Dec) | 2,000 | **318** | 16% | Missed |
 | Profile visits (feed posts only; Reels not reported) | 150 | **≈9** (About me 8, Permission carousel 1) | 6% | Missed (under-counted) |
 | Link taps (bio + stickers) | 50 | **not reported** by Windsor (website clicks empty) | – | Unknown: author to check Insights → Profile activity |
-| Kindle pre-orders | 10 | **ask author** (KDP report) | – | Unknown |
+| Kindle pre-orders | 10 | **3** (KDP Pre-orders report, net units, live since 17 Nov 2026) | – | Behind (3 of 10) |
 
 Content published (Metricool, all formats): 17 posts in 16 days; 6 days with no post.
 
@@ -172,4 +172,4 @@ Rules: **one Reel a day at 10:00**, no gaps, no carousels except one if a day ha
 | Reels at 100+ views | 4 |
 | Saves + shares | 10 |
 | Link taps | 15 (author reads from Insights) |
-| Kindle pre-orders | author to set after checking KDP |
+| Kindle pre-orders | 10 by 28 Dec (now 3) |
