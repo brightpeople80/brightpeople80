@@ -1,0 +1,51 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: 'Montserrat'; font-weight: 100 900; src: url(../assets/fonts/Montserrat-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Source Serif 4'; font-style: italic; font-weight: 200 900; src: url(../assets/fonts/SourceSerif4-italic.woff2) format('woff2'); }
+@font-face { font-family: 'Source Serif 4'; font-style: normal; font-weight: 200 900; src: url(../assets/fonts/SourceSerif4-normal.woff2) format('woff2'); }
+:root { --navy: #0A223C; --gold: #FDC202; --cream: #F4EDDC; --deep: #B8902A; }
+html, body { margin: 0; width: 1080px; height: 1920px; background: transparent; overflow: hidden; }
+.card { position: absolute; inset: 0; background: radial-gradient(120% 80% at 50% 35%, #13305a, #0A223C 60%, #061629); opacity: 0; }
+canvas, svg { position: absolute; left: 0; top: 0; }
+#band { position: absolute; left: 50px; top: 735px; width: 900px; padding: 28px 40px 32px; box-sizing: border-box; background: rgba(10,34,60,.9); border-radius: 26px; border-left: 10px solid var(--gold); box-shadow: 0 20px 50px rgba(0,0,0,.4); }
+#kicker { font: 800 26px Montserrat; margin-bottom: 12px; letter-spacing: .2em; color: var(--gold); }
+#hook { font: 900 54px/1.12 Montserrat; color: #fff; }
+#hook b { color: var(--gold); }
+#note { position: absolute; left: 80px; top: 1010px; width: 600px; padding: 26px 30px; background: var(--cream); border-radius: 22px; box-shadow: 0 24px 50px rgba(0,0,0,.45); font: 700 34px/1.45 Montserrat; color: var(--navy); transform-origin: 0 0; }
+#note i { display: block; font: 800 24px Montserrat; letter-spacing: .14em; color: var(--deep); font-style: normal; margin-bottom: 8px; }
+#note span { display: block; }
+#cover { position: absolute; left: 290px; top: 300px; width: 380px; box-shadow: 0 40px 80px rgba(0,0,0,.6); border-radius: 3px; }
+#xm { position: absolute; left: 60px; right: 250px; top: 900px; text-align: left; font: italic 600 64px/1.1 'Source Serif 4'; color: var(--gold); }
+#facts { position: absolute; left: 60px; top: 1080px; font: 800 38px/1.5 Montserrat; color: #fff; }
+#facts small { display: block; font: 600 30px Montserrat; color: var(--cream); opacity: .85; }
+#btn { position: absolute; left: 60px; top: 1250px; padding: 22px 46px; border-radius: 999px; background: var(--gold); color: var(--navy); font: 900 50px Montserrat; box-shadow: 0 14px 40px rgba(253,194,2,.35); }
+</style></head><body>
+<div id="band"><div id="kicker">THIS CHRISTMAS</div><div id="hook">Don’t start January with last Christmas’s ideas still sitting in your <b>notes app.</b></div></div>
+<div class="card" id="c2"><img id="cover" src="assets/front-cover.png" alt="">
+  <div id="xm">This Christmas,<br>choose one idea.</div>
+  <div id="facts">Kindle pre-order · Out 23 January 2027<small>Paperback coming soon</small></div>
+  <div id="btn">Link in bio</div></div>
+<canvas id="sn" width="1080" height="1920"></canvas>
+<svg id="lights" width="1080" height="200" viewBox="0 0 1080 200"></svg>
+<script>
+const MID = 18.43, A = 0, B = A + MID, D = B + 2.6; window.DURATION = D;
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), k=(t,a,b)=>cl((t-a)/(b-a)), eo=x=>1-Math.pow(1-x,3);
+const g=document.getElementById('sn').getContext('2d');
+const F=Array.from({length:110},(_,i)=>{const r=n=>{const x=Math.sin(i*127.1+n*311.7)*43758.5453;return x-Math.floor(x);};return{x:r(1)*1080,y:r(2)*1920,s:1.6+r(3)*3.8,v:40+r(4)*80,w:.6+r(5)*1.5,p:r(6)*6.28,a:.35+r(7)*.5};});
+const ns='http://www.w3.org/2000/svg',sv=document.getElementById('lights'),BL=[];
+const w=document.createElementNS(ns,'path');w.setAttribute('d','M -20 40 Q 140 130 300 60 Q 460 130 620 60 Q 780 130 940 60 Q 1020 100 1100 50');w.setAttribute('fill','none');w.setAttribute('stroke','#2b3a52');w.setAttribute('stroke-width','3');sv.appendChild(w);
+const L=w.getTotalLength();for(let i=0;i<18;i++){const p=w.getPointAtLength(L*(i+.5)/18),h=document.createElementNS(ns,'circle'),c=document.createElementNS(ns,'circle');
+h.setAttribute('cx',p.x);h.setAttribute('cy',p.y+12);h.setAttribute('r',22);h.setAttribute('fill','rgba(253,194,2,.28)');c.setAttribute('cx',p.x);c.setAttribute('cy',p.y+12);c.setAttribute('r',8);c.setAttribute('fill',i%3===1?'#fff4d6':'#FDC202');sv.appendChild(h);sv.appendChild(c);BL.push([h,c,i]);}
+const $=id=>document.getElementById(id);
+window.seek=t=>{
+  const bi = eo(k(t, 0, .25)), bo = k(t, 2.6, 2.9); $('band').style.opacity = bi * (1 - bo); $('band').style.transform = `translateY(${((1-bi)*30 + bo*30).toFixed(1)}px)`;
+  const c2 = eo(k(t, B, B + .3)); $('c2').style.opacity = c2;
+  const cv = eo(k(t, B, B + .6)); $('cover').style.transform = `perspective(1600px) rotateY(${(-16 + 22*cv).toFixed(2)}deg) translateY(${((1-cv)*60).toFixed(1)}px)`;
+  for (const [id, a] of [['xm', B + .35], ['facts', B + .6], ['btn', B + .85]]) { const x = eo(k(t, a, a + .4)); $(id).style.opacity = x; $(id).style.transform = `translateY(${((1-x)*24).toFixed(1)}px)`; }
+  const pl = Math.sin(Math.PI * k(t, B + 1.4, B + 1.9)); $('btn').style.transform += ` scale(${(1+.05*pl).toFixed(4)})`; $('btn').style.transformOrigin='0 50%';
+  g.clearRect(0,0,1080,1920); const sa = (t < A || t > B) ? 1 : .7;
+  for (const f of F){const y=(f.y+f.v*t)%1960-20,x=(f.x+Math.sin(t*f.w+f.p)*26+1080)%1080;g.globalAlpha=f.a*sa;g.fillStyle='#fff8ea';g.beginPath();g.arc(x,y,f.s,0,6.283);g.fill();}
+  g.globalAlpha=1;
+  for(const [h,c,i] of BL){const tw=.55+.45*Math.sin(t*2.4+i*1.7);h.style.opacity=tw;c.style.opacity=.65+.35*tw;}
+};
+window.READY=Promise.all(['900 40px Montserrat','800 40px Montserrat','italic 600 40px "Source Serif 4"'].map(f=>document.fonts.load(f))).then(()=>new Promise(r=>{const im=$('cover'); im.complete?r():im.onload=r;})).then(()=>{seek(0);return true;});
+</script></body></html>
