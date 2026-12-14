@@ -36,6 +36,12 @@ All times UK. **Who:** C = Claude (strategist), B = Belinda (author).
 | Open | Credit-free upgrades while E14 waits: E15 announcement; chapter ads E10, E11, E05, E12 (fix end-card facts, remove music, raise captions). New voice lines may use HeyGen credits (32 left). | C | Waiting for go-ahead |
 | **Sat 26 Dec** | HeyGen credits reset → **rebuild E14's middle scenes (4.9–45 s) as cinematic 3D**, keeping its script, voice and intro; re-run QA | C | ⏸ On hold until then |
 | Open (when B is ready) | Faceless real Reel: B's voice note of the seminar story + 6 phone clips (hands, notebooks, folders, ARC). No on-camera, no AI avatar (decided 29 Nov). | B → C edits | ⏸ Parked by author |
+| **Tue 15 Dec** | Go through the ARC (advance copy) feedback | B | To do |
+| 15–20 Dec | Run through the manuscript and make changes from the feedback | B | To do |
+| After edits | Upload the new files to KDP (paperback + Kindle). Order **proof copies** of the paperback (KDP Bookshelf → paperback → Request printed proof) and check them | B | To do |
+| **By Thu 31 Dec** | Paperback on **pre-order** (£9.99, out 23 Jan). Tell C so captions can say "pre-order the paperback" | B | To do |
+| **Wed 20 Jan 2027** | KDP deadline: final Kindle file uploaded at least 72 hours before launch | B | Deadline |
+| **Mon 1 – Sun 7 Feb 2027** (proposed) | Kindle Countdown Deal, £0.99 rising to £3.99. Needs KDP Select for 30 days and the price kept at £3.99. Not possible during pre-order | B sets up, C makes Reels | Proposed |
 | Fri 23 Jan 2027 | **Launch day** | — | — |
 
 Every video action ends with: `tools/qa_check.py` + frame review + QA log entry in `QA-ACCEPTANCE.md`.
