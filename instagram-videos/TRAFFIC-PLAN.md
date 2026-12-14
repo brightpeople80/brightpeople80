@@ -113,3 +113,63 @@ Posts this week (6): 30 Nov Planning Trap carousel + "smarter outfit" Reel; 1 De
 3. Ready to use: "Don't wait for January" 10 s Reel (update dates; Story tonight), FOMO carousel (hold for ~29 Dec), book advert Reel (after the voice line is re-recorded), Idea Storm Reel (backup only).
 4. Profile: add "One finishing tool every week" to the bio; pin About me, Museum Reel, 56 days; bio link to Amazon UK while restricted.
 5. Every post: share to Story with a link sticker; reply to comments in the first hour.
+
+## Two-week review: Mon 14 Dec 2026, 14:00 (day 17 since 28 Nov)
+Data: Windsor.ai (Instagram insights) and Metricool, pulled 14 Dec 14:00. Small numbers: directional only. The 13 Dec Ch1 Reel is under 24 h old, so its numbers are not final.
+
+### Score against the five 14-day targets
+| Target | Goal | Result | % | Verdict |
+|---|---|---|---|---|
+| Followers | 100 | **23** (0 → 14 → 20 → 23) | 23% | Missed |
+| Non-follower reach (daily sum, 28 Nov–13 Dec) | 2,000 | **318** | 16% | Missed |
+| Profile visits (feed posts only; Reels not reported) | 150 | **≈9** (About me 8, Permission carousel 1) | 6% | Missed (under-counted) |
+| Link taps (bio + stickers) | 50 | **not reported** by Windsor (website clicks empty) | – | Unknown: author to check Insights → Profile activity |
+| Kindle pre-orders | 10 | **ask author** (KDP report) | – | Unknown |
+
+Content published (Metricool, all formats): 17 posts in 16 days; 6 days with no post.
+
+### Posts 7–13 Dec (views · reach · result)
+| Post | Format | Views | Reach | Saves/shares | Note |
+|---|---|---|---|---|---|
+| 12 Dec 10:00 Maya Christmas | Reel | **111** | **78** | 0 / 0 | Best post so far: 2.7x typical (29). 1 comment |
+| 10 Dec 10:00 Imagined Self v2 | Reel | 53 | 36 | 0 / 0 | 1.2x typical |
+| 10 Dec 18:11 Permission | Carousel | 26 | 11 | 0 / 0 | 1 profile visit |
+| 11 Dec 10:00 FOMO | Carousel | 20 | 8 | 0 / 0 | 1 comment |
+| 7 Dec 19:46 Don't wait for January | Carousel | 10 | 5 | 0 / 0 | |
+| 13 Dec 18:00 Ch1 Sunday Christmas | Reel | 7 | 6 | 0 / 0 | <24 h old; published late (PUBLISHING delay) |
+
+### What worked
+1. **Reels at 10:00 carry the account.** The two 10:00 Reels reached 78 and 36; every carousel reached 5–11. 12 Dec (Maya Reel) was the best day: 69 non-follower reach.
+2. **Story-led Reels beat advice.** Maya (a person, a real moment, Christmas) beat the abstract Imagined Self Reel by 2x.
+3. **Reach follows posting.** Post days: 26–69 non-follower reach. No-post days (3–4, 8–9 Dec): 1–5.
+
+### What did not
+1. **Carousels:** 0 saves on all seven so far, reach 5–11. They are not earning their slot.
+2. **Gaps:** 6 empty days in 16. 8–9 Dec reached 4 people a day.
+3. **No saves or shares anywhere** (0 sends in two weeks). Nothing is being passed on, so reach never compounds.
+4. **Followers barely move** (+3 this week). Reels reach strangers (80–90% non-followers) but few follow.
+5. **Evening posts** (18:00–19:46) all under-performed the 10:00 posts. Metricool PUBLISHING delays hit 7, 10 and 13 Dec evenings.
+
+### Next 14 days: 15–28 Dec (existing content only)
+Rules: **one Reel a day at 10:00**, no gaps, no carousels except one if a day has nothing else. Every post → Story with link sticker within an hour. Ask 5 friends per post to **send** it to one person (sends are the missing signal).
+
+| Date | Post (10:00) | Status |
+|---|---|---|
+| Tue 15 Dec | 24 s Christmas recut (her voice, notes-app hook) | Waiting for approval |
+| Wed 16 Dec | Ch5 Drafts Reel | Existing; QA + approval |
+| Thu 17 Dec | Notes ad Christmas rebuild (Ch3) | Script to author first |
+| Fri 18 Dec | Meet the Author Reel | Existing; QA + approval |
+| Sat 19 Dec | Maya Christmas Reel → Story re-share + Trial Reel of best performer | Reuse |
+| Sun 20 – Tue 22 Dec | Museum Reel, bookshelf-format Reel, Storify Christmas (IG cut) | Existing; approval |
+| Wed 23 Dec | Ch3 FOMO Reel · **final Reels vs carousels decision** | Existing |
+| 24–28 Dec | Light: one Reel a day from the best three (repost as Trial Reels), Christmas Story frames | Reuse |
+
+### Revised targets for 15–28 Dec
+| Metric | Target |
+|---|---|
+| Followers | 40 (+17) |
+| Non-follower reach | 700 (≈50/day) |
+| Reels at 100+ views | 4 |
+| Saves + shares | 10 |
+| Link taps | 15 (author reads from Insights) |
+| Kindle pre-orders | author to set after checking KDP |

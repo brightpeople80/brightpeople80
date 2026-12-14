@@ -20,7 +20,11 @@ All times UK. **Who:** C = Claude (strategist), B = Belinda (author).
 | **Wed 2 Dec, 10:00** (proposed) | Museum **Reel** as a Trial Reel (after the fix passes QA), then share to feed | B approves → C schedules | Waiting for approval |
 | Mon 30 Nov | Weekly traffic review 1 | C | ✅ Done (see TRAFFIC-PLAN.md) |
 | Mon 7 Dec | Weekly traffic review 2 | C | ✅ Done (see TRAFFIC-PLAN.md) |
-| Mon 14 Dec | Weekly traffic review 3 | C | Planned |
+| Mon 14 Dec | Two-week traffic review | C | ✅ Done (see TRAFFIC-PLAN.md): 23 followers, 318 non-follower reach; Reels at 10:00 win, carousels 0 saves |
+| Mon 14 Dec | Send KDP pre-order count + link taps (Insights → Profile activity) | B | To do |
+| 15–28 Dec | One Reel a day at 10:00 (plan in TRAFFIC-PLAN.md); Story + link sticker for each; ask 5 friends to send each post | B + C | Planned |
+| Wed 23 Dec | Final Reels vs carousels decision | C | Planned |
+| Mon 28 Dec | Next traffic review | C | Planned |
 | Mon 7 Dec, 19:00 | "Don't wait for January" carousel (Metricool auto) | auto | ✅ Scheduled |
 | Mon 7 Dec, ~19:30 | "Don't wait for January" 10 s Reel as a Story + Amazon link sticker (reminder 18:00) | B | To do |
 | Daily 8-14 Dec | One post a day: real-footage Reels + one tool carousel; Story with link sticker | B + C | Planned |
