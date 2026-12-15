@@ -1,0 +1,18 @@
+# Book-line text Reels (15 Dec 2026)
+Format copied from @i.m_an_overthinker (~41k views per reel, see instagram-videos/research/SWIPE-2026-12-15-text-reels.md):
+one line in quotes, 10 s, faceless, no voice. Lines are verbatim from the ARC manuscript (Google Doc 1ot_dc2jOw92fMHAWh0v2HVqI7jYAynf3RSNgLhRaZw8).
+Silent on purpose: add a trending sound in the Instagram app.
+Build: node render.js <framesdir> "<line>" "<gold words>" "Chapter N" then ffmpeg -framerate 30.
+
+| # | Line (verbatim) | Chapter |
+|---|---|---|
+| 1 | It’s full of potential because reality hasn’t touched it. | 3 |
+| 2 | This book is for the person who is always almost ready. | Introduction |
+| 3 | But effort and progress aren’t the same thing. | 2 |
+| 4 | Forty minutes later the list is prettier and nothing has changed. | 4 |
+| 5 | The action is technically simple and emotionally heavy. | 5 |
+| 6 | Consistency is the ability to come back. | 6 |
+| 7 | You’re not trying to become someone who never changes direction. You’re trying to become someone who knows why. | 7 |
+Spare: A missed day is information, not failure. (Ch 8)
+
+Sample 1 checks: 10.0 s, 1080x1920, content y 488-1420, x max 819 (safe zone pass), brand colours only. qa_check.py stops on silent audio (expected).
