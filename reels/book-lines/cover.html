@@ -3,8 +3,8 @@
 #t{position:absolute;left:90px;width:760px;top:520px;font-family:Montserrat,sans-serif;font-weight:800;font-size:118px;line-height:1.05;color:#F4EDDC;text-transform:uppercase;letter-spacing:-1px}
 #t em{font-style:normal;color:#FDC202}
 #bar{position:absolute;left:90px;width:200px;height:10px;background:#FDC202;border-radius:5px}
-#s{position:absolute;left:90px;font-family:'Source Serif 4',serif;font-style:italic;font-size:44px;color:#F4EDDC;opacity:.9;width:520px}
+#s{position:absolute;left:90px;font-family:Montserrat,sans-serif;font-weight:600;font-size:38px;color:#FDC202;width:520px;line-height:1.3}
 #c{position:absolute;left:640px;width:200px;transform:rotate(-4deg);box-shadow:0 20px 50px rgba(0,0,0,.5)}</style></head><body>
 <div id="t"></div><div id="bar"></div><div id="s"></div><img id="c" src="cover.png">
-<script>const P=new URLSearchParams(location.search);document.getElementById('t').innerHTML=P.get('t');if(P.get('fs'))document.getElementById('t').style.fontSize=P.get('fs')+'px';document.getElementById('s').textContent=P.get('s');
+<script>const P=new URLSearchParams(location.search);document.getElementById('t').innerHTML=P.get('t');if(P.get('fs'))document.getElementById('t').style.fontSize=P.get('fs')+'px';document.getElementById('s').innerHTML=P.get('s').replace(' · ','<br>');
 const b=document.getElementById('t').getBoundingClientRect().bottom;document.getElementById('bar').style.top=(b+40)+'px';document.getElementById('s').style.top=(b+90)+'px';document.getElementById('c').style.top=(b+70)+'px';</script></body></html>
