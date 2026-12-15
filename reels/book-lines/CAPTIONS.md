@@ -63,7 +63,7 @@ Kindle £3.99 · paperback out 23 January · link in bio
 #consistency #motivation #booktok
 
 ## 7 · Tue 22 Dec · "Quitting isn't always failure."
-Changing course can feel like wasting everything you've put in. But past costs can teach you lessons, but they can't justify future ones.
+You researched for months, you told people your plans. Changing course can feel like wasting all of it. But past costs can teach you lessons, they can't justify future ones.
 
 Continue, adjust, pause or stop. Each one can be the wise choice. You're not trying to become someone who never changes direction. You're trying to become someone who knows why.
 
