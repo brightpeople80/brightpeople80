@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<style>html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(800px 700px at 300px 600px,rgba(253,194,2,.18),transparent 70%),#0A223C}
+#t{position:absolute;left:90px;width:760px;top:520px;font-family:Montserrat,sans-serif;font-weight:800;font-size:118px;line-height:1.05;color:#F4EDDC;text-transform:uppercase;letter-spacing:-1px}
+#t em{font-style:normal;color:#FDC202}
+#bar{position:absolute;left:90px;width:200px;height:10px;background:#FDC202;border-radius:5px}
+#s{position:absolute;left:90px;font-family:'Source Serif 4',serif;font-style:italic;font-size:44px;color:#F4EDDC;opacity:.9;width:520px}
+#c{position:absolute;left:640px;width:200px;transform:rotate(-4deg);box-shadow:0 20px 50px rgba(0,0,0,.5)}</style></head><body>
+<div id="t"></div><div id="bar"></div><div id="s"></div><img id="c" src="cover.png">
+<script>const P=new URLSearchParams(location.search);document.getElementById('t').innerHTML=P.get('t');if(P.get('fs'))document.getElementById('t').style.fontSize=P.get('fs')+'px';document.getElementById('s').textContent=P.get('s');
+const b=document.getElementById('t').getBoundingClientRect().bottom;document.getElementById('bar').style.top=(b+40)+'px';document.getElementById('s').style.top=(b+90)+'px';document.getElementById('c').style.top=(b+70)+'px';</script></body></html>
