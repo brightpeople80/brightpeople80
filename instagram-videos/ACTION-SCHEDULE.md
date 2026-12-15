@@ -37,7 +37,7 @@ All times UK. **Who:** C = Claude (strategist), B = Belinda (author).
 | **Sat 26 Dec** | HeyGen credits reset → **rebuild E14's middle scenes (4.9–45 s) as cinematic 3D**, keeping its script, voice and intro; re-run QA | C | ⏸ On hold until then |
 | Open (when B is ready) | Faceless real Reel: B's voice note of the seminar story + 6 phone clips (hands, notebooks, folders, ARC). No on-camera, no AI avatar (decided 29 Nov). | B → C edits | ⏸ Parked by author |
 | **Tue 15 Dec** | Go through the ARC (advance copy) feedback | B | To do |
-| **Tue 15 Dec** | Make next week's **7 text Reels**: no avatar, no credits, one book line each. Send them to B to approve in one go | C | Planned (B agreed 14 Dec) |
+| **Tue 15 Dec** | Make next week's **7 text Reels**: no avatar, no credits, one book line each. Send them to B to approve in one go | C | ✅ Done 15 Dec: 7 Reels + covers + captions (reels/book-lines). Reel 1 posted by B 15 Dec from phone (sound: trending audio, AI label off). Reels 2-7 one a day 16-21 Dec at 10:00 |
 | 15–20 Dec | Run through the manuscript and make changes from the feedback | B | To do |
 | After edits | Upload the new files to KDP (paperback + Kindle). Order **proof copies** of the paperback (KDP Bookshelf → paperback → Request printed proof) and check them | B | To do |
 | **By Thu 31 Dec** | Paperback on **pre-order** (£9.99, out 23 Jan). Tell C so captions can say "pre-order the paperback" | B | To do |
