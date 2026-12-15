@@ -15,4 +15,4 @@ Build: node render.js <framesdir> "<line>" "<gold words>" "Chapter N" then ffmpe
 | 7 | You’re not trying to become someone who never changes direction. You’re trying to become someone who knows why. | 7 |
 Spare: A missed day is information, not failure. (Ch 8)
 
-Sample 1 checks: 10.0 s, 1080x1920, content y 488-1420, x max 819 (safe zone pass), brand colours only. qa_check.py stops on silent audio (expected).
+All 7 checked 15 Dec: 10.0 s, 1080x1920; content y 418-1347, x max 841 (safe zone pass); cover sits beside the title. qa_check.py stops on silent audio (expected).

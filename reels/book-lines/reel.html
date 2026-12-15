@@ -10,9 +10,9 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A223C
 #line span{opacity:0;display:inline-block;transform:translateY(18px)}
 #line span.g{color:#FDC202;font-style:italic}
 #bar{height:6px;background:#FDC202;width:0;margin-top:46px;border-radius:3px}
-#att{font-family:Montserrat,sans-serif;font-weight:700;font-size:30px;letter-spacing:4px;color:#F4EDDC;opacity:0;margin-top:26px}
+#att{font-family:Montserrat,sans-serif;font-weight:700;font-size:26px;letter-spacing:3px;color:#F4EDDC;opacity:0;margin-top:26px}
 #att small{display:block;font-weight:400;letter-spacing:1px;font-size:28px;color:#FDC202;margin-top:10px}
-#cover{position:absolute;left:640px;top:1160px;width:170px;box-shadow:0 20px 50px rgba(0,0,0,.5);opacity:0;transform-origin:center}
+#cover{position:absolute;left:660px;top:1160px;width:150px;box-shadow:0 20px 50px rgba(0,0,0,.5);opacity:0;transform-origin:center}
 </style></head><body>
 <div id="bg"></div><div id="grain"></div>
 <div id="wrap"><div id="q">“</div><div id="line"></div><div id="bar"></div>
@@ -26,6 +26,8 @@ const el=document.getElementById('line');
 const words=LINE.split(' ');
 words.forEach((w,i)=>{const s=document.createElement('span');s.textContent=w;if(GOLD.some(g=>g&&g.split(' ').includes(w.replace(/[.,”“]/g,''))))s.className='g';el.appendChild(s);el.appendChild(document.createTextNode(' '))});
 const spans=[...el.querySelectorAll('span')];
+if(words.length>14){el.style.fontSize='70px';document.getElementById('wrap').style.top='400px';}
+function placeCover(){const r=document.getElementById('bar').getBoundingClientRect();document.getElementById('cover').style.top=(r.top-10)+'px';}
 const DUR=+(P.get('dur')||10);
 const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
 window.render=function(t){
@@ -39,6 +41,7 @@ window.render=function(t){
  const a=ease((t-(DUR-3.2))/0.6);document.getElementById('att').style.opacity=a;
  const c=document.getElementById('cover');c.style.opacity=a;c.style.transform=`translateY(${40*(1-a)}px) rotate(${-4+2*Math.sin(t)}deg)`;
  document.getElementById('wrap').style.transform=`scale(${1+0.035*t/DUR})`;
+ placeCover();
 };
-render(0);
+render(0);placeCover();
 </script></body></html>
