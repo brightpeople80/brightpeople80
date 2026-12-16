@@ -1,0 +1,83 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A223C;font-family:Montserrat,sans-serif;color:#F4EDDC}
+div,img,canvas{position:absolute;box-sizing:border-box}
+#glow{inset:0;background:radial-gradient(900px 800px at var(--gx,40%) 45%,rgba(253,194,2,.16),transparent 70%)}
+canvas{left:0;top:0}
+.cap{left:90px;width:740px;font-weight:800;line-height:1.08;text-transform:uppercase;opacity:0;text-shadow:0 4px 24px rgba(10,34,60,.9)}
+.cap em{font-style:normal;color:#FDC202}
+#pad{left:130px;top:640px;width:680px;height:640px;background:#F4EDDC;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.55);color:#0A223C;padding:44px 50px;opacity:0;background-image:repeating-linear-gradient(#F4EDDC 0 98px,#c9d6e3 98px 100px);background-position:0 90px}
+#pad .t{position:static;font-weight:800;font-size:28px;letter-spacing:4px;color:#B8902A;height:96px}
+.it{position:static;height:100px;font-family:'Source Serif 4',serif;font-style:italic;font-size:48px;line-height:100px;opacity:0;white-space:nowrap;position:relative}
+.it .u{position:absolute;right:-30px;top:34px;font-family:Montserrat;font-style:normal;font-weight:800;font-size:22px;letter-spacing:2px;color:#fff;background:#B8902A;padding:4px 10px;border-radius:4px;vertical-align:middle;opacity:0}
+.it .s{position:absolute;left:0;top:52px;height:5px;background:#B8902A;width:0}
+.it .k{display:inline-block;margin-left:14px;color:#B8902A;font-style:normal;font-weight:800;opacity:0}
+#bud{left:130px;top:640px;width:680px;font-weight:700;font-size:40px;text-align:center;opacity:0}
+#bud b{color:#FDC202;font-size:64px;display:block;margin-top:6px}
+.gift{top:860px;width:320px;height:380px;background:#F4EDDC;border-radius:12px;color:#0A223C;text-align:center;padding:30px 20px;box-shadow:0 24px 60px rgba(0,0,0,.5);opacity:0}
+.gift .ic{position:static;font-size:120px;line-height:150px}
+.gift .n{position:static;font-family:'Source Serif 4',serif;font-style:italic;font-size:44px}
+.gift .p{position:static;font-weight:800;font-size:40px;color:#B8902A;margin-top:8px}
+#ok{left:560px;top:1180px;font-size:120px;color:#FDC202;font-weight:800;opacity:0}
+#cov{left:280px;top:420px;width:380px;box-shadow:0 40px 90px rgba(0,0,0,.6);opacity:0}
+.end{left:0;width:940px;text-align:center;opacity:0}
+#save{left:90px;top:900px;width:740px;text-align:center;font-size:170px;color:#FDC202;opacity:0}
+</style></head><body>
+<div id="nv" style="inset:0;background:#0A223C;opacity:1"></div><div id="sh" style="inset:0;background:rgba(10,34,60,.6);opacity:0"></div><div id="glow"></div><canvas id="snow" width="1080" height="1920"></canvas>
+<div class="cap" id="a1" style="top:440px;font-size:76px">Your biggest problem this Christmas isn't overthinking.</div>
+<div class="cap" id="a2" style="top:900px;font-size:76px"><em>It's refusing to choose what matters most.</em></div>
+<div class="cap" id="b1" style="top:330px;font-size:72px">Everything feels <em>urgent.</em></div>
+<div class="cap" id="b2" style="top:418px;font-size:72px">Where do you start?</div>
+<div class="cap" id="c1" style="top:330px;font-size:72px"><em>Take one task.</em></div>
+<div id="pad"><div class="t">CHRISTMAS LIST</div>
+<div class="it" id="l0">Buy Mum's present<span class="k">✓</span><span class="u">URGENT</span><div class="s"></div></div>
+<div class="it" id="l1">Send Christmas cards<span class="u">URGENT</span></div>
+<div class="it" id="l2">Finish food shopping<span class="u">URGENT</span></div>
+<div class="it" id="l3">Work deadlines<span class="u">URGENT</span></div></div>
+<div class="cap" id="d0" style="top:330px;font-size:64px">Mum's present</div>
+<div id="bud">BUDGET<b>£30</b></div>
+<div class="gift" id="g1" style="left:130px"><div class="ic">🧣</div><div class="n">Cashmere scarf</div><div class="p">£28</div></div>
+<div class="gift" id="g2" style="left:490px"><div class="ic">🕯️</div><div class="n">Candle set</div><div class="p">£25</div></div>
+<div id="ok">✓</div>
+<div class="cap" id="e1" style="top:330px;font-size:72px"><em>1 decision made.</em></div>
+<div class="cap" id="e2" style="top:418px;font-size:56px;font-weight:700">Not another hour overthinking.</div>
+<div class="cap" id="f1" style="top:600px;font-size:96px">One meaningful task <em>at a time.</em></div>
+<div class="cap" id="h1" style="top:520px;font-size:72px">Save this for when your Christmas list feels <em>overwhelming.</em></div>
+<div id="save"><div style="position:static;margin:0 auto;width:120px;height:160px;background:#FDC202;clip-path:polygon(0 0,100% 0,100% 100%,50% 75%,0 100%)"></div></div>
+<img id="cov" src="cover.png">
+<div class="end" id="z1" style="top:1060px;font-weight:800;font-size:40px;letter-spacing:2px">THE LIFE YOU KEEP PLANNING</div>
+<div class="end" id="z2" style="top:1124px;font-size:34px;color:#FDC202;font-weight:600">By Belinda Bright N.</div>
+<div class="end" id="z3" style="top:1190px;font-size:34px;line-height:1.5">Available 23 January 2027<br>Pre-order on Amazon</div>
+<script>
+const $=id=>document.getElementById(id);const E=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+const win=(t,a,b,f=.3)=>Math.min(E((t-a)/f),1-E((t-b)/f));
+function show(id,t,a,b,dy=24){const k=win(t,a,b);const el=$(id);el.style.opacity=k;el.style.transform=`translateY(${dy*(1-E((t-a)/.35))}px)`;}
+const O=.2,cx=$('snow').getContext('2d');
+const F=[...Array(70)].map((_,i)=>({x:(i*397)%1080,y:(i*733)%1920,s:1.5+(i%5)*.9,v:30+(i%7)*12,g:i%6==0}));
+const CL=new URLSearchParams(location.search).get('clear');if(CL){document.body.style.background='transparent';document.documentElement.style.background='transparent';}
+window.render=function(t){const v=t-O;
+ if(CL){$('nv').style.opacity=E((t-7.1)/.4);$('sh').style.opacity=E(t/.6);}
+ $('glow').style.setProperty('--gx',(40+8*Math.sin(t*.3))+'%');
+ cx.clearRect(0,0,1080,1920);F.forEach(f=>{const y=(f.y+f.v*t)%1920,x=f.x+18*Math.sin(t*.6+f.y);cx.beginPath();cx.arc(x,y,f.s,0,7);cx.fillStyle=f.g?'rgba(253,194,2,.7)':'rgba(244,237,220,.45)';cx.fill();});
+ show('a1',t,0,O+7.3);show('a2',t,O+4.32,O+7.3);
+ // list scene 7.4–20.4, back again 24.6–30.4
+ const padOn=Math.max(win(t,O+7.3,O+20.3),win(t,O+24.5,O+30.3));$('pad').style.opacity=padOn;
+ ['l0','l1','l2','l3'].forEach((id,i)=>{const st=[7.76,9.0,10.44,11.68][i];const el=$(id);let o=E((v-st)/.3);
+  if(i>0) o*=1-.75*E((v-17.2)/.4);el.style.opacity=o;
+  el.querySelector('.u').style.opacity=win(t,O+13.44+i*.12,O+17.1,.15);
+  el.style.transform=(v>13.44&&v<17)?`translateX(${3*Math.sin(t*40+i)}px)`:'none';});
+ $('l0').style.color=v>17.3?'#B8902A':'#0A223C';$('l0').style.fontWeight=v>17.3?'700':'400';
+ $('l0').querySelector('.s').style.width=(340*E((v-24.64)/.4))+'px';$('l0').querySelector('.k').style.opacity=E((v-25.1)/.25);
+ show('b1',t,O+13.44,O+16.95);show('b2',t,O+15.36,O+16.95);show('c1',t,O+17.12,O+20.3);
+ // demo 20.4–24.5
+ show('d0',t,O+20.35,O+24.5);show('bud',t,O+20.4,O+21.6);
+ const gi=E((v-21.68)/.35);['g1','g2'].forEach((id,i)=>{const el=$(id);const pick=E((v-23.6)/.3);let o=gi*win(t,O+21.6,O+24.5);if(i==1)o*=1-.75*pick;el.style.opacity=o;
+  el.style.transform=`translateY(${40*(1-gi)}px) scale(${i==0?1+.06*pick:1-.04*pick})`;el.style.boxShadow=i==0&&pick>0?`0 0 0 ${8*pick}px #FDC202,0 24px 60px rgba(0,0,0,.5)`:'0 24px 60px rgba(0,0,0,.5)';});
+ $('ok').style.opacity=win(t,O+23.7,O+24.5,.15);$('ok').style.left='300px';$('ok').style.top='1150px';
+ show('e1',t,O+26.16,O+30.3);show('e2',t,O+27.76,O+30.3);
+ show('f1',t,O+30.48,O+34.9);
+ show('h1',t,O+34.96,O+38.2);$('save').style.opacity=win(t,O+35.3,O+38.2);$('save').style.top=(1180)+'px';
+ const ce=E((v-38.2)/.5);$('cov').style.opacity=ce;$('cov').style.transform=`translateY(${50*(1-ce)}px) scale(${1+.03*Math.max(0,v-38.2)/4})`;
+ show('z1',t,O+38.6,99);show('z2',t,O+38.9,99);show('z3',t,O+39.2,99);
+};render(0);
+</script></body></html>
