@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A223C;font-family:Montserrat,sans-serif;color:#F4EDDC}
+div,img{position:absolute;box-sizing:border-box}
+.glow{inset:0;background:radial-gradient(800px 700px at 40% 50%,rgba(253,194,2,.14),transparent 70%)}
+.cap{left:90px;width:740px;top:280px;font-weight:800;font-size:80px;line-height:1.08;text-transform:uppercase}
+.cap em{font-style:normal;color:#FDC202}
+.sub{left:90px;width:740px;font-weight:600;font-size:44px;line-height:1.3}.sub b{color:#FDC202}
+.door{left:520px;top:820px;width:230px;height:400px;border:10px solid #FDC202;border-bottom:none;border-radius:115px 115px 0 0;box-shadow:0 0 60px rgba(253,194,2,.35)}
+.door .l{position:absolute;bottom:-60px;left:0;width:210px;text-align:center;font-weight:800;color:#FDC202;font-size:34px;letter-spacing:2px}
+.floor{left:60px;top:1220px;width:800px;height:6px;background:#B8902A;opacity:.6}
+.block{left:80px;top:760px;width:430px;height:460px;background:#F4EDDC;border-radius:14px;color:#0A223C;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:58px;line-height:1.1;box-shadow:0 30px 70px rgba(0,0,0,.55);padding:20px}
+.card{width:300px;height:170px;background:#F4EDDC;border-radius:10px;color:#0A223C;padding:18px 22px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.card .h{position:static;font-weight:700;font-size:18px;letter-spacing:2px;color:#B8902A}
+.card .w{position:static;font-family:'Source Serif 4',serif;font-style:italic;font-size:38px;line-height:1.15;margin-top:8px}
+.q{left:90px;width:740px;top:600px;font-family:'Source Serif 4',serif;font-style:italic;font-size:56px;line-height:1.25}
+#cov{left:280px;top:560px;width:380px;box-shadow:0 40px 90px rgba(0,0,0,.6)}
+.end{left:0;width:940px;text-align:center}
+.tag{left:24px;top:24px;font-size:30px;font-weight:800;background:#FDC202;color:#0A223C;padding:8px 18px;border-radius:6px}
+</style></head><body><div id="s"></div>
+<script>
+const n=+new URLSearchParams(location.search).get('n');
+const door=`<div class="floor"></div><div class="door"><div class="l">5 MIN</div></div>`;
+const T=['','1 · 0–4s RECOGNITION','2 · 4–9s REVELATION','3 · 9–17s INTERVENTION','4 · 17–23s DEMONSTRATION','5 · 23–29s ATTRIBUTION'];
+const H={
+1:`<div class="glow"></div><div class="cap">Still not started?<br><em>You've made it too big.</em></div>${door}<div class="block" style="transform:rotate(-2deg)">START MY BUSINESS</div>`,
+2:`<div class="glow"></div><div class="cap" style="font-size:66px">It won't fit into the day <em>you've actually got.</em></div>${door}<div class="block" style="left:300px;transform:rotate(4deg)">START MY BUSINESS</div><div class="sub" style="top:1300px">So you put it <b>off.</b> Again.</div>`,
+3:`<div class="glow"></div><div class="cap" style="font-size:62px">The five-minute <em>doorway test</em></div><div class="q">“If I only had five minutes, what could I do that would make the next session <span style="color:#FDC202">easier?</span>”</div>${[['Open the document',120,1000,-6],['Write a heading',460,1040,5],['Find one email address',150,1240,4],['Compare two prices',480,1270,-4]].map(([w,x,y,r])=>`<div class="card" style="left:${x}px;top:${y}px;transform:rotate(${r}deg)"><div class="h">5 MIN</div><div class="w">${w}</div></div>`).join('')}`,
+4:`<div class="glow"></div><div class="cap" style="font-size:72px">Not “start my business.”</div>${door}<div class="card" style="left:485px;top:1000px"><div class="h">NEXT ACTION · 5 MIN</div><div class="w">Find one email address</div></div><div style="left:800px;top:1000px;font-size:120px;color:#FDC202;font-weight:800">✓</div>`,
+5:`<div class="glow"></div><div style="left:90px;width:780px;top:280px;font-family:'Source Serif 4',serif;font-size:54px;line-height:1.2">An action isn't too small just because it's <i style="color:#FDC202">unimpressive.</i></div><img id="cov" src="cover.png"><div class="end" style="top:1200px;font-weight:800;font-size:40px;letter-spacing:2px">THE LIFE YOU KEEP PLANNING</div><div class="end" style="top:1268px;font-size:34px;color:#FDC202;font-weight:600">By Belinda Bright N.</div><div class="end" style="top:1330px;font-size:32px;line-height:1.45">Available 23 January 2027<br>Pre-order on Amazon</div>`};
+document.getElementById('s').innerHTML=H[n]+`<div class="tag">${T[n]}</div>`;
+</script></body></html>
