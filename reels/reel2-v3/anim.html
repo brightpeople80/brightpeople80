@@ -1,0 +1,71 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:transparent;font-family:Montserrat,sans-serif;color:#F4EDDC}
+div,img{position:absolute;box-sizing:border-box}
+#navy{inset:0;background:#0A223C;opacity:0}
+#glow{inset:0;background:radial-gradient(800px 700px at 40% 45%,rgba(253,194,2,.14),transparent 70%);opacity:0}
+#shade{inset:0;background:linear-gradient(180deg,rgba(10,34,60,.85) 10%,rgba(10,34,60,.5) 42%,transparent 62%)}
+#dk{inset:0;background:rgba(10,34,60,.74);opacity:0}
+.cap{left:90px;width:740px;font-weight:800;line-height:1.08;text-transform:uppercase;text-shadow:0 4px 30px rgba(10,34,60,.95);opacity:0}
+.cap em,.g{font-style:normal;color:#FDC202}
+.sub{left:90px;width:740px;font-weight:600;font-size:52px;line-height:1.3;text-shadow:0 2px 16px rgba(10,34,60,.95);opacity:0}
+.pile{width:560px;height:340px;background:#e6dcc6;border-radius:8px;box-shadow:0 20px 40px rgba(0,0,0,.4);opacity:0}
+#card{left:150px;top:760px;width:640px;height:400px;background:#F4EDDC;border-radius:10px;box-shadow:0 30px 70px rgba(0,0,0,.55);color:#0A223C;padding:40px 46px;background-image:repeating-linear-gradient(#F4EDDC 0 62px,#c9d6e3 62px 64px);background-position:0 60px;opacity:0}
+#card .h{position:static;font-size:24px;font-weight:700;letter-spacing:3px;color:#B8902A;margin-bottom:22px}
+#card .w{position:static;font-family:'Source Serif 4',serif;font-style:italic;font-size:50px;line-height:62px;white-space:pre-wrap}
+#timer{left:640px;top:1110px;width:190px;height:190px;border-radius:50%;background:#0A223C;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:52px;color:#FDC202;box-shadow:0 20px 40px rgba(0,0,0,.5);opacity:0}
+#tick{left:170px;top:1070px;font-size:150px;color:#B8902A;font-weight:800;opacity:0}
+#done{left:330px;top:1145px;font-family:'Source Serif 4',serif;font-style:italic;font-size:46px;color:#B8902A;opacity:0}
+#quote{left:90px;width:900px;top:300px;font-family:'Source Serif 4',serif;font-size:60px;line-height:1.2;opacity:0}
+#quote i{color:#FDC202}
+#cov{left:280px;top:540px;width:380px;box-shadow:0 40px 90px rgba(0,0,0,.6);opacity:0}
+.end{left:0;width:940px;text-align:center;opacity:0}
+</style></head><body>
+<div id="navy"></div><div id="glow"></div><div id="shade"></div><div id="dk"></div>
+<div class="cap" id="h1" style="top:300px;font-size:84px">Your 10th plan won't work either.</div>
+<div class="cap" id="h2" style="top:640px;font-size:84px"><em>Here's what will.</em></div>
+<div class="cap" id="r1" style="top:560px;font-size:84px">Planning <em>feels</em> like progress.</div>
+<div class="sub" id="r2" style="top:900px">Often, it's just a <span class="g">feeling of control</span>.</div>
+<div class="pile" id="p1" style="left:420px;top:600px"></div><div class="pile" id="p2" style="left:120px;top:640px"></div><div class="pile" id="p3" style="left:260px;top:560px"></div>
+<div id="card"><div class="h" id="ch">TODAY'S NEXT ACTION</div><div class="w" id="cw"></div></div>
+<div class="cap" id="i1" style="top:300px;font-size:72px">1 action. 1 card.</div>
+<div class="cap" id="i2" style="top:388px;font-size:72px">Decide <em>when.</em></div>
+<div class="cap" id="i3" style="top:476px;font-size:72px"><em>Put the rest away.</em></div>
+<div id="tick">✓</div><div id="done">done</div><div id="timer"><svg width="190" height="190" style="position:absolute;left:0;top:0"><circle cx="95" cy="95" r="85" fill="none" stroke="rgba(253,194,2,.25)" stroke-width="10"/><circle id="arc" cx="95" cy="95" r="85" fill="none" stroke="#FDC202" stroke-width="10" stroke-dasharray="534" stroke-dashoffset="0" transform="rotate(-90 95 95)"/></svg><span id="tt" style="position:relative">5:00</span></div>
+<div id="quote">Stop at five?<br><i>You've still kept your word.</i></div>
+<img id="cov" src="cover.png">
+<div class="end" id="e1" style="top:1180px;font-weight:800;font-size:40px;letter-spacing:2px">THE LIFE YOU KEEP PLANNING</div>
+<div class="end" id="e2" style="top:1248px;font-size:34px;color:#FDC202;font-weight:600">Belinda Bright N.</div>
+<div class="end" id="e3" style="top:1310px;font-size:32px;line-height:1.45">Available 23 January 2027<br>Kindle pre-order on Amazon · link in bio</div>
+<script>
+const $=id=>document.getElementById(id);
+const E=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+const win=(t,a,b,f=.3)=>Math.min(E((t-a)/f),1-E((t-b)/f));
+function show(id,t,a,b,dy=24){const k=win(t,a,b);const el=$(id);el.style.opacity=k;el.style.transform=`translateY(${dy*(1-E((t-a)/.35))}px)`;}
+const O=0.2,W="I'll write for five minutes.";
+window.render=function(t){
+ const v=t-O;
+ $('shade').style.opacity=1-E((t-3.8)/.3);
+ $('dk').style.opacity=win(t,3.9,8.8);
+ $('navy').style.opacity=E((t-8.6)/.4);$('glow').style.opacity=E((t-8.8)/.6);
+ show('h1',t,0,3.9);show('h2',t,O+2.24,3.9);
+ show('r1',t,O+3.88,8.6);show('r2',t,O+5.92,8.6);
+ // piles: in at 8.8, slide away at 'put the other plans away'
+ const out=E((v-12.9)/.6);
+ [['p1',9,1],['p2',-12,-1],['p3',4,1]].forEach(([id,r,d],i)=>{const el=$(id);el.style.opacity=.4*E((t-8.9-i*.12)/.4)*(1-out);el.style.transform=`translateX(${d*900*out}px) rotate(${r+d*20*out}deg)`;});
+ const c=$('card');c.style.opacity=E((v-9.6)/.35);c.style.transform=`translateY(${40*(1-E((v-9.6)/.4))}px) rotate(-3deg) scale(${1+.04*E((v-12.9)/.6)})`;
+ const demo=v>=14.4;
+ $('ch').textContent=demo?'WHEN I FINISH BREAKFAST':"TODAY'S NEXT ACTION";
+ const n=demo?Math.round(W.length*Math.max(0,Math.min(1,(v-15.8)/1.5))):0;
+ $('cw').textContent=demo?W.slice(0,n):'Write for five minutes.';
+ show('i1',t,O+9.6,O+14.3);show('i2',t,O+11.4,O+14.3);show('i3',t,O+12.88,O+14.3);
+ const tm=$('timer');tm.style.opacity=win(t,O+16.4,O+18.3);
+ const p=Math.max(0,Math.min(1,(v-16.5)/1.1));$('arc').style.strokeDashoffset=534*p;
+ const secs=Math.round(300*(1-p));$('tt').textContent=Math.floor(secs/60)+':'+String(secs%60).padStart(2,'0');
+ $('tick').style.opacity=win(t,O+17.6,O+18.3,.15);$('tick').style.transform=`scale(${.6+.4*E((v-17.6)/.25)}) rotate(-8deg)`;$('done').style.opacity=win(t,O+17.8,O+18.3);
+ c.style.opacity=Math.min(+c.style.opacity,1-E((v-18.1)/.3));
+ const ce=E((v-18.4)/.5);$('cov').style.opacity=ce;$('cov').style.transform=`translateY(${50*(1-ce)}px) scale(${1+.03*Math.max(0,t-18.6)/8})`;
+ show('e1',t,O+20.0,99);show('e2',t,O+20.4,99);show('e3',t,O+20.8,99);
+ show('quote',t,O+21.6,99);
+};render(0);
+</script></body></html>
