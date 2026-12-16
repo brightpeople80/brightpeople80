@@ -29,6 +29,7 @@ const spans=[...el.querySelectorAll('span')];
 if(words.length>14){el.style.fontSize='70px';document.getElementById('wrap').style.top='400px';}
 function placeCover(){const r=document.getElementById('bar').getBoundingClientRect();document.getElementById('cover').style.top=(r.top-10)+'px';}
 const DUR=+(P.get('dur')||10);
+if(P.get('clear')){document.body.style.background='transparent';document.documentElement.style.background='transparent';document.getElementById('bg').style.display='none';document.getElementById('grain').style.display='none';document.getElementById('line').style.textShadow='0 4px 24px rgba(10,34,60,.9)';}
 const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
 window.render=function(t){
  document.getElementById('bg').style.setProperty('--gx',(300+300*Math.sin(t*.35))+'px');
