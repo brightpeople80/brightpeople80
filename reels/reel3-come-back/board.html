@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A223C;font-family:Montserrat,sans-serif;color:#F4EDDC}
+div,img{position:absolute;box-sizing:border-box}
+.glow{inset:0;background:radial-gradient(800px 700px at 40% 45%,rgba(253,194,2,.14),transparent 70%)}
+.cap{left:90px;width:740px;top:300px;font-weight:800;font-size:80px;line-height:1.08;text-transform:uppercase}
+.cap em{font-style:normal;color:#FDC202}
+.sub{left:90px;width:740px;font-weight:600;font-size:46px;line-height:1.3}.sub b{color:#FDC202}
+.cal{left:130px;top:860px;width:680px;background:#F4EDDC;border-radius:12px;color:#0A223C;padding:30px;box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.cal .m{position:static;font-weight:800;letter-spacing:4px;color:#B8902A;font-size:28px;margin-bottom:18px}
+.g{position:static;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.d{position:relative;height:130px;border:2px solid #d9cfb8;border-radius:8px;font-weight:700;font-size:30px;padding:10px}
+.d .x{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:90px;color:#b3a78f}
+.d .ok{position:absolute;right:10px;bottom:4px;font-size:64px;color:#B8902A}
+.d.now{border:4px solid #FDC202;background:#fff6d6}
+.d .t{position:absolute;left:10px;bottom:10px;font-size:22px;color:#B8902A}
+.plan{left:150px;width:640px;height:220px;background:#F4EDDC;border-radius:10px;color:#0A223C;padding:30px 40px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.plan .h{position:static;font-weight:700;font-size:24px;letter-spacing:3px;color:#B8902A}
+.plan .w{position:static;font-family:'Source Serif 4',serif;font-style:italic;font-size:56px;margin-top:14px}
+.strike{left:40px;top:118px;width:520px;height:7px;background:#c0392b;transform:rotate(-4deg)}
+#cov{left:280px;top:540px;width:380px;box-shadow:0 40px 90px rgba(0,0,0,.6)}
+.end{left:0;width:940px;text-align:center}
+.tag{left:24px;top:24px;font-size:30px;font-weight:800;background:#FDC202;color:#0A223C;padding:8px 18px;border-radius:6px}
+</style></head><body><div id="s"></div>
+<script>
+const n=+new URLSearchParams(location.search).get('n');
+const cal=(mode)=>`<div class="cal"><div class="m">DECEMBER</div><div class="g">${[24,25,26,27].map(d=>`<div class="d ${d==27&&mode>1?'now':''}">${d}${d<27&&mode>0?'<div class="x">✕</div>':''}${d==27&&mode>2?'<div class="ok">✓</div><div class="t">5 min</div>':''}</div>`).join('')}</div></div>`;
+const T=['','1 · 0–4s RECOGNITION','2 · 4–11s REVELATION','3 · 11–17s INTERVENTION','4 · 17–24s DEMONSTRATION','5 · 24–30s ATTRIBUTION'];
+const H={
+1:`<div class="glow"></div><div class="cap">You missed 3 days and you're about to quit.<br><em>Don't.</em></div>${cal(1)}`,
+2:`<div class="glow"></div><div class="cap" style="font-size:68px">Making tomorrow <em>harder</em> is the trap.</div><div class="plan" style="top:800px"><div class="h">CATCH-UP PLAN</div><div class="w">Write for 2 hours</div></div><div class="sub" style="top:1100px">One slip becomes <b>guilt</b>,<br>then <b>avoidance</b>.</div>`,
+3:`<div class="glow"></div><div class="cap" style="font-size:66px">Come back at the next <em>realistic</em> moment.</div><div class="sub" style="top:620px;font-size:54px;font-weight:800">At the <b>smallest useful size.</b></div>${cal(2)}`,
+4:`<div class="glow"></div><div class="cap" style="font-size:68px">Not 2 hours.<br><em>5 minutes.</em></div><div class="plan" style="top:560px;height:200px"><div class="h">CATCH-UP PLAN</div><div class="w">Write for 2 hours</div><div class="strike"></div></div>${cal(3).replace('class="cal"','class="cal" style="top:820px"')}`,
+5:`<div class="glow"></div><div style="left:90px;width:760px;top:300px;font-family:'Source Serif 4',serif;font-size:58px;line-height:1.2">Consistency is the ability<br><i style="color:#FDC202">to come back.</i></div><img id="cov" src="cover.png"><div class="end" style="top:1180px;font-weight:800;font-size:40px;letter-spacing:2px">THE LIFE YOU KEEP PLANNING</div><div class="end" style="top:1248px;font-size:34px;color:#FDC202;font-weight:600">By Belinda Bright N.</div><div class="end" style="top:1310px;font-size:32px;line-height:1.45">Available 23 January 2027<br>Pre-order on Amazon</div>`};
+document.getElementById('s').innerHTML=H[n]+`<div class="tag">${T[n]}</div>`;
+</script></body></html>
