@@ -5,6 +5,9 @@ Benchmark: Reel 2 v3, "The one-card method" (reels/reel2-v3/). Every Reel script
 ## Rule: nothing weak
 Every part must be strong before Belinda sees it: hook, each beat, visuals, cover, caption and end screen. Anything that scores below 8/10 or below 70 on hookscore.py is rebuilt, not shown. No filler lines, no "good enough".
 
+## Rule: trend-first (Belinda, 16 Dec)
+Before every new Reel, research what is trending in the niche (vidIQ outlier search, 5 credits: overthinking / procrastination / starting / self-help books, last 30 days, sorted by outlier multiple). Pick a concept that appears in 2+ outliers, recreate the formula (not the video) in Belinda's faceless format, and ground it in the manuscript. Log findings in research/.
+
 ## The 5 beats (20–27 s, natural pace, about 65 words)
 1. **Recognition** (0–3 s): a hook naming behaviour viewers recognise, plus an open loop. It must score 70+ on hookscore.py. Example: "Your 10th plan won't work either. Here's what will."
 2. **Revelation** (3–8 s): why they're stuck, credible and sourced from the manuscript. Example: "Planning feels like progress. Often, it's just a feeling of control."
