@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A223C;font-family:Montserrat,sans-serif;color:#F4EDDC}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.dk{position:absolute;inset:0;background:rgba(10,34,60,.74)}
+.glow{position:absolute;inset:0;background:radial-gradient(800px 700px at 40% 45%,rgba(253,194,2,.14),transparent 70%)}
+.cap{position:absolute;left:90px;width:740px;top:300px;font-weight:800;font-size:84px;line-height:1.08;text-transform:uppercase;text-shadow:0 4px 30px rgba(10,34,60,.95)}
+.cap em{font-style:normal;color:#FDC202}
+.sub{position:absolute;left:90px;width:740px;top:1250px;font-weight:600;font-size:40px;line-height:1.3;text-shadow:0 2px 16px rgba(10,34,60,.95)}
+.sub b{color:#FDC202}
+.card{position:absolute;left:150px;top:720px;width:640px;height:400px;background:#F4EDDC;border-radius:10px;box-shadow:0 30px 70px rgba(0,0,0,.55);transform:rotate(-3deg);color:#0A223C;padding:40px 46px;box-sizing:border-box;background-image:repeating-linear-gradient(#F4EDDC 0 62px,#c9d6e3 62px 64px);background-position:0 60px}
+.card .h{font-size:24px;font-weight:700;letter-spacing:3px;color:#B8902A;margin-bottom:22px}
+.card .w{font-family:'Source Serif 4',serif;font-style:italic;font-size:50px;line-height:62px}
+.pile{position:absolute;width:560px;height:340px;background:#e6dcc6;border-radius:8px;opacity:.35;box-shadow:0 20px 40px rgba(0,0,0,.4)}
+.timer{position:absolute;left:620px;top:1080px;width:190px;height:190px;border-radius:50%;background:#0A223C;border:10px solid #FDC202;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:52px;color:#FDC202;box-shadow:0 20px 40px rgba(0,0,0,.5)}
+.tick{position:absolute;left:170px;top:1040px;font-size:150px;color:#B8902A;font-weight:800;transform:rotate(-8deg)}
+.done{position:absolute;left:330px;top:1115px;font-family:'Source Serif 4',serif;font-style:italic;font-size:46px;color:#B8902A;transform:rotate(-3deg)}
+#end .cov{position:absolute;left:300px;top:380px;width:480px;box-shadow:0 40px 90px rgba(0,0,0,.6)}
+#end .t{position:absolute;left:90px;width:900px;top:1150px;text-align:center;font-weight:800;font-size:48px;letter-spacing:2px;text-transform:uppercase}
+#end .a{position:absolute;width:1080px;left:0;top:1222px;text-align:center;font-size:34px;color:#FDC202;font-weight:600}
+#end .d{position:absolute;width:1080px;left:0;top:1290px;text-align:center;font-size:32px;line-height:1.45}
+.tag{position:absolute;left:24px;top:24px;font-size:30px;font-weight:800;background:#FDC202;color:#0A223C;padding:8px 18px;border-radius:6px}
+</style></head><body><div id="s"></div>
+<script>
+const n=+new URLSearchParams(location.search).get('n');const S=document.getElementById('s');
+const T=['','1 · 0–3s RECOGNITION','2 · 3–8s REVELATION','3 · 8–14s INTERVENTION','4 · 14–20s DEMONSTRATION','5 · 20–25s ATTRIBUTION'];
+const H={
+1:`<div class="bg" style="background-image:url(clip0.jpg)"></div><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,34,60,.85) 10%,rgba(10,34,60,.55) 40%,transparent 60%)"></div><div class="cap">Your 10th plan won't work either.<br><em>Here's what will.</em></div>`,
+2:`<div class="bg" style="background-image:url(clip1.jpg)"></div><div class="dk"></div><div class="cap" style="top:560px">Planning <em>feels</em> like progress.</div><div class="sub" style="top:900px;font-size:52px">It gives you a <b>feeling of control</b>.<br>Nothing actually changes.</div>`,
+3:`<div class="glow"></div><div class="pile" style="left:420px;top:560px;transform:rotate(9deg)"></div><div class="pile" style="left:120px;top:600px;transform:rotate(-12deg)"></div><div class="card"><div class="h">TODAY'S NEXT ACTION</div><div class="w">Write for five minutes.</div></div><div class="cap" style="top:300px;font-size:72px">1 action.<br>1 card.<br><em>Put the rest away.</em></div>`,
+4:`<div class="glow"></div><div class="card"><div class="h">WHEN I FINISH BREAKFAST</div><div class="w">I'll write for five minutes.</div></div><div class="tick">✓</div><div class="done">done</div><div class="timer">5:00</div><div class="cap" style="top:300px;font-size:72px">Decide <em>when.</em><br>Then just do it.</div>`,
+5:`<div id="end"><div class="glow"></div><img class="cov" src="cover.png"><div class="t">The Life You Keep Planning</div><div class="a">Belinda Bright N.</div><div class="d">Available 23 January 2027<br>Kindle pre-order on Amazon · link in bio</div></div>`};
+S.innerHTML=H[n]+`<div class="tag">${T[n]}</div>`;
+</script></body></html>
