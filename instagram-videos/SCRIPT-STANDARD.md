@@ -2,6 +2,9 @@
 
 Benchmark: Reel 2 v3, "The one-card method" (reels/reel2-v3/). Every Reel script must meet this standard before any credits are spent.
 
+## Rule: nothing weak
+Every part must be strong before Belinda sees it: hook, each beat, visuals, cover, caption and end screen. Anything that scores below 8/10 or below 70 on hookscore.py is rebuilt, not shown. No filler lines, no "good enough".
+
 ## The 5 beats (20–27 s, natural pace, about 65 words)
 1. **Recognition** (0–3 s): a hook naming behaviour viewers recognise, plus an open loop. It must score 70+ on hookscore.py. Example: "Your 10th plan won't work either. Here's what will."
 2. **Revelation** (3–8 s): why they're stuck, credible and sourced from the manuscript. Example: "Planning feels like progress. Often, it's just a feeling of control."
