@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;src:url('assets/fonts/SourceSerif4-normal.woff2') format('woff2')}
+@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;src:url('assets/fonts/SourceSerif4-italic.woff2') format('woff2')}
+:root{--navy:#0A223C;--gold:#FDC202;--cream:#F4EDDC;--deep:#B8902A}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
+#root{position:relative;width:1080px;height:1920px;background:var(--navy);font-family:Montserrat,sans-serif;color:var(--cream);overflow:hidden}
+.abs{position:absolute}
+#glow{inset:0;background:radial-gradient(850px 750px at 42% 52%,rgba(253,194,2,.15),transparent 70%)}
+.cap{left:90px;width:740px;font-weight:800;line-height:1.06;text-transform:uppercase}
+.cap em{font-style:normal;color:var(--gold)}
+.floor{left:60px;top:1300px;width:800px;height:6px;background:var(--deep);opacity:.7}
+.door{left:540px;top:880px;width:230px;height:420px;border:10px solid var(--gold);border-bottom:none;border-radius:115px 115px 0 0;box-shadow:0 0 60px rgba(253,194,2,.35)}
+.doorl{left:540px;top:1320px;width:230px;text-align:center;font-weight:800;color:var(--gold);font-size:34px;letter-spacing:2px}
+#block{left:70px;top:820px;width:440px;height:480px;background:var(--cream);border-radius:14px;color:var(--navy);display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:60px;line-height:1.1;box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.card{width:300px;height:150px;background:var(--cream);border-radius:10px;color:var(--navy);padding:18px 22px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.card b{display:block;font-weight:700;font-size:22px;letter-spacing:2px;color:#7A5A0E}
+.card i{display:block;font-family:'Source Serif 4',serif;font-size:38px;line-height:1.15;margin-top:8px}
+.q{font-family:'Source Serif 4',serif;font-style:italic;font-size:52px;line-height:1.25}
+.end{left:0;width:940px;text-align:center}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="33" data-width="1080" data-height="1920">
+  <div id="glow" class="abs"></div>
+  <audio id="vo" class="clip" src="assets/voice.mp3" data-start="0.2" data-duration="29.12" data-track-index="9"></audio>
+
+  <!-- persistent door: 0–24 -->
+  <div id="doorset" class="clip abs" data-start="0" data-duration="24" data-track-index="1" style="inset:0">
+    <div class="abs floor"></div><div id="door" class="abs door"></div><div class="abs doorl">5 MIN</div>
+  </div>
+
+  <!-- S1 hook -->
+  <div id="s1" class="clip abs" data-start="0" data-duration="4.8" data-track-index="2" style="inset:0">
+    <div id="h1" class="abs cap" style="top:300px;font-size:84px">Still not started?</div>
+    <div id="h2" class="abs cap" style="top:500px;font-size:84px"><em>You've made it too big.</em></div>
+    <div id="h3" class="abs cap" style="top:700px;font-size:44px;font-weight:700">Here's the fix ↓</div>
+  </div>
+  <!-- S2 -->
+  <div id="s2" class="clip abs" data-start="4.8" data-duration="6.1" data-track-index="2" style="inset:0">
+    <div id="r1" class="abs cap" style="top:300px;font-size:68px">It won't fit into the day <em>you've actually got.</em></div>
+    <div id="r2" class="abs" style="left:90px;top:1370px;font-weight:600;font-size:46px">So you put it <span style="color:var(--gold)">off.</span> Again.</div>
+  </div>
+  <!-- block 0–11.2 -->
+  <div id="blockw" class="clip abs" data-start="0" data-duration="11.2" data-track-index="3" style="inset:0"><div id="block" class="abs">START MY BUSINESS</div></div>
+  <!-- S3 -->
+  <div id="s3" class="clip abs" data-start="10.3" data-duration="8.7" data-track-index="2" style="inset:0">
+    <div id="t1" class="abs cap" style="top:280px;font-size:64px">The five-minute <em>doorway test</em></div>
+    <div id="t2" class="abs q" style="left:90px;width:760px;top:470px">“If I only had five minutes, what could I do that would make the next session <span style="color:var(--gold)">easier?</span>”</div>
+  </div>
+  <!-- cards 11–24 -->
+  <div id="cards" class="clip abs" data-start="11" data-duration="13" data-track-index="4" style="inset:0">
+    <div id="c1" class="abs card" style="left:60px;top:880px"><b>5 MIN</b><i>Open the document</i></div>
+    <div id="c2" class="abs card" style="left:200px;top:1040px"><b>5 MIN</b><i>Write a heading</i></div>
+    <div id="c3" class="abs card" style="left:60px;top:1200px"><b>5 MIN</b><i>Find one email address</i></div>
+    <div id="tick" class="abs" style="left:610px;top:730px;font-size:130px;color:var(--gold);font-weight:800">✓</div>
+  </div>
+  <!-- S4 -->
+  <div id="s4" class="clip abs" data-start="19" data-duration="4.9" data-track-index="2" style="inset:0">
+    <div id="n1" class="abs cap" style="top:300px;font-size:72px">Not “start my <span style="text-decoration:line-through;text-decoration-color:var(--gold)">business</span>.”</div>
+    <div id="n2" class="abs cap" style="top:480px;font-size:72px"><em>One email address.</em></div>
+    <div id="n3" class="abs cap" style="top:680px;font-size:72px">Done.</div>
+  </div>
+  <!-- S5 end -->
+  <div id="s5" class="clip abs" data-start="23.9" data-duration="9.1" data-track-index="2" style="inset:0">
+    <div id="e0" class="abs" style="left:90px;width:780px;top:280px;font-family:'Source Serif 4',serif;font-size:56px;line-height:1.2">An action isn't too small just because it's <i style="color:var(--gold)">unimpressive.</i></div>
+    <img id="cov" class="abs" src="assets/cover.png" style="left:280px;top:580px;width:380px;box-shadow:0 40px 90px rgba(0,0,0,.6)">
+    <div id="e1" class="abs end" style="top:1210px;font-weight:800;font-size:40px;letter-spacing:2px">THE LIFE YOU KEEP PLANNING</div>
+    <div id="e2" class="abs end" style="top:1275px;font-size:34px;color:var(--gold);font-weight:600">By Belinda Bright N.</div>
+    <div id="e3" class="abs end" style="top:1335px;font-size:32px;line-height:1.45">Available 23 January 2027<br>Pre-order on Amazon</div>
+  </div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});const O=.2,up={opacity:0,y:30},on={opacity:1,y:0,duration:.35,ease:"power3.out"};
+const at=(s,t)=>tl.fromTo(s,up,{...on},t);
+// S1
+tl.fromTo("#block",{x:-500,rotation:-8},{x:0,rotation:-2,duration:.6,ease:"back.out(1.4)"},0);
+tl.fromTo("#door",{opacity:0,scale:.8},{opacity:1,scale:1,duration:.5},0.1);
+at("#h1",0);at("#h2",O+1.52);at("#h3",O+3.28);
+tl.to("#block",{scale:1.12,duration:.4,ease:"power2.out"},O+2.3);
+// S2 bump
+at("#r1",4.8);
+tl.to("#block",{x:150,scale:1.12,rotation:3,duration:.5,ease:"power2.in"},O+5.9);
+tl.to("#block",{x:120,rotation:-1,duration:.15,yoyo:true,repeat:3},O+6.4);
+tl.to("#block",{x:-40,rotation:-3,duration:.6,ease:"power2.out"},O+8.6);
+at("#r2",O+8.48);
+// S3 shatter
+tl.to("#r1",{opacity:0,duration:.25},10.15);at("#t1",O+10.2);
+tl.to("#block",{scale:.2,opacity:0,rotation:20,duration:.45,ease:"power2.in"},11.0);
+["#c1","#c2","#c3"].forEach((c,i)=>tl.fromTo(c,{opacity:0,x:-120,y:-200,rotation:-30+i*15,scale:.4},{opacity:1,x:0,y:0,rotation:[-6,5,4,-4][i],scale:1,duration:.55,ease:"back.out(1.6)"},11.3+i*.08));
+at("#t2",O+12.48);tl.to(["#c1","#c2","#c3"],{y:"-=14",duration:5.6,ease:"sine.inOut",stagger:.2},13.0);tl.to("#door",{boxShadow:"0 0 100px rgba(253,194,2,.7)",duration:1.4,yoyo:true,repeat:3,ease:"sine.inOut"},13.2);
+// S4: others fade, c3 goes to door
+at("#n1",19.0);
+tl.to(["#c1","#c2"],{opacity:.15,duration:.4},O+20.88);
+at("#n2",O+20.88);
+tl.to("#c3",{x:445,y:-150,rotation:0,scale:1,duration:.8,ease:"power2.inOut"},O+21.2);
+tl.to("#door",{boxShadow:"0 0 120px rgba(253,194,2,.9)",duration:.4},O+22.3);
+tl.fromTo("#tick",{opacity:0,scale:.4},{opacity:1,scale:1,duration:.3,ease:"back.out(2)"},O+23.04);
+at("#n3",O+23.04);
+// S5
+tl.fromTo("#cov",{opacity:0,y:60},{opacity:1,y:0,duration:.6,ease:"power3.out"},24.0);
+tl.to("#cov",{scale:1.04,duration:8.5,ease:"none"},24.6);
+at("#e1",24.4);at("#e2",24.7);at("#e3",25.0);
+at("#e0",O+25.6);
+tl.to({},{duration:.01},32.99);
+window.__timelines["main"]=tl;tl.seek(0);
+</script>
+</body></html>
