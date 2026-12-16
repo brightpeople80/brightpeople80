@@ -22,3 +22,6 @@ B's 5.2 s AI clip (saved-for-later folder overflowing) as the background: clear 
 
 ## 02c (16 Dec): 02b plus Joanna voiceover
 ElevenLabs Joanna (eleven_v4, 53 credits). Voice starts at 1.5 s; each word appears as she says it (`times` param). AI label ON.
+
+## 16 Dec rewrite: problem-first hooks
+Reels 2–7 open with a 1.8 s hook card (HOOK env var in render.js / render-over.js), then the book line. Hooks scored 78–95 on hookscore.py (old covers 28–50). Covers 2–7 and caption first lines rewritten to match.

@@ -13,10 +13,13 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A223C
 #att{font-family:Montserrat,sans-serif;font-weight:700;font-size:26px;letter-spacing:3px;color:#F4EDDC;opacity:0;margin-top:26px}
 #att small{display:block;font-weight:400;letter-spacing:1px;font-size:28px;color:#FDC202;margin-top:10px}
 #cover{position:absolute;left:660px;top:1160px;width:150px;box-shadow:0 20px 50px rgba(0,0,0,.5);opacity:0;transform-origin:center}
+#hook{position:absolute;left:90px;width:760px;top:620px;font-family:Montserrat,sans-serif;font-weight:800;font-size:92px;line-height:1.08;text-transform:uppercase;color:#F4EDDC;opacity:0;text-shadow:0 4px 30px rgba(10,34,60,.95)}
+#hook em{font-style:normal;color:#FDC202}
 </style></head><body>
 <div id="bg"></div><div id="grain"></div>
 <div id="wrap"><div id="q">“</div><div id="line"></div><div id="bar"></div>
 <div id="att">THE LIFE YOU KEEP PLANNING<small id="ch"></small></div></div>
+<div id="hook"></div>
 <img id="cover" src="cover.png">
 <script>
 const P=new URLSearchParams(location.search);
@@ -28,10 +31,12 @@ words.forEach((w,i)=>{const s=document.createElement('span');s.textContent=w;if(
 const spans=[...el.querySelectorAll('span')];
 if(words.length>14){el.style.fontSize='70px';document.getElementById('wrap').style.top='400px';}
 function placeCover(){const r=document.getElementById('bar').getBoundingClientRect();document.getElementById('cover').style.top=(r.top-10)+'px';}
-const DUR=+(P.get('dur')||10);
+const HK=P.get('hook')?1.8:0;if(HK)document.getElementById('hook').innerHTML=P.get('hook');
+const DUR=+(P.get('dur')||10)-HK;
 if(P.get('clear')){document.body.style.background='transparent';document.documentElement.style.background='transparent';document.getElementById('bg').style.display='none';document.getElementById('grain').style.display='none';document.getElementById('line').style.textShadow='0 4px 24px rgba(10,34,60,.9)';}
 const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
 window.render=function(t){
+ if(HK){const h=document.getElementById('hook');h.style.opacity=t<HK-0.3?1:Math.max(0,(HK-t)/0.3);h.style.transform=`scale(${1+0.03*Math.min(t,HK)})`;document.getElementById('wrap').style.visibility=t<HK?'hidden':'visible';document.getElementById('cover').style.visibility=t<HK?'hidden':'visible';t=Math.max(0,t-HK);}
  document.getElementById('bg').style.setProperty('--gx',(300+300*Math.sin(t*.35))+'px');
  document.getElementById('bg').style.setProperty('--gy',(700+250*Math.cos(t*.27))+'px');
  const q=ease(t/0.5);document.getElementById('q').style.opacity=q;document.getElementById('q').style.transform=`scale(${0.6+0.4*q})`;
