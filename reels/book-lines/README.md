@@ -19,3 +19,6 @@ All 7 checked 15 Dec: 10.0 s, 1080x1920; content y 418-1347, x max 841 (safe zon
 
 ## 02b (16 Dec): Reel 2 with B's AI clip
 B's 5.2 s AI clip (saved-for-later folder overflowing) as the background: clear for 1 s, then darkened under the quote; last frame held with slow zoom to 10 s. Clip sound removed. AI label ON.
+
+## 02c (16 Dec): 02b plus Joanna voiceover
+ElevenLabs Joanna (eleven_v4, 53 credits). Voice starts at 1.5 s; each word appears as she says it (`times` param). AI label ON.
