@@ -11,7 +11,7 @@ Manuscript: scratchpad arc.txt (ask Belinda to re-upload if missing).
 | Date | Post | Status |
 |---|---|---|
 | Thu 17 Dec 10:00 | Reel 3 five-minute doorway test (reels/reel3-hf/reel3-too-big.mp4) | ready |
-| Fri 18 Dec 10:00 | Carousel "5 things I wish every overthinker knew before they start" (below) | approved idea, to build |
+| Fri 18 Dec 10:00 | Carousel "5 things I wish every overthinker knew before they start" (carousel-pattern/overthinker) | scheduled on Metricool (post 472729789) |
 | Sat 19 Dec | Check saves/shares on the 16 Dec and 17 Dec Reels (Metricool brand 8410497) | to do |
 | Mon 21 Dec | book-lines #6 missed day | ready (reels/book-lines) |
 | Sun 27 Dec | Missed-days Reel Ch6 (reels/reel3-come-back, change "write" to "open your project") | storyboard only |

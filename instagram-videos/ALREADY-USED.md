@@ -136,3 +136,7 @@ Pain points now heavily used (rest them): too many ideas · overthinking · fear
 - Maya eight paid bookings workshop test: Reel 12 Dec
 - "Imagining the person you could become": Reel 10 Dec
 - Book buying vs reading: Reel 5 Dec · Door quote: Reel 2 Dec · "Find your niche": Reel 1 Dec
+
+## Overthinker carousel (scheduled Fri 18 Dec 2026, carousel-pattern/overthinker)
+- Hook: "5 things I wish every overthinker knew before they start". Tools: if-then for perfectionism (fourth rewrite, check once, send); choosing vs doing (two minutes deciding, short block); "If I switch now, I will give up ____."; "You're allowed to stop after five minutes" / "The point is to start"; Action and Evidence Log ("Sent the first email" / "A reply in my inbox").
+- Visuals: fanned numbered cards, crossed-out drafts, 2-min/do-only-that blocks, fill-in sentence card, 05:00 timer, action/evidence log.
