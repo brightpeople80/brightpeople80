@@ -1,5 +1,7 @@
 # Already used: do not repeat
 
+**RULE (Belinda, 17 Dec): before proposing ANY post (Reel, carousel, story), check this file, the posted list from Metricool (reels + feed posts), and everything planned in `reels/`. If a tool, quote or concept is already posted or planned, don't reuse it.**
+
 Check this list before writing any new video. Add to it after every video is approved.
 Sources: **01** = Museum of Unfinished Dreams (gold standard); **E01–E15** = earlier videos (`earlier-videos/SCRIPTS.md`).
 
@@ -120,3 +122,17 @@ Pain points now heavily used (rest them): too many ideas · overthinking · fear
 ## Book-line text Reels (15 Dec 2026, reels/book-lines)
 - Quote-card format: one manuscript line in quotes, 10 s, problem-first cover. Lines: Ch3 'reality hasn't touched it', Intro 'always almost ready', Ch2 'effort and progress', Ch4 'list is prettier', Ch5 'emotionally heavy', Ch6 'ability to come back', Ch7 'someone who knows why'.
 - Cover hooks used: 'The new idea isn't better. It's just untested.', '"Almost ready" is keeping you stuck.', 'Your planning is the problem.', 'Your to-do list is making it worse.', 'You don't need confidence to start.', 'Motivation won't save you.', 'Quitting isn't always failure.'
+
+## Posted or planned, 28 Nov to 27 Dec (from Metricool and reels/)
+- If-then plan, breakfast example: "When I finish breakfast, I'll write for five minutes" (Reel 2 one-card, made, not posted)
+- One-card method (Ch4): Reel 2 v3
+- Five-minute doorway test, "one email address", "An action isn't too small just because it's unimpressive" (Ch4): Reel 3, 17 Dec
+- Park the rest / "Put the rest on one list. They'll keep.": 1 Dec Reel, 11 Dec FOMO post
+- Ch3 four questions when a new idea appears: Reel 15 Dec
+- Missed day is information, not failure (Ch6/Programme): book-lines #6 (21 Dec), missed-days Reel (27 Dec)
+- Christmas one task: budget, compare two, choose one: Reel 16 Dec
+- Fifteen minutes reserved for yourself: post 10 Dec
+- Finish one thing from 2026 before January: post 7 Dec
+- Maya eight paid bookings workshop test: Reel 12 Dec
+- "Imagining the person you could become": Reel 10 Dec
+- Book buying vs reading: Reel 5 Dec · Door quote: Reel 2 Dec · "Find your niche": Reel 1 Dec
