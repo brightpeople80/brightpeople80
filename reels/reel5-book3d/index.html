@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;src:url('assets/fonts/SourceSerif4-normal.woff2') format('woff2')}
+@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;src:url('assets/fonts/SourceSerif4-italic.woff2') format('woff2')}
+:root{--navy:#0A223C;--gold:#FDC202;--cream:#F4EDDC;--deep:#B8902A}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
+#root{position:relative;width:1080px;height:1920px;background:var(--navy);font-family:Montserrat,sans-serif;color:var(--cream);overflow:hidden}
+.abs{position:absolute}
+#glow{inset:0;background:radial-gradient(900px 800px at 50% 56%,rgba(253,194,2,.18),transparent 70%)}
+.cap{left:90px;width:760px;top:270px;font-weight:800;line-height:1.1;text-transform:uppercase;font-size:56px;z-index:20}
+.cap em{font-style:normal;color:var(--gold)}
+#sc{perspective:1700px;perspective-origin:50% 48%}
+#cam,#book,#openwrap,.flip{transform-style:preserve-3d}
+#book{left:100px;top:720px;width:880px;height:620px}
+.pg{position:absolute;top:0;width:440px;height:620px;overflow:hidden;backface-visibility:hidden}
+.pgL{left:0;background:linear-gradient(90deg,#F7F1E3 0%,#F4EDDC 82%,#cfc3a6 100%);border-radius:10px 0 0 10px}
+.pgR{left:440px;background:linear-gradient(90deg,#cfc3a6 0%,#F4EDDC 18%,#F7F1E3 100%);border-radius:0 10px 10px 0}
+.pgR .in{padding:70px 48px 0 52px}
+.pgL .in{padding:90px 52px 0 48px}
+.lab{font-weight:700;font-size:15px;letter-spacing:4px;color:#7A5A0E;margin-bottom:26px}
+.bar{height:11px;border-radius:6px;background:rgba(10,34,60,.13);margin-bottom:22px}
+.q{font-family:'Source Serif 4',serif;font-size:42px;line-height:1.24;color:var(--navy)}
+.q.big{font-size:60px}
+.hl{background-image:linear-gradient(var(--gold),var(--gold));background-repeat:no-repeat;background-size:0% 92%;background-position:0 70%;padding:0 3px}
+.hl.full{background-size:100% 92%}
+.pn{position:absolute;bottom:26px;font-weight:700;font-size:16px;letter-spacing:3px;color:#7A5A0E}
+.shade{position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.55) 50%,rgba(255,255,255,0) 70%);mix-blend-mode:soft-light;pointer-events:none}
+#stack{left:96px;top:716px;width:888px;height:630px;background:#b6a883;border-radius:12px;box-shadow:0 60px 90px rgba(0,0,0,.6)}
+.face{position:absolute;inset:0;backface-visibility:hidden}
+#floor{left:140px;top:1380px;width:800px;height:120px;background:radial-gradient(ellipse at center,rgba(0,0,0,.55),transparent 70%);filter:blur(10px)}
+.closed{left:340px;top:330px;width:400px}
+.closed img{width:400px;display:block;box-shadow:1px 1px 0 #0d2a4a,2px 2px 0 #0b2644,3px 3px 0 #09223e,4px 4px 0 #071d38,5px 5px 0 #051932,6px 6px 0 #04152c,0 50px 90px rgba(0,0,0,.65)}
+.end{left:0;width:1080px;text-align:center}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="33" data-width="1080" data-height="1920">
+  <div id="glow" class="abs"></div>
+  <audio id="vo" class="clip" src="assets/voice.mp3" data-start="0" data-duration="26.9" data-track-index="9"></audio>
+
+  <div id="sc" class="clip abs" data-start="0" data-duration="33" data-track-index="1" style="inset:0">
+    <div id="floor" class="abs"></div>
+    <div id="cam" class="abs" style="inset:0">
+      <div id="openwrap" class="abs" style="inset:0">
+        <div id="stack" class="abs"></div>
+        <div id="book" class="abs" data-layout-allow-overlap></div>
+      </div>
+      <div id="closedw" class="abs closed"><img id="cov" src="assets/cover.png"></div>
+    </div>
+
+    <div id="cp0" class="abs cap">You're not waiting for January.<br><em>You're waiting to feel ready.</em></div>
+    <div id="cp1" class="abs cap">After Christmas.</div>
+    <div id="cp2" class="abs cap">When things calm down.</div>
+    <div id="cp3" class="abs cap">When I have more time.</div>
+    <div id="cp4" class="abs cap" style="font-size:50px">Waiting to feel ready can become another way of <em>putting things off.</em></div>
+    <div id="cp5" class="abs cap">A habit isn't a <em>21-day countdown.</em></div>
+    <div id="cp6" class="abs cap">Start with something you <em>already do.</em></div>
+    <div id="cp7" class="abs cap" style="font-size:50px">After your morning tea, open your notebook. <em>Complete one task.</em></div>
+    <div id="cp8" class="abs cap">You don't have to feel ready to begin.</div>
+    <div id="cp9" class="abs cap" style="font-size:62px"><em>Start before you feel ready.</em></div>
+
+    <div id="e1" class="abs end" style="top:1130px;font-weight:800;font-size:40px;letter-spacing:2px">THE LIFE YOU KEEP PLANNING</div>
+    <div id="e2" class="abs end" style="top:1195px;font-size:34px;color:var(--gold);font-weight:600">By Belinda Bright N.</div>
+    <div id="e3" class="abs end" style="top:1255px;font-size:32px;line-height:1.5">Available 23 January 2027<br>Pre-order on Amazon | Link in bio</div>
+  </div>
+</div>
+<script>
+const R=[
+ {pre:2,txt:'You’re <span class="hl" id="h1">waiting to feel ready</span> before you begin.',big:0},
+ {pre:2,txt:'You say <span class="hl" id="h2">“I need to be ready”</span> without ever defining ready.',big:0},
+ {pre:1,txt:'You may have heard that it takes <span class="hl" id="h3">21 days</span> to form a habit. The research is messier than that.',big:0,small:1},
+ {pre:0,lab:'THE HABIT MIGHT BE',txt:'<span class="hl" id="h4">“open my project notebook after my morning tea and do one task”</span>',big:0,small:1},
+ {pre:1,txt:'<span class="hl" id="h5">You won’t always feel ready.</span>',big:1}
+];
+const W=[[.8,.6,.9,.5,.7,.85,.4],[.7,.9,.55,.8,.6,.9,.45],[.9,.5,.8,.7,.9,.6,.5],[.6,.85,.7,.9,.5,.8,.6],[.85,.6,.9,.55,.75,.5,.8]];
+const bars=(w,n)=>w.slice(0,n).map(x=>`<div class="bar" style="width:${x*100}%"></div>`).join('');
+function rHTML(i,clone){const r=R[i];let t=r.txt;if(clone)t=t.replace(/ id="h\d"/,'').replace('class="hl"','class="hl full"');
+ return `<div class="in">${r.lab?`<div class="lab">${r.lab}</div>`:`<div class="lab">THE LIFE YOU KEEP PLANNING</div>`}${bars(W[i],r.pre)}<div class="q ${r.big?'big':''}" style="${r.small?'font-size:38px':''}">${t}</div></div><div class="shade"></div>`;}
+function lHTML(i){return `<div class="in">${bars(W[(i+2)%5],7)}</div><div class="pn" style="left:48px">${20+i*14}</div><div class="shade"></div>`;}
+const bk=document.getElementById('book');
+let h='';
+for(let i=0;i<5;i++){h+=`<div id="L${i}" class="pg pgL" style="opacity:${i?0:1}">${lHTML(i)}</div><div id="R${i}" class="pg pgR" style="opacity:${i?0:1}">${rHTML(i,false)}</div>`;}
+for(let i=0;i<4;i++){h+=`<div id="F${i}" class="flip abs" style="left:440px;top:0;width:440px;height:620px;opacity:0"><div class="face pg pgR" style="left:0">${rHTML(i,true)}</div><div class="face pg pgL" style="left:0;transform:rotateY(180deg)">${lHTML(i+1)}</div></div>`;}
+bk.innerHTML=h;
+const tl=gsap.timeline({paused:true});
+const tilt={rotationX:46,rotationZ:-7,transformPerspective:1700,transformOrigin:"50% 50%"};
+// poses
+gsap.set("#book",{rotationX:46,rotationZ:-7,transformOrigin:"50% 50%"});
+gsap.set("#stack",{rotationX:46,rotationZ:-7,transformOrigin:"50% 50%",z:-18});
+gsap.set(".pgL",{rotationY:9,transformOrigin:"100% 50%"});
+gsap.set(".pgR",{rotationY:-9,transformOrigin:"0% 50%"});
+gsap.set(".flip .pgR",{rotationY:0});gsap.set(".flip .pgL",{rotationY:180});
+gsap.set(".flip",{transformOrigin:"0% 50%",rotationY:-9});
+gsap.set("#closedw",{opacity:0});
+gsap.set("#cam",{transformOrigin:"50% 52%"});
+// entrance + float
+tl.fromTo("#openwrap",{opacity:0,y:120,scale:.8},{opacity:1,y:0,scale:1,duration:.9,ease:"power3.out"},0);
+tl.fromTo("#floor",{opacity:0},{opacity:1,duration:1},0);
+tl.to("#openwrap",{y:-18,duration:3,ease:"sine.inOut",yoyo:true,repeat:5},.9);
+// camera drift / push
+tl.fromTo("#cam",{scale:.9,rotationZ:2},{scale:1.1,rotationZ:-1,duration:8.5,ease:"sine.inOut"},0);
+tl.to("#cam",{scale:1.28,x:-20,rotationZ:1.5,duration:8,ease:"sine.inOut"},8.5);
+tl.to("#cam",{scale:1.2,rotationZ:-1.5,duration:5.8,ease:"sine.inOut"},16.5);
+tl.to("#cam",{scale:1.75,x:-150,y:-60,duration:3.6,ease:"power2.inOut"},22.9);
+// light sweep
+tl.fromTo(".shade",{x:-300},{x:300,duration:6,ease:"none"},0);
+// captions
+const cp=(id,a,b)=>{tl.fromTo(id,{opacity:0,y:30},{opacity:1,y:0,duration:.4,ease:"power3.out"},a);tl.to(id,{opacity:0,duration:.25},b-.25);};
+tl.set("#cp0",{opacity:1},0);tl.to("#cp0",{opacity:0,duration:.25},3.75);
+cp("#cp1",4.05,5.35);cp("#cp2",5.4,7.05);cp("#cp3",7.1,8.65);
+cp("#cp4",8.8,12.9);cp("#cp5",12.95,16.2);cp("#cp6",16.25,18.6);cp("#cp7",18.65,22.6);cp("#cp8",22.65,25.2);
+tl.fromTo("#cp9",{opacity:0,y:30},{opacity:1,y:0,duration:.4,ease:"power3.out"},25.25);tl.to("#cp9",{opacity:0,duration:.3},27.0);
+// highlights
+const hl=(id,a,d)=>tl.to(id,{backgroundSize:"100% 92%",duration:d,ease:"power2.inOut"},a);
+hl("#h1",2.0,1.5);hl("#h2",9.8,1.3);hl("#h3",14.4,.9);hl("#h4",19.0,2.6);hl("#h5",23.1,1.2);
+// flips: start, end
+const F=[[8.4,9.2],[12.6,13.4],[16.0,16.8],[22.3,23.1]];
+F.forEach(([a,b],i)=>{
+ tl.set("#F"+i,{opacity:1,rotationY:-9},a);
+ tl.set("#R"+i,{opacity:0},a+.01);tl.set("#R"+(i+1),{opacity:1},a+.01);
+ tl.to("#F"+i,{rotationY:-171,duration:b-a,ease:"power2.inOut"},a);
+ tl.to("#F"+i,{scaleY:.22,duration:(b-a)/2,ease:"sine.inOut",yoyo:true,repeat:1},a);
+ tl.to("#F"+i,{opacity:0,duration:.06},(a+b)/2-.07);tl.to("#F"+i,{opacity:1,duration:.06},(a+b)/2+.03);
+ tl.set("#L"+i,{opacity:0},b);tl.set("#L"+(i+1),{opacity:1},b);tl.set("#F"+i,{opacity:0},b+.02);
+});
+// close to cover
+tl.to("#openwrap",{opacity:0,y:-120,scale:.6,duration:.7,ease:"power2.in"},26.3);
+tl.to("#floor",{opacity:.6,duration:.5},26.5);
+tl.fromTo("#closedw",{opacity:0,y:100,scale:.7,rotationY:-85,transformPerspective:1600},{opacity:1,y:0,scale:1,rotationY:-16,duration:.9,ease:"power3.out"},26.9);
+tl.to("#closedw",{rotationY:10,duration:5,ease:"sine.inOut"},27.8);
+tl.set("#cam",{scale:1,x:0,y:0,rotationZ:0},26.89);
+const up={opacity:0,y:30},on={opacity:1,y:0,duration:.4,ease:"power3.out"};
+tl.fromTo("#e1",up,{...on},28.2);tl.fromTo("#e2",up,{...on},28.5);tl.fromTo("#e3",up,{...on},28.8);
+window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;
+</script></body></html>
