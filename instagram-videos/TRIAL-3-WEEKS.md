@@ -78,3 +78,20 @@ Belinda: the niche video is her "Stop forcing yourself into one niche" Reel (pos
 - 17:59 scheduled for 18:00 UK on Metricool, auto (id 466513824, uuid 8746999123144163600). 5 hashtags.
 - 18:07 check: still PUBLISHING (same delay seen 7 and 10 Dec). Not reposted.
 - Re-check: PUBLISHED. https://www.instagram.com/reel/Dg5fFs3qmbd/ (track against ch1xmas/BRIEF.md targets).
+
+## Wed 23 Dec 2026: FINAL REVIEW (Windsor, per post, 2-23 Dec)
+Typical post = 29 views.
+
+| Format | Posts | Views (avg / median) | vs typical | Reach avg | Shares | Saves | Follows |
+|---|---|---|---|---|---|---|---|
+| Reels | 10 | 42.7 / 32 | 1.5x / 1.1x | 29.7 | 0 | 0 | no per-Reel data |
+| Carousels | 5 | 21.6 / 19 | 0.7x | 11.2 | 0 | 0 | 0 (1 profile visit) |
+
+Reels: 1 Dec 50 · 2 Dec 20 · 5 Dec 74 · 10 Dec 59 · 12 Dec 119 (best) · 13 Dec 16 · 15 Dec 38 · 16 Dec 15 · 18 Dec 10 (doorway test, 100% skip) · 20 Dec 26.
+Carousels: 2 Dec 17 · 7 Dec 13 · 10 Dec 34 · 11 Dec 25 · 18 Dec 19.
+Skip at 3 s: best 54% (2 Dec), 59% (1 Dec), 61% (12 Dec); last four Reels 78-100%.
+Followers: 13 (28 Nov) to 26 (23 Dec). Non-follower reach spikes on Reel days (12 Dec 69, 16 Dec 72).
+
+Rule check: Reels KEEP needs 2x views AND 1 share per Reel, or more follows than carousels: NOT met (1.5x, 0 shares). PULL BACK needs views at or below typical with no shares/follows: NOT met (Reels above typical). Carousel keep needs saves: 0 saves, NOT met.
+Result: no clean keep or pull-back. Reels beat carousels about 2x on views and reach; nothing earns shares or saves yet.
+Recommendation: Reels stay the main format; carousels drop from weekly to occasional; the next two weeks test the hook, because 7 of 10 Reels lost 59%+ of viewers in 3 s and the last four lost 78-100%.
