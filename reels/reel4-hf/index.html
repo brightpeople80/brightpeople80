@@ -13,57 +13,62 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
 .cap{left:90px;width:740px;font-weight:800;line-height:1.08;text-transform:uppercase}
 .cap em{font-style:normal;color:var(--gold)}
 .pill{left:90px;background:var(--cream);color:var(--navy);border-radius:22px;padding:26px 36px;font-family:'Source Serif 4',serif;font-style:italic;font-size:54px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
-.cell{width:80px;height:80px;border:5px solid var(--cream);border-radius:12px}
+.cell{width:80px;height:80px;background:rgba(244,237,220,.12);box-shadow:3px 3px 0 rgba(244,237,220,.35);border:5px solid var(--cream);border-radius:12px}
 .end{left:0;width:940px;text-align:center}
+.clip{perspective:1400px}
+.ext{box-shadow:1px 1px 0 #cbbd98,2px 2px 0 #c2b38c,3px 3px 0 #b9a980,4px 4px 0 #b09f75,5px 5px 0 #a7956a,6px 6px 0 #9e8b60,0 40px 70px rgba(0,0,0,.55)!important}
+.extg{box-shadow:1px 1px 0 #b8902a,2px 2px 0 #a8822a,3px 3px 0 #98742a,4px 4px 0 #88672a,5px 5px 0 #785a2a,6px 6px 0 #684d2a,8px 8px 0 #583f2a,0 40px 70px rgba(0,0,0,.5)!important}
+.floor3{left:0;top:1420px;width:1080px;height:1px}
 </style></head>
 <body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="33" data-width="1080" data-height="1920">
   <div id="glow" class="abs"></div>
+  <audio id="vo" class="clip" src="assets/voice.mp3" data-start="0" data-duration="26.9" data-track-index="9"></audio>
 
   <!-- A hook 0-3.9 -->
-  <div id="sA" class="clip abs" data-start="0" data-duration="3.9" data-track-index="1" style="inset:0">
+  <div id="sA" class="clip abs" data-start="0" data-duration="4.0" data-track-index="1" style="inset:0">
     <div id="a1" class="abs cap" style="top:300px;font-size:76px">You're not waiting for January.</div>
     <div id="a2" class="abs cap" style="top:560px;font-size:76px"><em>You're waiting to feel ready.</em></div>
-    <div id="cal" class="abs" style="left:90px;top:960px;width:360px;height:360px;background:var(--cream);border-radius:20px;color:var(--navy);text-align:center;font-weight:800;box-shadow:0 30px 70px rgba(0,0,0,.55)">
+    <div id="cal" class="abs ext" style="left:90px;top:960px;width:360px;height:360px;background:var(--cream);border-radius:20px;color:var(--navy);text-align:center;font-weight:800;box-shadow:0 30px 70px rgba(0,0,0,.55)">
       <div style="background:#7A5A0E;height:90px;border-radius:20px 20px 0 0;color:var(--cream);font-size:44px;line-height:90px;letter-spacing:4px">JAN</div>
       <div style="font-size:170px;line-height:240px">1</div></div>
     <div id="box" class="abs" style="left:560px;top:1000px;width:280px;height:280px;border:10px solid var(--gold);border-radius:28px;box-shadow:0 0 50px rgba(253,194,2,.35);text-align:center;font-weight:800;color:var(--gold);font-size:44px;line-height:260px;letter-spacing:2px">READY?</div>
   </div>
 
   <!-- B thoughts 3.9-8.0 -->
-  <div id="sB" class="clip abs" data-start="3.9" data-duration="4.3" data-track-index="1" style="inset:0">
-    <div id="b1" class="abs pill" style="top:520px">After Christmas.</div>
-    <div id="b2" class="abs pill" style="top:760px">When things calm down.</div>
-    <div id="b3" class="abs pill" style="top:1000px">When I have more time.</div>
+  <div id="sB" class="clip abs" data-start="4.0" data-duration="4.7" data-track-index="1" style="inset:0">
+    <div id="b1" class="abs pill ext" style="top:520px">After Christmas.</div>
+    <div id="b2" class="abs pill ext" style="top:760px">When things calm down.</div>
+    <div id="b3" class="abs pill ext" style="top:1000px">When I have more time.</div>
   </div>
 
   <!-- C why 8.0-12.6 -->
-  <div id="sC" class="clip abs" data-start="8.2" data-duration="4.4" data-track-index="1" style="inset:0">
+  <div id="sC" class="clip abs" data-start="8.7" data-duration="4.2" data-track-index="1" style="inset:0">
     <div id="c1" class="abs cap" style="top:300px;font-size:66px;line-height:1.15">Waiting to feel ready can become another way of <em>putting things off.</em></div>
     <div class="abs" style="left:90px;top:1020px;width:740px;height:56px;border:6px solid var(--gold);border-radius:14px"><div id="bar" style="height:100%;width:0;background:var(--gold);border-radius:6px"></div></div>
     <div id="wait" class="abs" style="left:90px;top:1110px;font-weight:700;font-size:40px;color:var(--cream);letter-spacing:3px">WAITING TO FEEL READY…</div>
   </div>
 
   <!-- D 21 days 12.6-15.5 -->
-  <div id="sD" class="clip abs" data-start="12.6" data-duration="2.9" data-track-index="1" style="inset:0">
+  <div id="sD" class="clip abs" data-start="12.9" data-duration="3.3" data-track-index="1" style="inset:0">
     <div id="d1" class="abs cap" style="top:300px;font-size:64px">A habit isn't a <em>21-day countdown.</em></div>
     <div id="grid" class="abs" style="left:90px;top:800px;width:650px;display:flex;flex-wrap:wrap;gap:14px"></div>
     <div id="d21" class="abs" style="left:90px;top:1230px;font-weight:800;font-size:72px;color:var(--gold);letter-spacing:3px">21 DAYS<div id="strike" style="position:absolute;left:-10px;top:42px;height:8px;width:0;background:var(--cream)"></div></div>
   </div>
 
   <!-- E 15.5-17.7 -->
-  <div id="sE" class="clip abs" data-start="15.5" data-duration="2.2" data-track-index="1" style="inset:0">
+  <div id="sE" class="clip abs" data-start="16.2" data-duration="2.4" data-track-index="1" style="inset:0">
     <div id="e1a" class="abs cap" style="top:300px;font-size:68px">Start with something you <em>already do.</em></div>
-    <div id="cup" class="abs" style="left:300px;top:900px;width:260px;height:230px;background:var(--cream);border-radius:0 0 120px 120px"></div>
+    <div id="cup" class="abs ext" style="left:300px;top:900px;width:260px;height:230px;background:var(--cream);border-radius:0 0 120px 120px"></div>
     <div id="hnd" class="abs" style="left:540px;top:940px;width:110px;height:110px;border:22px solid var(--cream);border-left:none;border-radius:0 70px 70px 0"></div>
     <div id="steam" class="abs" style="left:350px;top:760px;width:160px;height:110px;border-left:8px solid var(--gold);border-right:8px solid var(--gold);border-radius:60px;opacity:.8"></div>
     <div class="abs" style="left:300px;top:1180px;font-family:'Source Serif 4',serif;font-style:italic;font-size:48px;color:var(--cream)">morning tea</div>
   </div>
 
   <!-- F demo 17.7-21.8 -->
-  <div id="sF" class="clip abs" data-start="17.7" data-duration="4.1" data-track-index="1" style="inset:0">
+  <div id="sF" class="clip abs" data-start="18.6" data-duration="4.0" data-track-index="1" style="inset:0">
     <div id="f0" class="abs" style="left:90px;top:520px;font-weight:800;font-size:36px;letter-spacing:4px;color:var(--gold)">CUE  →  ONE ACTION</div>
-    <div id="fcard" class="abs" style="left:90px;top:620px;width:740px;height:380px;background:var(--cream);border-radius:18px;color:var(--navy);padding:44px;box-shadow:0 30px 70px rgba(0,0,0,.55)">
+    <div id="fcard" class="abs ext" style="left:90px;top:620px;width:740px;height:380px;background:var(--cream);border-radius:18px;color:var(--navy);padding:44px;box-shadow:0 30px 70px rgba(0,0,0,.55)">
       <div style="font-weight:800;font-size:30px;letter-spacing:3px;color:#7A5A0E">AFTER MY MORNING TEA</div>
       <div style="font-family:'Source Serif 4',serif;font-size:60px;line-height:1.15;margin-top:22px">Open the notebook. Complete one task.</div></div>
     <div id="ftick" class="abs" style="left:90px;top:1060px;font-size:150px;font-weight:800;color:var(--gold);line-height:1">✓</div>
@@ -71,16 +76,16 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
   </div>
 
   <!-- G close 21.8-26.6 -->
-  <div id="sG" class="clip abs" data-start="21.8" data-duration="4.8" data-track-index="1" style="inset:0">
+  <div id="sG" class="clip abs" data-start="22.6" data-duration="4.7" data-track-index="1" style="inset:0">
     <div id="g1" class="abs cap" style="top:300px;font-size:70px">You don't have to feel ready to begin.</div>
     <div id="g2" class="abs cap" style="top:760px;font-size:86px"><em>Start before you feel ready.</em></div>
     <div id="gbox" class="abs" style="left:90px;top:1130px;width:220px;height:220px;border:8px solid var(--deep);border-radius:24px;text-align:center;font-weight:800;color:var(--deep);font-size:36px;line-height:204px;letter-spacing:2px">READY?</div>
     <div id="garrow" class="abs" style="left:340px;top:1180px;width:260px;height:10px;background:var(--gold)"></div>
-    <div id="gstart" class="abs" style="left:620px;top:1130px;width:220px;height:220px;background:var(--gold);border-radius:24px;text-align:center;font-weight:800;color:var(--navy);font-size:46px;line-height:220px;letter-spacing:2px">START</div>
+    <div id="gstart" class="abs extg" style="left:620px;top:1130px;width:220px;height:220px;background:var(--gold);border-radius:24px;text-align:center;font-weight:800;color:var(--navy);font-size:46px;line-height:220px;letter-spacing:2px">START</div>
   </div>
 
   <!-- H end 26.6-33 -->
-  <div id="sH" class="clip abs" data-start="26.6" data-duration="6.4" data-track-index="1" style="inset:0">
+  <div id="sH" class="clip abs" data-start="27.2" data-duration="5.8" data-track-index="1" style="inset:0">
     <img id="cov" class="abs" src="assets/cover.png" style="left:290px;top:330px;width:360px;box-shadow:0 40px 90px rgba(0,0,0,.6)">
     <div id="h1e" class="abs end" style="top:960px;font-weight:800;font-size:40px;letter-spacing:2px">THE LIFE YOU KEEP PLANNING</div>
     <div id="h2e" class="abs end" style="top:1025px;font-size:34px;color:var(--gold);font-weight:600">By Belinda Bright N.</div>
@@ -90,45 +95,51 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
 <script>
 const g=document.getElementById("grid");for(let i=0;i<21;i++){const c=document.createElement("div");c.className="cell";c.id="k"+i;g.appendChild(c);}
 const tl=gsap.timeline({paused:true});
-const up={opacity:0,y:30},on={opacity:1,y:0,duration:.35,ease:"power3.out"};
-const at=(s,t)=>tl.fromTo(s,up,{...on},t);
-// A
-tl.set("#a1",{opacity:1,y:0},0);at("#a2",1.4);
-tl.fromTo("#cal",{opacity:0,x:-80},{opacity:1,x:0,duration:.5,ease:"power3.out"},.2);
-tl.to("#cal",{opacity:.25,duration:.6},2.2);
-tl.fromTo("#box",{opacity:0,scale:.85},{opacity:1,scale:1,duration:.45,ease:"back.out(1.6)"},1.5);
-tl.to("#box",{scale:1.06,duration:.5,yoyo:true,repeat:1,ease:"sine.inOut"},2.3);
-// B
-at("#b1",4.0);at("#b2",5.1);at("#b3",6.3);
-// C
-at("#c1",8.3);
-tl.fromTo("#bar",{width:0},{width:"34%",duration:1.6,ease:"power1.out"},10.2);
-tl.to("#bar",{width:"38%",duration:1,ease:"none"},11.8);
-at("#wait",10.2);
-// D
-at("#d1",12.7);
-for(let i=0;i<21;i++){tl.fromTo("#k"+i,{opacity:0,scale:.6},{opacity:1,scale:1,duration:.12},13.0+i*.03);}
-at("#d21",13.6);
-tl.to("#strike",{width:"108%",duration:.35,ease:"power2.out"},14.3);
-tl.to("#grid",{opacity:.25,duration:.4},14.3);
-// E
-at("#e1a",15.6);
-tl.fromTo("#cup",{opacity:0,y:30},{opacity:1,y:0,duration:.4},16.0);
-tl.fromTo("#hnd",{opacity:0},{opacity:1,duration:.3},16.2);
-tl.fromTo("#steam",{opacity:0,y:20},{opacity:.8,y:-10,duration:1.1,ease:"sine.out"},16.4);
-// F
-at("#f0",17.8);
-tl.fromTo("#fcard",{opacity:0,y:50,rotation:-2},{opacity:1,y:0,rotation:0,duration:.5,ease:"back.out(1.3)"},18.0);
-tl.fromTo("#ftick",{opacity:0,scale:.3},{opacity:1,scale:1,duration:.4,ease:"back.out(2)"},20.4);
-at("#fdone",20.6);
-// G
-at("#g1",21.9);
-tl.fromTo("#g2",{opacity:0,y:40,scale:.94},{opacity:1,y:0,scale:1,duration:.45,ease:"power3.out"},24.4);
-tl.fromTo("#gbox",{opacity:0},{opacity:.6,duration:.3},23.6);
-tl.fromTo("#garrow",{width:0},{width:260,duration:.5,ease:"power2.out"},24.6);
-tl.fromTo("#gstart",{opacity:0,scale:.8},{opacity:1,scale:1,duration:.4,ease:"back.out(1.6)"},25.0);
-// H
-tl.fromTo("#cov",{opacity:0,y:40},{opacity:1,y:0,duration:.5,ease:"power3.out"},26.7);
-at("#h1e",27.3);at("#h2e",27.6);at("#h3e",27.9);
+const T=(t,v)=>({transformPerspective:1200,...v});
+const in3=(sel,t,o={})=>tl.fromTo(sel,{opacity:0,y:40,rotationX:-55,transformOrigin:"50% 100%",transformPerspective:1200},{opacity:1,y:0,rotationX:0,duration:.55,ease:"power3.out",...o},t);
+// A  hook 0-4
+tl.set("#a1",{opacity:1});in3("#a2",2.0);
+tl.fromTo("#cal",{opacity:0,rotationY:-80,x:-60,transformPerspective:1200},{opacity:1,rotationY:-14,x:0,duration:.8,ease:"power3.out"},.2);
+tl.to("#cal",{rotationY:8,duration:2.4,ease:"sine.inOut"},1.0);
+tl.to("#cal",{opacity:.25,duration:.6},3.1);
+tl.fromTo("#box",{opacity:0,scale:.7,rotationY:70,transformPerspective:1200},{opacity:1,scale:1,rotationY:0,duration:.6,ease:"back.out(1.5)"},2.2);
+tl.to("#box",{rotationY:360,duration:1.1,ease:"power2.inOut"},3.0);
+// B thoughts 4.0-8.7 (voice 4.1 / 5.4 / 7.0)
+in3("#b1",4.1,{rotationX:-70});in3("#b2",5.4,{rotationX:-70});in3("#b3",7.0,{rotationX:-70});
+tl.to("#b1",{z:-80,opacity:.55,duration:.5},5.5);tl.to("#b2",{z:-80,opacity:.55,duration:.5},7.1);
+// C why 8.7-12.9
+in3("#c1",8.8);
+tl.fromTo("#bar",{width:0},{width:"34%",duration:2,ease:"power1.out"},9.6);
+tl.to("#bar",{width:"38%",duration:1.4,ease:"none"},11.6);
+in3("#wait",9.6);
+tl.fromTo("#bar",{boxShadow:"0 0 0 rgba(0,0,0,0)"},{boxShadow:"0 0 30px rgba(253,194,2,.7)",duration:1,yoyo:true,repeat:1},10.2);
+// D 21 days 12.9-16.2 (voice 14.6 "21-day")
+in3("#d1",13.0);
+for(let i=0;i<21;i++){tl.fromTo("#k"+i,{opacity:0,rotationX:-90,transformPerspective:900},{opacity:1,rotationX:0,duration:.25,ease:"back.out(1.7)"},13.3+i*.04);}
+in3("#d21",14.5);
+tl.to("#strike",{width:"108%",duration:.35,ease:"power2.out"},15.4);
+tl.to("#grid",{opacity:.25,duration:.4},15.4);
+// E 16.2-18.6 (voice 16.3)
+in3("#e1a",16.3);
+tl.fromTo("#cup",{opacity:0,y:60,rotationY:-90,transformPerspective:1000},{opacity:1,y:0,rotationY:-18,duration:.7,ease:"power3.out"},16.6);
+tl.to("#cup",{rotationY:14,duration:1.8,ease:"sine.inOut"},17.4);
+tl.fromTo("#hnd",{opacity:0},{opacity:1,duration:.3},17.0);
+tl.fromTo("#steam",{opacity:0,y:20},{opacity:.8,y:-12,duration:1.2,ease:"sine.out"},17.2);
+// F demo 18.6-22.6 (voice 18.64 to 22.6)
+in3("#f0",18.7);
+tl.fromTo("#fcard",{opacity:0,y:80,rotationX:-60,rotationY:20,transformPerspective:1200,transformOrigin:"50% 100%"},{opacity:1,y:0,rotationX:0,rotationY:-8,duration:.7,ease:"back.out(1.2)"},19.0);
+tl.to("#fcard",{rotationY:6,duration:2,ease:"sine.inOut"},19.8);
+tl.fromTo("#ftick",{opacity:0,scale:.2,rotationY:-180,transformPerspective:900},{opacity:1,scale:1,rotationY:0,duration:.55,ease:"back.out(2)"},21.8);
+in3("#fdone",22.0);
+// G 22.6-27.2 (voice 22.7, start-before 25.2)
+in3("#g1",22.7);
+tl.fromTo("#gbox",{opacity:0,rotationY:60,transformPerspective:1000},{opacity:.6,rotationY:0,duration:.4},24.1);
+tl.fromTo("#g2",{opacity:0,y:50,rotationX:-60,transformOrigin:"50% 100%",transformPerspective:1200},{opacity:1,y:0,rotationX:0,duration:.5,ease:"power3.out"},25.2);
+tl.fromTo("#garrow",{width:0},{width:260,duration:.5,ease:"power2.out"},25.4);
+tl.fromTo("#gstart",{opacity:0,scale:.6,rotationY:-90,transformPerspective:1000},{opacity:1,scale:1,rotationY:0,duration:.6,ease:"back.out(1.7)"},25.8);
+// H end 27.2-33
+tl.fromTo("#cov",{opacity:0,y:60,rotationY:-70,transformPerspective:1400,transformOrigin:"50% 50%"},{opacity:1,y:0,rotationY:-16,duration:.9,ease:"power3.out"},27.3);
+tl.to("#cov",{rotationY:12,duration:4.5,ease:"sine.inOut"},28.2);
+in3("#h1e",28.0);in3("#h2e",28.3);in3("#h3e",28.6);
 window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;
 </script></body></html>
