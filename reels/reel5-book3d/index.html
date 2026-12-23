@@ -14,7 +14,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
 .cap em{font-style:normal;color:var(--gold)}
 #sc{perspective:1700px;perspective-origin:50% 48%}
 #cam,#book,#openwrap,.flip{transform-style:preserve-3d}
-#book{left:100px;top:720px;width:880px;height:620px}
+#book{left:100px;top:770px;width:880px;height:620px}
 .pg{position:absolute;top:0;width:440px;height:620px;overflow:hidden;backface-visibility:hidden}
 .pgL{left:0;background:linear-gradient(90deg,#F7F1E3 0%,#F4EDDC 82%,#cfc3a6 100%);border-radius:10px 0 0 10px}
 .pgR{left:440px;background:linear-gradient(90deg,#cfc3a6 0%,#F4EDDC 18%,#F7F1E3 100%);border-radius:0 10px 10px 0}
@@ -28,12 +28,23 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
 .hl.full{background-size:100% 92%}
 .pn{position:absolute;bottom:26px;font-weight:700;font-size:16px;letter-spacing:3px;color:#7A5A0E}
 .shade{position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.55) 50%,rgba(255,255,255,0) 70%);mix-blend-mode:soft-light;pointer-events:none}
-#stack{left:96px;top:716px;width:888px;height:630px;background:#b6a883;border-radius:12px;box-shadow:0 60px 90px rgba(0,0,0,.6)}
+#stack{left:96px;top:766px;width:888px;height:630px;background:#b6a883;border-radius:12px;box-shadow:0 60px 90px rgba(0,0,0,.6)}
 .face{position:absolute;inset:0;backface-visibility:hidden}
-#floor{left:140px;top:1380px;width:800px;height:120px;background:radial-gradient(ellipse at center,rgba(0,0,0,.55),transparent 70%);filter:blur(10px)}
+#floor{left:140px;top:1430px;width:800px;height:120px;background:radial-gradient(ellipse at center,rgba(0,0,0,.55),transparent 70%);filter:blur(10px)}
 .closed{left:340px;top:330px;width:400px}
 .closed img{width:400px;display:block;box-shadow:1px 1px 0 #0d2a4a,2px 2px 0 #0b2644,3px 3px 0 #09223e,4px 4px 0 #071d38,5px 5px 0 #051932,6px 6px 0 #04152c,0 50px 90px rgba(0,0,0,.65)}
 .end{left:0;width:1080px;text-align:center}
+.strip{position:absolute;top:0;width:57px;height:620px;transform-style:preserve-3d;transform-origin:0% 50%}
+.sface{position:absolute;inset:0;overflow:hidden;backface-visibility:hidden}
+.sface .pgin{position:absolute;top:0;width:440px;height:620px}
+.sface.bk{transform:rotateY(180deg)}
+.edgeR{position:absolute;left:880px;top:2px;width:30px;height:616px;transform-origin:0% 50%;background:repeating-linear-gradient(90deg,#efe7d2 0,#efe7d2 2px,#b9ad8e 2px,#b9ad8e 3px)}
+.edgeB{position:absolute;left:2px;top:620px;width:876px;height:30px;transform-origin:50% 0%;background:repeating-linear-gradient(180deg,#efe7d2 0,#efe7d2 2px,#b9ad8e 2px,#b9ad8e 3px)}
+.edgeL{position:absolute;left:-30px;top:2px;width:30px;height:616px;transform-origin:100% 50%;background:repeating-linear-gradient(90deg,#b9ad8e 0,#b9ad8e 1px,#efe7d2 1px,#efe7d2 3px)}
+#vig{inset:0;z-index:5;background:radial-gradient(ellipse at 50% 52%,rgba(0,0,0,0) 45%,rgba(2,10,20,.6) 100%);pointer-events:none}
+.mote{position:absolute;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle,rgba(253,194,2,.95),rgba(253,194,2,0) 70%)}
+.sheen{position:absolute;inset:0;background:linear-gradient(105deg,rgba(255,255,255,0) 35%,rgba(255,255,255,.45) 50%,rgba(255,255,255,0) 65%);mix-blend-mode:soft-light}
+#spot{inset:0;background:radial-gradient(520px 420px at 50% 40%,rgba(255,244,214,.22),transparent 70%);z-index:4;pointer-events:none;mix-blend-mode:screen}
 </style></head>
 <body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="33" data-width="1080" data-height="1920">
@@ -41,20 +52,20 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
   <audio id="vo" class="clip" src="assets/voice.mp3" data-start="0" data-duration="26.9" data-track-index="9"></audio>
 
   <div id="sc" class="clip abs" data-start="0" data-duration="33" data-track-index="1" style="inset:0">
-    <div id="floor" class="abs"></div>
+    <div id="floor" class="abs"></div><div id="spot" class="abs"></div><div id="vig" class="abs"></div><div id="motes" class="abs" style="inset:0;transform-style:preserve-3d"></div>
     <div id="cam" class="abs" style="inset:0">
       <div id="openwrap" class="abs" style="inset:0">
         <div id="stack" class="abs"></div>
         <div id="book" class="abs" data-layout-allow-overlap></div>
       </div>
-      <div id="closedw" class="abs closed"><img id="cov" src="assets/cover.png"></div>
-    </div>
+      </div>
+    <div id="closedw" class="abs closed" style="transform-style:preserve-3d"><img id="cov" src="assets/cover.png"><div style="position:absolute;left:0;top:0;width:400px;height:600px;overflow:hidden"><div class="sheen" id="sheen"></div></div></div>
 
     <div id="cp0" class="abs cap">You're not waiting for January.<br><em>You're waiting to feel ready.</em></div>
     <div id="cp1" class="abs cap">After Christmas.</div>
     <div id="cp2" class="abs cap">When things calm down.</div>
     <div id="cp3" class="abs cap">When I have more time.</div>
-    <div id="cp4" class="abs cap" style="font-size:50px">Waiting to feel ready can become another way of <em>putting things off.</em></div>
+    <div id="cp4" class="abs cap" style="font-size:46px">Waiting to feel ready can become another way of <em>putting things off.</em></div>
     <div id="cp5" class="abs cap">A habit isn't a <em>21-day countdown.</em></div>
     <div id="cp6" class="abs cap">Start with something you <em>already do.</em></div>
     <div id="cp7" class="abs cap" style="font-size:50px">After your morning tea, open your notebook. <em>Complete one task.</em></div>
@@ -82,19 +93,30 @@ function lHTML(i){return `<div class="in">${bars(W[(i+2)%5],7)}</div><div class=
 const bk=document.getElementById('book');
 let h='';
 for(let i=0;i<5;i++){h+=`<div id="L${i}" class="pg pgL" style="opacity:${i?0:1}">${lHTML(i)}</div><div id="R${i}" class="pg pgR" style="opacity:${i?0:1}">${rHTML(i,false)}</div>`;}
-for(let i=0;i<4;i++){h+=`<div id="F${i}" class="flip abs" style="left:440px;top:0;width:440px;height:620px;opacity:0"><div class="face pg pgR" style="left:0">${rHTML(i,true)}</div><div class="face pg pgL" style="left:0;transform:rotateY(180deg)">${lHTML(i+1)}</div></div>`;}
+const N=8,SW=55;
+function strip(i,k,idx){ // idx = flip index
+  const front=rHTML(idx,true),back=lHTML(idx+1);
+  const kid=(k<N-1)?strip(i,k+1,idx):'';
+  return `<div class="strip" data-k="${k}" style="left:${k==0?0:SW}px"><div class="sface"><div class="pgin pgR" style="left:0;margin-left:${-k*SW}px">${front}</div></div><div class="sface bk"><div class="pgin pgL" style="left:0;margin-left:${-(440-(k+1)*SW)}px">${back}</div></div>${kid}</div>`;
+}
+for(let i=0;i<4;i++){h+=`<div id="F${i}" class="abs" style="left:440px;top:0;width:55px;height:620px;opacity:0;transform-style:preserve-3d;transform-origin:0% 50%">${strip(i,0,i)}</div>`;}
+// closer: left page folds onto right and shows the real cover on its outside
+h+=`<div id="CL" class="abs" style="left:0;top:0;width:440px;height:620px;opacity:0;transform-style:preserve-3d;transform-origin:100% 50%"><div class="sface" style="backface-visibility:hidden"><div class="pgin pgL" style="left:0;margin-left:0">${lHTML(4)}</div></div><div class="sface bk"><img src="assets/cover.png" style="width:440px;height:620px;object-fit:cover;display:block"></div></div>`;
+h+='<div class="edgeR" id="eR"></div><div class="edgeB" id="eB"></div><div class="edgeL" id="eL"></div>';
 bk.innerHTML=h;
 const tl=gsap.timeline({paused:true});
 const tilt={rotationX:46,rotationZ:-7,transformPerspective:1700,transformOrigin:"50% 50%"};
 // poses
 gsap.set("#book",{rotationX:46,rotationZ:-7,transformOrigin:"50% 50%"});
 gsap.set("#stack",{rotationX:46,rotationZ:-7,transformOrigin:"50% 50%",z:-18});
-gsap.set(".pgL",{rotationY:9,transformOrigin:"100% 50%"});
-gsap.set(".pgR",{rotationY:-9,transformOrigin:"0% 50%"});
-gsap.set(".flip .pgR",{rotationY:0});gsap.set(".flip .pgL",{rotationY:180});
-gsap.set(".flip",{transformOrigin:"0% 50%",rotationY:-9});
+gsap.set("#book > .pgL",{rotationY:9,transformOrigin:"100% 50%"});
+gsap.set("#book > .pgR",{rotationY:-9,transformOrigin:"0% 50%"});
+gsap.set("#F0,#F1,#F2,#F3",{rotationY:-9});gsap.set("#CL",{rotationY:9});gsap.set("#eR",{rotationY:90});gsap.set("#eB",{rotationX:-90});gsap.set("#eL",{rotationY:-90});
 gsap.set("#closedw",{opacity:0});
 gsap.set("#cam",{transformOrigin:"50% 52%"});
+// dust motes in depth (deterministic)
+(function(){const m=document.getElementById("motes");const P=[[120,300,-300],[860,420,200],[300,1500,120],[760,1480,-200],[950,900,300],[80,1000,-400],[540,260,-500],[640,1600,250],[200,700,350],[900,1250,-350],[420,1750,-100],[700,640,-250],[150,1300,200],[980,560,150],[500,1450,350],[330,420,-380]];
+P.forEach((p,i)=>{const d=document.createElement("div");d.className="mote";d.id="m"+i;d.style.left="0";d.style.top="0";d.style.filter=p[2]<0?"blur(3px)":"none";m.appendChild(d);gsap.set(d,{x:p[0],y:p[1],z:p[2],scale:.6+((i*7)%5)*.25,opacity:.55});tl.to(d,{y:p[1]-140-(i%4)*40,x:p[0]+30*((i%3)-1),duration:33,ease:"none"},0);});})();
 // entrance + float
 tl.fromTo("#openwrap",{opacity:0,y:120,scale:.8},{opacity:1,y:0,scale:1,duration:.9,ease:"power3.out"},0);
 tl.fromTo("#floor",{opacity:0},{opacity:1,duration:1},0);
@@ -103,7 +125,8 @@ tl.to("#openwrap",{y:-18,duration:3,ease:"sine.inOut",yoyo:true,repeat:5},.9);
 tl.fromTo("#cam",{scale:.9,rotationZ:2},{scale:1.1,rotationZ:-1,duration:8.5,ease:"sine.inOut"},0);
 tl.to("#cam",{scale:1.28,x:-20,rotationZ:1.5,duration:8,ease:"sine.inOut"},8.5);
 tl.to("#cam",{scale:1.2,rotationZ:-1.5,duration:5.8,ease:"sine.inOut"},16.5);
-tl.to("#cam",{scale:1.75,x:-150,y:-60,duration:3.6,ease:"power2.inOut"},22.9);
+tl.to("#cam",{scale:2.05,x:-190,y:-90,duration:3.0,ease:"power2.inOut"},22.9);
+tl.fromTo("#cam",{rotationY:-14},{rotationY:10,duration:22,ease:"sine.inOut"},0);
 // light sweep
 tl.fromTo(".shade",{x:-300},{x:300,duration:6,ease:"none"},0);
 // captions
@@ -121,16 +144,24 @@ F.forEach(([a,b],i)=>{
  tl.set("#F"+i,{opacity:1,rotationY:-9},a);
  tl.set("#R"+i,{opacity:0},a+.01);tl.set("#R"+(i+1),{opacity:1},a+.01);
  tl.to("#F"+i,{rotationY:-171,duration:b-a,ease:"power2.inOut"},a);
- tl.to("#F"+i,{scaleY:.22,duration:(b-a)/2,ease:"sine.inOut",yoyo:true,repeat:1},a);
- tl.to("#F"+i,{opacity:0,duration:.06},(a+b)/2-.07);tl.to("#F"+i,{opacity:1,duration:.06},(a+b)/2+.03);
+ const kids=document.querySelectorAll("#F"+i+" .strip:not([data-k='0'])");
+ tl.to(kids,{rotationY:9,duration:(b-a)/2,ease:"sine.inOut",yoyo:true,repeat:1},a);
  tl.set("#L"+i,{opacity:0},b);tl.set("#L"+(i+1),{opacity:1},b);tl.set("#F"+i,{opacity:0},b+.02);
+ // moving shadow under the turning page
+ tl.fromTo("#floor",{scaleX:1},{scaleX:1.25,duration:(b-a)/2,yoyo:true,repeat:1,ease:"sine.inOut"},a);
 });
-// close to cover
-tl.to("#openwrap",{opacity:0,y:-120,scale:.6,duration:.7,ease:"power2.in"},26.3);
+// real close: left page folds over, cover on its outside
+tl.to("#cam",{scale:1.2,x:-110,y:30,rotationY:0,duration:.9,ease:"power2.inOut"},26.0);
+tl.set("#L4",{opacity:0},26.0);tl.set("#CL",{opacity:1,rotationY:9},26.0);
+tl.to("#CL",{rotationY:171,duration:.95,ease:"power2.inOut"},26.0);
+tl.to("#openwrap",{rotationX:-24,duration:.6,ease:"power2.inOut"},26.5);
+tl.to("#stack",{x:220,scaleX:.505,duration:.9,ease:"power2.inOut"},26.0);
+tl.to("#eL,#eB",{opacity:0,duration:.3},26.0);
+tl.to("#openwrap",{opacity:0,duration:.3},27.0);
+tl.fromTo("#closedw",{opacity:0,y:60,scale:.85,rotationY:-20,transformPerspective:1600},{opacity:1,y:0,scale:1,rotationY:-14,duration:.6,ease:"power2.out"},27.2);
+tl.to("#closedw",{rotationY:12,duration:5,ease:"sine.inOut"},27.7);
+tl.fromTo("#sheen",{x:-420},{x:420,duration:2.8,ease:"power1.inOut"},27.6);
 tl.to("#floor",{opacity:.6,duration:.5},26.5);
-tl.fromTo("#closedw",{opacity:0,y:100,scale:.7,rotationY:-85,transformPerspective:1600},{opacity:1,y:0,scale:1,rotationY:-16,duration:.9,ease:"power3.out"},26.9);
-tl.to("#closedw",{rotationY:10,duration:5,ease:"sine.inOut"},27.8);
-tl.set("#cam",{scale:1,x:0,y:0,rotationZ:0},26.89);
 const up={opacity:0,y:30},on={opacity:1,y:0,duration:.4,ease:"power3.out"};
 tl.fromTo("#e1",up,{...on},28.2);tl.fromTo("#e2",up,{...on},28.5);tl.fromTo("#e3",up,{...on},28.8);
 window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;
