@@ -47,11 +47,11 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
 #spot{inset:0;background:radial-gradient(520px 420px at 50% 40%,rgba(255,244,214,.22),transparent 70%);z-index:4;pointer-events:none;mix-blend-mode:screen}
 </style></head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="33" data-width="1080" data-height="1920">
+<div id="root" data-composition-id="main" data-start="0" data-duration="30" data-width="1080" data-height="1920">
   <div id="glow" class="abs"></div>
-  <audio id="vo" class="clip" src="assets/voice.mp3" data-start="0" data-duration="26.9" data-track-index="9"></audio>
+  <audio id="vo" class="clip" src="assets/voice-cut.mp3" data-start="0" data-duration="24.03" data-track-index="9"></audio>
 
-  <div id="sc" class="clip abs" data-start="0" data-duration="33" data-track-index="1" style="inset:0">
+  <div id="sc" class="clip abs" data-start="0" data-duration="30" data-track-index="1" style="inset:0">
     <div id="floor" class="abs"></div><div id="spot" class="abs"></div><div id="vig" class="abs"></div><div id="motes" class="abs" style="inset:0;transform-style:preserve-3d"></div>
     <div id="cam" class="abs" style="inset:0">
       <div id="openwrap" class="abs" style="inset:0">
@@ -69,7 +69,6 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
     <div id="cp5" class="abs cap">A habit isn't a <em>21-day countdown.</em></div>
     <div id="cp6" class="abs cap">Start with something you <em>already do.</em></div>
     <div id="cp7" class="abs cap" style="font-size:50px">After your morning tea, open your notebook. <em>Complete one task.</em></div>
-    <div id="cp8" class="abs cap">You don't have to feel ready to begin.</div>
     <div id="cp9" class="abs cap" style="font-size:62px"><em>Start before you feel ready.</em></div>
 
     <div id="e0" class="abs" style="left:90px;top:244px;width:760px;font-weight:800;font-size:30px;letter-spacing:6px;white-space:nowrap">THE LIFE YOU <span style="color:var(--gold)">KEEP PLANNING</span></div>
@@ -91,7 +90,7 @@ const W=[[.8,.6,.9,.5,.7,.85,.4],[.7,.9,.55,.8,.6,.9,.45],[.9,.5,.8,.7,.9,.6,.5]
 const bars=(w,n)=>w.slice(0,n).map(x=>`<div class="bar" style="width:${x*100}%"></div>`).join('');
 function rHTML(i,clone){const r=R[i];let t=r.txt;if(clone)t=t.replace(/ id="h\d"/,'').replace('class="hl"','class="hl full"');
  return `<div class="in">${r.lab?`<div class="lab">${r.lab}</div>`:`<div class="lab">THE LIFE YOU KEEP PLANNING</div>`}${bars(W[i],r.pre)}<div class="q ${r.big?'big':''}" style="${r.small?'font-size:38px':''}">${t}</div></div><div class="shade"></div>`;}
-function lHTML(i){return `<div class="in">${bars(W[(i+2)%5],7)}</div><div class="pn" style="left:48px">${20+i*14}</div><div class="shade"></div>`;}
+function lHTML(i){return `<div class="in">${bars(W[(i+2)%5],7)}</div><div class="shade"></div>`;}
 const bk=document.getElementById('book');
 let h='';
 for(let i=0;i<5;i++){h+=`<div id="L${i}" class="pg pgL" style="opacity:${i?0:1}">${lHTML(i)}</div><div id="R${i}" class="pg pgR" style="opacity:${i?0:1}">${rHTML(i,false)}</div>`;}
@@ -118,30 +117,30 @@ gsap.set("#closedw",{opacity:0});
 gsap.set("#cam",{transformOrigin:"50% 52%"});
 // dust motes in depth (deterministic)
 (function(){const m=document.getElementById("motes");const P=[[120,300,-300],[860,420,200],[300,1500,120],[760,1480,-200],[950,900,300],[80,1000,-400],[540,260,-500],[640,1600,250],[200,700,350],[900,1250,-350],[420,1750,-100],[700,640,-250],[150,1300,200],[980,560,150],[500,1450,350],[330,420,-380]];
-P.forEach((p,i)=>{const d=document.createElement("div");d.className="mote";d.id="m"+i;d.style.left="0";d.style.top="0";d.style.filter=p[2]<0?"blur(3px)":"none";m.appendChild(d);gsap.set(d,{x:p[0],y:p[1],z:p[2],scale:.6+((i*7)%5)*.25,opacity:.55});tl.to(d,{y:p[1]-140-(i%4)*40,x:p[0]+30*((i%3)-1),duration:33,ease:"none"},0);});})();
+P.forEach((p,i)=>{const d=document.createElement("div");d.className="mote";d.id="m"+i;d.style.left="0";d.style.top="0";d.style.filter=p[2]<0?"blur(3px)":"none";m.appendChild(d);gsap.set(d,{x:p[0],y:p[1],z:p[2],scale:.6+((i*7)%5)*.25,opacity:.55});tl.to(d,{y:p[1]-140-(i%4)*40,x:p[0]+30*((i%3)-1),duration:30,ease:"none"},0);});})();
 // entrance + float
-tl.fromTo("#openwrap",{opacity:0,y:120,scale:.8},{opacity:1,y:0,scale:1,duration:.9,ease:"power3.out"},0);
+tl.fromTo("#openwrap",{opacity:1,y:90,scale:.86,rotationX:10},{y:0,scale:1,rotationX:0,duration:1.2,ease:"power3.out"},0);
 tl.fromTo("#floor",{opacity:0},{opacity:1,duration:1},0);
 tl.to("#openwrap",{y:-18,duration:3,ease:"sine.inOut",yoyo:true,repeat:5},.9);
 // camera drift / push
-tl.fromTo("#cam",{scale:.9,rotationZ:2},{scale:1.1,rotationZ:-1,duration:8.5,ease:"sine.inOut"},0);
-tl.to("#cam",{scale:1.28,x:-20,rotationZ:1.5,duration:8,ease:"sine.inOut"},8.5);
-tl.to("#cam",{scale:1.2,rotationZ:-1.5,duration:5.8,ease:"sine.inOut"},16.5);
-tl.to("#cam",{scale:2.05,x:-190,y:-90,duration:3.0,ease:"power2.inOut"},22.9);
-tl.fromTo("#cam",{rotationY:-14},{rotationY:10,duration:22,ease:"sine.inOut"},0);
+tl.fromTo("#cam",{scale:.95,rotationZ:3},{scale:1.1,rotationZ:-1,duration:8,ease:"sine.inOut"},0);
+tl.to("#cam",{scale:1.28,x:-20,rotationZ:1.5,duration:8,ease:"sine.inOut"},8);
+tl.to("#cam",{scale:1.2,rotationZ:-1.5,duration:5,ease:"sine.inOut"},16);
+tl.to("#cam",{scale:2.0,x:-185,y:-85,duration:1.1,ease:"power2.inOut"},22.7);
+tl.fromTo("#cam",{rotationY:-16},{rotationY:10,duration:23,ease:"sine.inOut"},0);
 // light sweep
 tl.fromTo(".shade",{x:-300},{x:300,duration:6,ease:"none"},0);
 // captions
 const cp=(id,a,b)=>{tl.fromTo(id,{opacity:0,y:30},{opacity:1,y:0,duration:.4,ease:"power3.out"},a);tl.to(id,{opacity:0,duration:.25},b-.25);};
-tl.set("#cp0",{opacity:1},0);tl.to("#cp0",{opacity:0,duration:.25},3.75);
-cp("#cp1",4.05,5.35);cp("#cp2",5.4,7.05);cp("#cp3",7.1,8.65);
-cp("#cp4",8.8,12.9);cp("#cp5",12.95,16.2);cp("#cp6",16.25,18.6);cp("#cp7",18.65,22.6);cp("#cp8",22.65,25.2);
-tl.fromTo("#cp9",{opacity:0,y:30},{opacity:1,y:0,duration:.4,ease:"power3.out"},25.25);tl.to("#cp9",{opacity:0,duration:.3},27.0);
+tl.set("#cp0",{opacity:1},0);tl.to("#cp0",{opacity:0,duration:.25},3.6);
+cp("#cp1",3.85,5.1);cp("#cp2",5.15,6.8);cp("#cp3",6.85,8.3);
+cp("#cp4",8.4,12.5);cp("#cp5",12.55,15.9);cp("#cp6",15.9,18.2);cp("#cp7",18.2,22.3);
+tl.fromTo("#cp9",{opacity:0,y:30},{opacity:1,y:0,duration:.4,ease:"power3.out"},22.35);tl.to("#cp9",{opacity:0,duration:.3},24.4);
 // highlights
 const hl=(id,a,d)=>tl.to(id,{backgroundSize:"100% 92%",duration:d,ease:"power2.inOut"},a);
-hl("#h1",2.0,1.5);hl("#h2",9.8,1.3);hl("#h3",14.4,.9);hl("#h4",19.0,2.6);hl("#h5",23.1,1.2);
-// flips: start, end
-const F=[[8.4,9.2],[12.6,13.4],[16.0,16.8],[22.3,23.1]];
+hl("#h1",2.0,1.5);hl("#h2",9.1,1.3);hl("#h3",14.1,.9);hl("#h4",18.6,2.4);hl("#h5",22.9,1.0);
+// flips
+const F=[[8.0,8.8],[12.2,13.0],[15.6,16.4],[22.0,22.8]];
 F.forEach(([a,b],i)=>{
  tl.set("#F"+i,{opacity:1,rotationY:-9},a);
  tl.set("#R"+i,{opacity:0},a+.01);tl.set("#R"+(i+1),{opacity:1},a+.01);
@@ -149,22 +148,24 @@ F.forEach(([a,b],i)=>{
  const kids=document.querySelectorAll("#F"+i+" .strip:not([data-k='0'])");
  tl.to(kids,{rotationY:9,duration:(b-a)/2,ease:"sine.inOut",yoyo:true,repeat:1},a);
  tl.set("#L"+i,{opacity:0},b);tl.set("#L"+(i+1),{opacity:1},b);tl.set("#F"+i,{opacity:0},b+.02);
- // moving shadow under the turning page
  tl.fromTo("#floor",{scaleX:1},{scaleX:1.25,duration:(b-a)/2,yoyo:true,repeat:1,ease:"sine.inOut"},a);
 });
+// early page-corner lift for immediate book movement
+tl.fromTo("#book",{rotationZ:-11},{rotationZ:-7,duration:1.4,ease:"power3.out"},0);
+tl.fromTo("#stack",{rotationZ:-11},{rotationZ:-7,duration:1.4,ease:"power3.out"},0);
 // real close: left page folds over, cover on its outside
-tl.to("#cam",{scale:1.2,x:-110,y:30,rotationY:0,duration:.9,ease:"power2.inOut"},26.0);
-tl.set("#L4",{opacity:0},26.0);tl.set("#CL",{opacity:1,rotationY:9},26.0);
-tl.to("#CL",{rotationY:171,duration:.95,ease:"power2.inOut"},26.0);
-tl.to("#openwrap",{rotationX:-24,duration:.6,ease:"power2.inOut"},26.5);
-tl.to("#stack",{x:220,scaleX:.505,duration:.9,ease:"power2.inOut"},26.0);
-tl.to("#eL,#eB",{opacity:0,duration:.3},26.0);
-tl.to("#openwrap",{opacity:0,duration:.3},27.0);
-tl.fromTo("#closedw",{opacity:0,y:60,scale:.85,rotationY:-20,transformPerspective:1600},{opacity:1,y:0,scale:1,rotationY:-10,duration:.6,ease:"power2.out"},27.2);
-tl.to("#closedw",{rotationY:8,duration:5,ease:"sine.inOut"},27.7);
-tl.fromTo("#sheen",{x:-420},{x:420,duration:2.8,ease:"power1.inOut"},27.6);
-tl.to("#floor",{opacity:.6,duration:.5},26.5);
+tl.to("#cam",{scale:1.2,x:-110,y:30,rotationY:0,duration:.9,ease:"power2.inOut"},23.9);
+tl.set("#L4",{opacity:0},23.9);tl.set("#CL",{opacity:1,rotationY:9},23.9);
+tl.to("#CL",{rotationY:171,duration:.95,ease:"power2.inOut"},23.9);
+tl.to("#openwrap",{rotationX:-24,duration:.6,ease:"power2.inOut"},24.4);
+tl.to("#stack",{x:220,scaleX:.505,duration:.9,ease:"power2.inOut"},23.9);
+tl.to("#eL,#eB",{opacity:0,duration:.3},23.9);
+tl.to("#openwrap",{opacity:0,duration:.3},24.9);
+tl.fromTo("#closedw",{opacity:0,y:60,scale:.85,rotationY:-20,transformPerspective:1600},{opacity:1,y:0,scale:1,rotationY:-10,duration:.6,ease:"power2.out"},25.05);
+tl.to("#closedw",{rotationY:8,duration:4.5,ease:"sine.inOut"},25.6);
+tl.fromTo("#sheen",{x:-560},{x:560,duration:2.6,ease:"power1.inOut"},25.5);
+tl.to("#floor",{opacity:.6,duration:.5},24.4);
 const up={opacity:0,y:30},on={opacity:1,y:0,duration:.4,ease:"power3.out"};
-tl.fromTo("#e0",up,{...on},27.8);tl.fromTo("#e1",up,{...on},28.2);tl.fromTo("#e2",up,{...on},28.5);tl.fromTo("#e3",up,{...on},28.8);tl.fromTo("#e4",up,{...on},29.1);
+tl.fromTo("#e0",up,{...on},25.2);tl.fromTo("#e1",up,{...on},25.55);tl.fromTo("#e2",up,{...on},25.85);tl.fromTo("#e3",up,{...on},26.15);tl.fromTo("#e4",up,{...on},26.45);
 window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;
 </script></body></html>
