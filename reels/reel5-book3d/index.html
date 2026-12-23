@@ -31,8 +31,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
 #stack{left:96px;top:766px;width:888px;height:630px;background:#b6a883;border-radius:12px;box-shadow:0 60px 90px rgba(0,0,0,.6)}
 .face{position:absolute;inset:0;backface-visibility:hidden}
 #floor{left:140px;top:1430px;width:800px;height:120px;background:radial-gradient(ellipse at center,rgba(0,0,0,.55),transparent 70%);filter:blur(10px)}
-.closed{left:340px;top:330px;width:400px}
-.closed img{width:400px;display:block;box-shadow:1px 1px 0 #0d2a4a,2px 2px 0 #0b2644,3px 3px 0 #09223e,4px 4px 0 #071d38,5px 5px 0 #051932,6px 6px 0 #04152c,0 50px 90px rgba(0,0,0,.65)}
+.closed{left:150px;top:330px;width:540px}
+.closed img{width:540px;display:block;box-shadow:1px 1px 0 #0d2a4a,2px 2px 0 #0b2644,3px 3px 0 #09223e,4px 4px 0 #071d38,5px 5px 0 #051932,6px 6px 0 #04152c,0 50px 90px rgba(0,0,0,.65)}
 .end{left:0;width:1080px;text-align:center}
 .strip{position:absolute;top:0;width:57px;height:620px;transform-style:preserve-3d;transform-origin:0% 50%}
 .sface{position:absolute;inset:0;overflow:hidden;backface-visibility:hidden}
@@ -59,7 +59,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
         <div id="book" class="abs" data-layout-allow-overlap></div>
       </div>
       </div>
-    <div id="closedw" class="abs closed" style="transform-style:preserve-3d"><img id="cov" src="assets/cover.png"><div style="position:absolute;left:0;top:0;width:400px;height:600px;overflow:hidden"><div class="sheen" id="sheen"></div></div></div>
+    <div id="closedw" class="abs closed" style="transform-style:preserve-3d"><img id="cov" src="assets/cover.png"><div style="position:absolute;left:0;top:0;width:540px;height:810px;overflow:hidden"><div class="sheen" id="sheen"></div></div></div>
 
     <div id="cp0" class="abs cap">You're not waiting for January.<br><em>You're waiting to feel ready.</em></div>
     <div id="cp1" class="abs cap">After Christmas.</div>
@@ -72,9 +72,11 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
     <div id="cp8" class="abs cap">You don't have to feel ready to begin.</div>
     <div id="cp9" class="abs cap" style="font-size:62px"><em>Start before you feel ready.</em></div>
 
-    <div id="e1" class="abs end" style="top:1130px;font-weight:800;font-size:40px;letter-spacing:2px">THE LIFE YOU KEEP PLANNING</div>
-    <div id="e2" class="abs end" style="top:1195px;font-size:34px;color:var(--gold);font-weight:600">By Belinda Bright N.</div>
-    <div id="e3" class="abs end" style="top:1255px;font-size:32px;line-height:1.5">Available 23 January 2027<br>Pre-order on Amazon | Link in bio</div>
+    <div id="e0" class="abs" style="left:90px;top:244px;width:760px;font-weight:800;font-size:30px;letter-spacing:6px;white-space:nowrap">THE LIFE YOU <span style="color:var(--gold)">KEEP PLANNING</span></div>
+    <div id="e1" class="abs" style="left:90px;top:1200px;width:760px;font-family:'Source Serif 4',serif;font-style:italic;font-size:46px">By Belinda Bright N.</div>
+    <div id="e2" class="abs" style="left:90px;top:1268px;width:760px;color:var(--gold);font-weight:800;font-size:38px;letter-spacing:4px">OUT 23 JANUARY 2027</div>
+    <div id="e3" class="abs" style="left:90px;top:1330px;width:760px;font-weight:600;font-size:36px">Pre-order on Amazon | Link in bio</div>
+    <div id="e4" class="abs" style="left:90px;top:1388px;width:760px;color:var(--gold);font-weight:700;font-size:28px">@thelifeyoukeepplanning</div>
   </div>
 </div>
 <script>
@@ -158,11 +160,11 @@ tl.to("#openwrap",{rotationX:-24,duration:.6,ease:"power2.inOut"},26.5);
 tl.to("#stack",{x:220,scaleX:.505,duration:.9,ease:"power2.inOut"},26.0);
 tl.to("#eL,#eB",{opacity:0,duration:.3},26.0);
 tl.to("#openwrap",{opacity:0,duration:.3},27.0);
-tl.fromTo("#closedw",{opacity:0,y:60,scale:.85,rotationY:-20,transformPerspective:1600},{opacity:1,y:0,scale:1,rotationY:-14,duration:.6,ease:"power2.out"},27.2);
-tl.to("#closedw",{rotationY:12,duration:5,ease:"sine.inOut"},27.7);
+tl.fromTo("#closedw",{opacity:0,y:60,scale:.85,rotationY:-20,transformPerspective:1600},{opacity:1,y:0,scale:1,rotationY:-10,duration:.6,ease:"power2.out"},27.2);
+tl.to("#closedw",{rotationY:8,duration:5,ease:"sine.inOut"},27.7);
 tl.fromTo("#sheen",{x:-420},{x:420,duration:2.8,ease:"power1.inOut"},27.6);
 tl.to("#floor",{opacity:.6,duration:.5},26.5);
 const up={opacity:0,y:30},on={opacity:1,y:0,duration:.4,ease:"power3.out"};
-tl.fromTo("#e1",up,{...on},28.2);tl.fromTo("#e2",up,{...on},28.5);tl.fromTo("#e3",up,{...on},28.8);
+tl.fromTo("#e0",up,{...on},27.8);tl.fromTo("#e1",up,{...on},28.2);tl.fromTo("#e2",up,{...on},28.5);tl.fromTo("#e3",up,{...on},28.8);tl.fromTo("#e4",up,{...on},29.1);
 window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;
 </script></body></html>
