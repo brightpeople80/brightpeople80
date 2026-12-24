@@ -140,3 +140,8 @@ Pain points now heavily used (rest them): too many ideas · overthinking · fear
 ## Overthinker carousel (scheduled Fri 18 Dec 2026, carousel-pattern/overthinker)
 - Hook: "5 things I wish every overthinker knew before they start". Tools: if-then for perfectionism (fourth rewrite, check once, send); choosing vs doing (two minutes deciding, short block); "If I switch now, I will give up ____."; "You're allowed to stop after five minutes" / "The point is to start"; Action and Evidence Log ("Sent the first email" / "A reply in my inbox").
 - Visuals: fanned numbered cards, crossed-out drafts, 2-min/do-only-that blocks, fill-in sentence card, 05:00 timer, action/evidence log.
+
+## Reel 5 "Start before you feel ready" (scheduled Thu 24 Dec 2026, 10:00, reels/reel5-book3d)
+- Hook: "You're not waiting for January. You're waiting to feel ready."
+- Concept: waiting to feel ready = putting things off; habit is not a 21-day countdown (Lally et al. 2010); cue + one task: after morning tea, open notebook, complete one task. Ch1 / Ch6 / Ch8 lines.
+- Format: 3D floating book flip-through, Joanna voice (AI label on), real cover hero end screen. Metricool post id 483701641.
